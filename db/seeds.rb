@@ -317,6 +317,14 @@
 @a08057534=Source.where(j2000_name: '0805+7534').first_or_create
 @a09152933=Source.where(j2000_name: '0915+2933').first_or_create
 @a12290203=Source.where(j2000_name: '1229+0203').first_or_create
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a21192402=Source.where(j2000_name: '2119+2402').first_or_create
+@a21252442=Source.where(j2000_name: '2125+2442').first_or_create
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
 @a06524634=Source.where(j2000_name: '0652+4634').first_or_create
 @a06524714=Source.where(j2000_name: '0652+4714').first_or_create
 @a06544859=Source.where(j2000_name: '0654+4859').first_or_create
@@ -362,11 +370,6 @@
 @a07451011=Source.where(j2000_name: '0745+1011').first_or_create
 @a07481020=Source.where(j2000_name: '0748+1020').first_or_create
 @a15400101=Source.where(j2000_name: '1540+0101').first_or_create
-@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
-@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
-@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
-@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
-@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
 @a10250402=Source.where(j2000_name: '1025+0402').first_or_create
 @a06074602=Source.where(j2000_name: '0607+4602').first_or_create
 @a22250457=Source.where(j2000_name: '2225-0457').first_or_create
@@ -535,6 +538,7 @@
 @a2026_07_11=Epoch.where(date: '2026-07-11').first_or_create
 @a2026_08_22=Epoch.where(date: '2026-08-22').first_or_create
 @a2026_09_29=Epoch.where(date: '2026-09-29').first_or_create
+@a2026_11_27=Epoch.where(date: '2026-11-27').first_or_create
 @a2023_10_13=Epoch.where(date: '2023-10-13').first_or_create
 @a2023_10_25=Epoch.where(date: '2023-10-25').first_or_create
 @a2023_11_02=Epoch.where(date: '2023-11-02').first_or_create
@@ -204480,6 +204484,2601 @@ Observation.create(scan_nr: 9276, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61313.
 @a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
 Observation.create(scan_nr: 9276, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61313.2446, source_id: @a09586533.id, longitude: '09:58:47', latitude: '+65:33:54', frequency_id: @a24_75.id, cols: -3.7, nule: -2.5,zlin: -1.5, temp: 20.8, humidity: 43.9, pressure: 981.4, epoch_id: @a2026_09_29.id)
 @a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3573, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61371.4351, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a8_05.id, cols: 31.1, nule: -1.5,zlin: 3.0, temp: -4.0, humidity: 94.7, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3573, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61371.4351, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a6_55.id, cols: 31.1, nule: -1.5,zlin: 3.0, temp: -4.0, humidity: 94.7, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3573, febe: 'S45mm-EDDPOL', n_scans: 4, mjd: 61371.4351, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a6_3.id, cols: 31.1, nule: -1.5,zlin: 3.0, temp: -3.9, humidity: 94.7, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3574, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61371.4372, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a8_05.id, cols: 31.1, nule: -1.5,zlin: 3.0, temp: -3.9, humidity: 94.6, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3574, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61371.4372, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a6_55.id, cols: 31.1, nule: -1.5,zlin: 3.0, temp: -3.9, humidity: 94.6, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3574, febe: 'S45mm-EDDPOL', n_scans: 4, mjd: 61371.4372, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a6_3.id, cols: 31.1, nule: -1.5,zlin: 3.0, temp: -3.9, humidity: 94.7, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3575, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61371.4393, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a8_05.id, cols: 14.8, nule: 9.0,zlin: 3.0, temp: -3.7, humidity: 94.5, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3575, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61371.4393, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a6_55.id, cols: 14.8, nule: 9.0,zlin: 3.0, temp: -3.8, humidity: 94.5, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3575, febe: 'S45mm-EDDPOL', n_scans: 4, mjd: 61371.4393, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a6_3.id, cols: 14.8, nule: 9.0,zlin: 3.0, temp: -3.7, humidity: 94.5, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3577, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61371.4435, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a8_05.id, cols: 18.0, nule: 8.5,zlin: 2.5, temp: -3.5, humidity: 94.3, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3577, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61371.4435, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a6_55.id, cols: 18.0, nule: 8.5,zlin: 2.5, temp: -3.5, humidity: 94.3, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3577, febe: 'S45mm-EDDPOL', n_scans: 4, mjd: 61371.4435, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a6_3.id, cols: 18.0, nule: 8.5,zlin: 2.5, temp: -3.6, humidity: 94.3, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3578, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61371.4458, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a8_05.id, cols: 19.3, nule: 10.0,zlin: 2.5, temp: -3.5, humidity: 94.2, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3578, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61371.4458, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a6_55.id, cols: 19.3, nule: 10.0,zlin: 2.5, temp: -3.5, humidity: 94.2, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3578, febe: 'S45mm-EDDPOL', n_scans: 4, mjd: 61371.4458, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a6_3.id, cols: 19.3, nule: 10.0,zlin: 2.5, temp: -3.5, humidity: 94.2, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3579, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.4492, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a16_75.id, cols: 20.0, nule: 7.7,zlin: 0.1, temp: -3.4, humidity: 94.0, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3579, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.4492, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a14_25.id, cols: 20.0, nule: 7.7,zlin: 0.1, temp: -3.4, humidity: 94.0, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3579, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61371.4492, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a14_0.id, cols: 20.0, nule: 7.7,zlin: 0.1, temp: -3.4, humidity: 94.0, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3580, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.4512, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a16_75.id, cols: 20.0, nule: 7.7,zlin: 0.1, temp: -3.2, humidity: 93.7, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3580, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.4512, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a14_25.id, cols: 20.0, nule: 7.7,zlin: 0.1, temp: -3.2, humidity: 93.7, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3580, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61371.4512, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a14_0.id, cols: 20.0, nule: 7.7,zlin: 0.1, temp: -3.3, humidity: 93.9, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3582, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.4551, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a16_75.id, cols: 23.5, nule: 10.2,zlin: 3.7, temp: -3.0, humidity: 92.9, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3582, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.4551, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a14_25.id, cols: 23.5, nule: 10.2,zlin: 3.7, temp: -3.0, humidity: 92.9, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3582, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61371.4551, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a14_0.id, cols: 23.5, nule: 10.2,zlin: 3.7, temp: -3.1, humidity: 93.2, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3583, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.4571, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a16_75.id, cols: 23.6, nule: 9.5,zlin: 3.7, temp: -3.0, humidity: 92.1, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3583, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.4571, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a14_25.id, cols: 23.6, nule: 9.5,zlin: 3.7, temp: -3.0, humidity: 92.1, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3583, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61371.4571, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a14_0.id, cols: 23.6, nule: 9.5,zlin: 3.7, temp: -3.1, humidity: 92.6, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3584, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.4603, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a19_25.id, cols: 24.3, nule: 8.0,zlin: -3.2, temp: -2.8, humidity: 90.5, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3584, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.4603, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a21_15.id, cols: 24.3, nule: 8.0,zlin: -3.2, temp: -2.8, humidity: 90.5, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3584, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.4603, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a22_85.id, cols: 24.3, nule: 8.0,zlin: -3.2, temp: -2.9, humidity: 91.1, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3584, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.4603, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a24_75.id, cols: 24.3, nule: 8.0,zlin: -3.2, temp: -2.9, humidity: 91.1, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3585, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.4623, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a19_25.id, cols: 24.3, nule: 8.0,zlin: -3.2, temp: -2.8, humidity: 90.0, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3585, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.4623, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a21_15.id, cols: 24.3, nule: 8.0,zlin: -3.2, temp: -2.8, humidity: 89.5, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3585, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.4623, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a22_85.id, cols: 24.3, nule: 8.0,zlin: -3.2, temp: -2.8, humidity: 90.0, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3585, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.4623, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a24_75.id, cols: 24.3, nule: 8.0,zlin: -3.2, temp: -2.8, humidity: 89.5, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3587, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.4663, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a19_25.id, cols: 23.7, nule: 10.9,zlin: -0.5, temp: -2.6, humidity: 88.0, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3587, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.4663, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a21_15.id, cols: 23.7, nule: 10.9,zlin: -0.5, temp: -2.6, humidity: 87.2, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3587, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.4663, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a22_85.id, cols: 23.7, nule: 10.9,zlin: -0.5, temp: -2.7, humidity: 87.4, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3587, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.4663, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a24_75.id, cols: 23.7, nule: 10.9,zlin: -0.5, temp: -2.6, humidity: 88.0, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3588, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.4682, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a19_25.id, cols: 24.4, nule: 8.9,zlin: -0.5, temp: -2.5, humidity: 86.8, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3588, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.4682, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a21_15.id, cols: 24.4, nule: 8.9,zlin: -0.5, temp: -2.5, humidity: 86.8, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3588, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.4682, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a22_85.id, cols: 24.4, nule: 8.9,zlin: -0.5, temp: -2.4, humidity: 86.6, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3588, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.4682, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a24_75.id, cols: 24.4, nule: 8.9,zlin: -0.5, temp: -2.6, humidity: 86.8, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3589, febe: 'S7mm-OPTOCBE', n_scans: 4, mjd: 61371.4732, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a38_75.id, cols: 24.3, nule: 8.0,zlin: -0.4, temp: -1.7, humidity: 83.8, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3589, febe: 'S7mm-OPTOCBE', n_scans: 4, mjd: 61371.4732, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a36_25.id, cols: 24.3, nule: 8.0,zlin: -0.4, temp: -1.1, humidity: 82.4, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3589, febe: 'S7mm-EDDPOL', n_scans: 4, mjd: 61371.4732, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a36_0.id, cols: 24.3, nule: 8.0,zlin: -0.4, temp: -1.3, humidity: 83.1, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3590, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.4751, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a38_75.id, cols: 24.3, nule: 8.0,zlin: -0.4, temp: 0.3, humidity: 78.9, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3590, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.4751, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a36_25.id, cols: 24.3, nule: 8.0,zlin: -0.4, temp: -0.6, humidity: 80.4, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3590, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.4751, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a36_0.id, cols: 24.3, nule: 8.0,zlin: -0.4, temp: -0.1, humidity: 80.3, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3592, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.4804, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a38_75.id, cols: 20.7, nule: 6.1,zlin: 2.7, temp: 0.1, humidity: 75.2, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3592, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.4804, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a36_25.id, cols: 20.7, nule: 6.1,zlin: 2.7, temp: 0.1, humidity: 74.4, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3592, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.4804, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a36_0.id, cols: 20.7, nule: 6.1,zlin: 2.7, temp: 0.2, humidity: 75.2, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3593, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.4841, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a38_75.id, cols: 19.7, nule: 3.1,zlin: 2.7, temp: -0.2, humidity: 73.1, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3593, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.4841, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a36_25.id, cols: 19.7, nule: 3.1,zlin: 2.7, temp: 0.1, humidity: 72.0, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3593, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.4841, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a36_0.id, cols: 19.7, nule: 3.1,zlin: 2.7, temp: 0.1, humidity: 72.2, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3594, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.4889, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a43_75.id, cols: 17.9, nule: -0.3,zlin: 2.7, temp: 0.4, humidity: 69.5, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3594, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.4889, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a41_25.id, cols: 17.9, nule: -0.3,zlin: 2.7, temp: 0.4, humidity: 69.8, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3594, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.4889, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a41_0.id, cols: 17.9, nule: -0.3,zlin: 2.7, temp: 0.2, humidity: 69.4, pressure: 983.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3595, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.4925, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a43_75.id, cols: 16.8, nule: -1.8,zlin: 2.7, temp: -1.1, humidity: 68.7, pressure: 983.2, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3595, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.4925, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a41_25.id, cols: 16.8, nule: -1.8,zlin: 2.7, temp: -0.9, humidity: 68.4, pressure: 983.2, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3595, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.4925, source_id: @a3C286.id, longitude: '13:28:49', latitude: '+30:45:58', frequency_id: @a41_0.id, cols: 16.8, nule: -1.8,zlin: 2.7, temp: -1.1, humidity: 68.7, pressure: 983.2, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3596, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.4979, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a19_25.id, cols: 13.3, nule: -2.9,zlin: -0.5, temp: -1.2, humidity: 65.8, pressure: 983.2, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3596, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.4979, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a21_15.id, cols: 13.3, nule: -2.9,zlin: -0.5, temp: -1.0, humidity: 65.5, pressure: 983.2, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3596, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.4979, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a22_85.id, cols: 13.3, nule: -2.9,zlin: -0.5, temp: -1.2, humidity: 65.8, pressure: 983.2, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3596, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.4979, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a24_75.id, cols: 13.3, nule: -2.9,zlin: -0.5, temp: -1.0, humidity: 65.6, pressure: 983.2, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3597, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.4997, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a19_25.id, cols: 13.3, nule: -2.9,zlin: -0.5, temp: -1.2, humidity: 64.8, pressure: 983.2, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3597, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.4997, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a21_15.id, cols: 13.3, nule: -2.9,zlin: -0.5, temp: -1.3, humidity: 64.7, pressure: 983.2, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3597, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.4997, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a22_85.id, cols: 13.3, nule: -2.9,zlin: -0.5, temp: -1.2, humidity: 65.2, pressure: 983.2, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3597, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.4997, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a24_75.id, cols: 13.3, nule: -2.9,zlin: -0.5, temp: -1.3, humidity: 64.9, pressure: 983.2, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3598, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.5035, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a19_25.id, cols: 19.1, nule: 2.0,zlin: -0.5, temp: -1.1, humidity: 64.6, pressure: 983.2, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3598, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.5035, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a21_15.id, cols: 19.1, nule: 2.0,zlin: -0.5, temp: -1.0, humidity: 64.5, pressure: 983.2, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3598, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.5035, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a22_85.id, cols: 19.1, nule: 2.0,zlin: -0.5, temp: -1.0, humidity: 64.5, pressure: 983.2, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3598, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.5035, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a24_75.id, cols: 19.1, nule: 2.0,zlin: -0.5, temp: -1.1, humidity: 64.6, pressure: 983.2, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3599, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.5086, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a38_75.id, cols: 19.6, nule: -0.7,zlin: 2.7, temp: -1.0, humidity: 64.4, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3599, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.5086, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a36_25.id, cols: 19.6, nule: -0.7,zlin: 2.7, temp: -1.3, humidity: 64.3, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3599, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.5086, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a36_0.id, cols: 19.6, nule: -0.7,zlin: 2.7, temp: -1.1, humidity: 64.3, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3600, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.5123, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a38_75.id, cols: 15.8, nule: 0.6,zlin: 2.7, temp: -1.3, humidity: 64.7, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3600, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.5123, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a36_25.id, cols: 15.8, nule: 0.6,zlin: 2.7, temp: -1.3, humidity: 65.1, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3600, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.5123, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a36_0.id, cols: 15.8, nule: 0.6,zlin: 2.7, temp: -1.3, humidity: 64.7, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3601, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.5172, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a43_75.id, cols: 15.4, nule: 1.0,zlin: 2.7, temp: -1.0, humidity: 64.5, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3601, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.5172, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a41_25.id, cols: 15.4, nule: 1.0,zlin: 2.7, temp: -1.2, humidity: 64.3, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3601, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.5172, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a41_0.id, cols: 15.4, nule: 1.0,zlin: 2.7, temp: -1.0, humidity: 64.5, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3602, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.5208, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a43_75.id, cols: 14.8, nule: 0.6,zlin: 2.7, temp: -1.1, humidity: 63.5, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3602, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.5208, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a41_25.id, cols: 14.8, nule: 0.6,zlin: 2.7, temp: -1.0, humidity: 63.5, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a11592914=Source.where(j2000_name: '1159+2914').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3602, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.5208, source_id: @a11592914.id, longitude: '11:59:31', latitude: '+29:14:43', frequency_id: @a41_0.id, cols: 14.8, nule: 0.6,zlin: 2.7, temp: -1.0, humidity: 63.8, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3603, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.5261, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a16_75.id, cols: 14.8, nule: 0.6,zlin: 3.7, temp: -0.7, humidity: 65.1, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3603, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.5261, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a14_25.id, cols: 14.8, nule: 0.6,zlin: 3.7, temp: -0.7, humidity: 64.9, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3603, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61371.5261, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a14_0.id, cols: 14.8, nule: 0.6,zlin: 3.7, temp: -0.7, humidity: 64.9, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3604, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.528, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a16_75.id, cols: 14.8, nule: 0.6,zlin: 3.7, temp: -0.7, humidity: 65.1, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3604, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.528, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a14_25.id, cols: 14.8, nule: 0.6,zlin: 3.7, temp: -0.7, humidity: 65.0, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3604, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61371.528, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a14_0.id, cols: 14.8, nule: 0.6,zlin: 3.7, temp: -0.7, humidity: 65.0, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3605, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.5323, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a16_75.id, cols: 7.8, nule: -3.1,zlin: 3.7, temp: -0.9, humidity: 64.3, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3605, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.5323, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a14_25.id, cols: 7.8, nule: -3.1,zlin: 3.7, temp: -0.9, humidity: 64.4, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3605, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61371.5323, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a14_0.id, cols: 7.8, nule: -3.1,zlin: 3.7, temp: -0.9, humidity: 64.3, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3606, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.5376, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a19_25.id, cols: 6.6, nule: -2.5,zlin: -0.5, temp: -0.3, humidity: 63.4, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3606, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.5376, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a21_15.id, cols: 6.6, nule: -2.5,zlin: -0.5, temp: -0.3, humidity: 63.4, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3606, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.5376, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a22_85.id, cols: 6.6, nule: -2.5,zlin: -0.5, temp: -0.3, humidity: 63.4, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3606, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.5376, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a24_75.id, cols: 6.6, nule: -2.5,zlin: -0.5, temp: -0.3, humidity: 63.7, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3607, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.5395, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a19_25.id, cols: 6.6, nule: -2.5,zlin: -0.5, temp: -0.6, humidity: 63.6, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3607, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.5395, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a21_15.id, cols: 6.6, nule: -2.5,zlin: -0.5, temp: -0.4, humidity: 63.4, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3607, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.5395, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a22_85.id, cols: 6.6, nule: -2.5,zlin: -0.5, temp: -0.6, humidity: 63.6, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3607, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.5395, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a24_75.id, cols: 6.6, nule: -2.5,zlin: -0.5, temp: -0.9, humidity: 64.0, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3608, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.5432, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a19_25.id, cols: 5.8, nule: -1.9,zlin: -0.5, temp: -1.1, humidity: 63.4, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3608, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.5432, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a21_15.id, cols: 5.8, nule: -1.9,zlin: -0.5, temp: -1.1, humidity: 63.4, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3608, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.5432, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a22_85.id, cols: 5.8, nule: -1.9,zlin: -0.5, temp: -1.0, humidity: 64.2, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3608, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.5432, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a24_75.id, cols: 5.8, nule: -1.9,zlin: -0.5, temp: -1.1, humidity: 63.2, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3609, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.5483, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a38_75.id, cols: 5.7, nule: -2.2,zlin: 2.7, temp: -1.3, humidity: 62.9, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3609, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.5483, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a36_25.id, cols: 5.7, nule: -2.2,zlin: 2.7, temp: -1.2, humidity: 63.0, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3609, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.5483, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a36_0.id, cols: 5.7, nule: -2.2,zlin: 2.7, temp: -1.2, humidity: 62.9, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3610, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.5521, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a38_75.id, cols: 8.4, nule: -1.8,zlin: 2.7, temp: -0.8, humidity: 62.8, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3610, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.5521, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a36_25.id, cols: 8.4, nule: -1.8,zlin: 2.7, temp: -1.0, humidity: 62.7, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3610, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.5521, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a36_0.id, cols: 8.4, nule: -1.8,zlin: 2.7, temp: -0.8, humidity: 62.8, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3611, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.557, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a43_75.id, cols: 12.9, nule: -3.7,zlin: 2.7, temp: -0.8, humidity: 62.8, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3611, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.557, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a41_25.id, cols: 12.9, nule: -3.7,zlin: 2.7, temp: -0.7, humidity: 62.9, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3611, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.557, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a41_0.id, cols: 12.9, nule: -3.7,zlin: 2.7, temp: -0.8, humidity: 62.8, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3612, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.5608, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a43_75.id, cols: 12.1, nule: -5.2,zlin: 2.7, temp: -0.9, humidity: 63.0, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3612, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.5608, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a41_25.id, cols: 12.1, nule: -5.2,zlin: 2.7, temp: -1.0, humidity: 63.1, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a13103220=Source.where(j2000_name: '1310+3220').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3612, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.5608, source_id: @a13103220.id, longitude: '13:10:28', latitude: '+32:20:43', frequency_id: @a41_0.id, cols: 12.1, nule: -5.2,zlin: 2.7, temp: -1.0, humidity: 63.1, pressure: 983.6, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3613, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.566, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a16_75.id, cols: 12.1, nule: -5.2,zlin: 3.7, temp: -1.1, humidity: 63.3, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3613, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.566, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a14_25.id, cols: 12.1, nule: -5.2,zlin: 3.7, temp: -1.1, humidity: 63.3, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3613, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61371.566, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a14_0.id, cols: 12.1, nule: -5.2,zlin: 3.7, temp: -1.2, humidity: 63.0, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3614, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.5679, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a16_75.id, cols: 12.1, nule: -5.2,zlin: 3.7, temp: -1.1, humidity: 63.3, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3614, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.5679, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a14_25.id, cols: 12.1, nule: -5.2,zlin: 3.7, temp: -1.2, humidity: 63.4, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3614, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61371.5679, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a14_0.id, cols: 12.1, nule: -5.2,zlin: 3.7, temp: -1.2, humidity: 63.4, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3615, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.5717, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a16_75.id, cols: 12.1, nule: -5.5,zlin: 3.7, temp: -1.3, humidity: 63.4, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3615, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.5717, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a14_25.id, cols: 12.1, nule: -5.5,zlin: 3.7, temp: -1.2, humidity: 63.3, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3615, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61371.5717, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a14_0.id, cols: 12.1, nule: -5.5,zlin: 3.7, temp: -1.2, humidity: 63.3, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3616, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.5766, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a19_25.id, cols: 12.6, nule: -7.2,zlin: -0.5, temp: -1.3, humidity: 63.4, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3616, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.5766, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a21_15.id, cols: 12.6, nule: -7.2,zlin: -0.5, temp: -1.3, humidity: 63.4, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3616, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.5766, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a22_85.id, cols: 12.6, nule: -7.2,zlin: -0.5, temp: -1.3, humidity: 63.4, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3616, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.5766, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a24_75.id, cols: 12.6, nule: -7.2,zlin: -0.5, temp: -1.2, humidity: 63.5, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3617, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.5785, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a19_25.id, cols: 12.6, nule: -7.2,zlin: -0.5, temp: -1.3, humidity: 63.7, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3617, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.5785, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a21_15.id, cols: 12.6, nule: -7.2,zlin: -0.5, temp: -1.3, humidity: 63.7, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3617, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.5785, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a22_85.id, cols: 12.6, nule: -7.2,zlin: -0.5, temp: -1.3, humidity: 63.7, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3617, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.5785, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a24_75.id, cols: 12.6, nule: -7.2,zlin: -0.5, temp: -1.3, humidity: 63.7, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3618, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.5822, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a19_25.id, cols: 15.0, nule: -3.0,zlin: -0.5, temp: -1.3, humidity: 63.2, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3618, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.5822, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a21_15.id, cols: 15.0, nule: -3.0,zlin: -0.5, temp: -1.4, humidity: 63.3, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3618, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.5822, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a22_85.id, cols: 15.0, nule: -3.0,zlin: -0.5, temp: -1.4, humidity: 63.3, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3618, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.5822, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a24_75.id, cols: 15.0, nule: -3.0,zlin: -0.5, temp: -1.3, humidity: 62.8, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3619, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.5878, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a38_75.id, cols: 17.2, nule: -3.8,zlin: 2.7, temp: -1.1, humidity: 63.5, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3619, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.5878, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a36_25.id, cols: 17.2, nule: -3.8,zlin: 2.7, temp: -0.8, humidity: 63.2, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3619, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.5878, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a36_0.id, cols: 17.2, nule: -3.8,zlin: 2.7, temp: -1.0, humidity: 63.5, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3620, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.5926, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a38_75.id, cols: 16.5, nule: -6.4,zlin: 2.7, temp: 0.1, humidity: 62.7, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3620, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.5926, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a36_25.id, cols: 16.5, nule: -6.4,zlin: 2.7, temp: -0.2, humidity: 62.9, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3620, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.5926, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a36_0.id, cols: 16.5, nule: -6.4,zlin: 2.7, temp: 0.1, humidity: 62.7, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3621, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.5976, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a43_75.id, cols: 18.3, nule: -8.8,zlin: 2.7, temp: 0.0, humidity: 62.8, pressure: 984.1, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3621, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.5976, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a41_25.id, cols: 18.3, nule: -8.8,zlin: 2.7, temp: 0.1, humidity: 62.9, pressure: 984.1, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3621, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.5976, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a41_0.id, cols: 18.3, nule: -8.8,zlin: 2.7, temp: 0.0, humidity: 62.8, pressure: 984.1, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3622, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.6016, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a43_75.id, cols: 19.2, nule: -5.8,zlin: 2.7, temp: 0.1, humidity: 63.0, pressure: 984.1, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3622, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.6016, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a41_25.id, cols: 19.2, nule: -5.8,zlin: 2.7, temp: 0.2, humidity: 63.0, pressure: 984.1, epoch_id: @a2026_11_27.id)
+@a14223223=Source.where(j2000_name: '1422+3223').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3622, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.6016, source_id: @a14223223.id, longitude: '14:22:30', latitude: '+32:23:10', frequency_id: @a41_0.id, cols: 19.2, nule: -5.8,zlin: 2.7, temp: 0.3, humidity: 63.1, pressure: 984.1, epoch_id: @a2026_11_27.id)
+@a17251152=Source.where(j2000_name: '1725+1152').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3623, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.6076, source_id: @a17251152.id, longitude: '17:25:04', latitude: '+11:52:15', frequency_id: @a16_75.id, cols: 19.2, nule: -5.8,zlin: 3.7, temp: -0.5, humidity: 63.6, pressure: 984.1, epoch_id: @a2026_11_27.id)
+@a17251152=Source.where(j2000_name: '1725+1152').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3623, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.6076, source_id: @a17251152.id, longitude: '17:25:04', latitude: '+11:52:15', frequency_id: @a14_25.id, cols: 19.2, nule: -5.8,zlin: 3.7, temp: 0.0, humidity: 63.4, pressure: 984.1, epoch_id: @a2026_11_27.id)
+@a17251152=Source.where(j2000_name: '1725+1152').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3623, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61371.6076, source_id: @a17251152.id, longitude: '17:25:04', latitude: '+11:52:15', frequency_id: @a14_0.id, cols: 19.2, nule: -5.8,zlin: 3.7, temp: 0.0, humidity: 63.4, pressure: 984.1, epoch_id: @a2026_11_27.id)
+@a17251152=Source.where(j2000_name: '1725+1152').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3624, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.6096, source_id: @a17251152.id, longitude: '17:25:04', latitude: '+11:52:15', frequency_id: @a16_75.id, cols: 19.2, nule: -5.8,zlin: 3.7, temp: -0.5, humidity: 63.8, pressure: 984.1, epoch_id: @a2026_11_27.id)
+@a17251152=Source.where(j2000_name: '1725+1152').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3624, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.6096, source_id: @a17251152.id, longitude: '17:25:04', latitude: '+11:52:15', frequency_id: @a14_25.id, cols: 19.2, nule: -5.8,zlin: 3.7, temp: -0.9, humidity: 63.8, pressure: 984.1, epoch_id: @a2026_11_27.id)
+@a17251152=Source.where(j2000_name: '1725+1152').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3624, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61371.6096, source_id: @a17251152.id, longitude: '17:25:04', latitude: '+11:52:15', frequency_id: @a14_0.id, cols: 19.2, nule: -5.8,zlin: 3.7, temp: -0.8, humidity: 63.8, pressure: 984.1, epoch_id: @a2026_11_27.id)
+@a17251152=Source.where(j2000_name: '1725+1152').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3625, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.6135, source_id: @a17251152.id, longitude: '17:25:04', latitude: '+11:52:15', frequency_id: @a16_75.id, cols: 19.2, nule: -5.8,zlin: 3.7, temp: -1.1, humidity: 63.9, pressure: 984.1, epoch_id: @a2026_11_27.id)
+@a17251152=Source.where(j2000_name: '1725+1152').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3625, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.6135, source_id: @a17251152.id, longitude: '17:25:04', latitude: '+11:52:15', frequency_id: @a14_25.id, cols: 19.2, nule: -5.8,zlin: 3.7, temp: -1.3, humidity: 64.0, pressure: 984.1, epoch_id: @a2026_11_27.id)
+@a17251152=Source.where(j2000_name: '1725+1152').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3625, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61371.6135, source_id: @a17251152.id, longitude: '17:25:04', latitude: '+11:52:15', frequency_id: @a14_0.id, cols: 19.2, nule: -5.8,zlin: 3.7, temp: -1.2, humidity: 64.1, pressure: 984.1, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3626, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.6189, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a16_75.id, cols: 19.2, nule: -5.8,zlin: 3.7, temp: -1.6, humidity: 64.3, pressure: 984.1, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3626, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.6189, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a14_25.id, cols: 19.2, nule: -5.8,zlin: 3.7, temp: -1.7, humidity: 64.3, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3626, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61371.6189, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a14_0.id, cols: 19.2, nule: -5.8,zlin: 3.7, temp: -1.6, humidity: 64.3, pressure: 984.0, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3627, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.6209, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a16_75.id, cols: 19.2, nule: -5.8,zlin: 3.7, temp: -1.7, humidity: 64.3, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3627, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.6209, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a14_25.id, cols: 19.2, nule: -5.8,zlin: 3.7, temp: -1.7, humidity: 64.3, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3627, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61371.6209, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a14_0.id, cols: 19.2, nule: -5.8,zlin: 3.7, temp: -1.7, humidity: 64.5, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3628, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.6248, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a16_75.id, cols: 23.4, nule: -7.1,zlin: 3.7, temp: -1.6, humidity: 64.4, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3628, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.6248, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a14_25.id, cols: 23.4, nule: -7.1,zlin: 3.7, temp: -1.5, humidity: 64.6, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3628, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61371.6248, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a14_0.id, cols: 23.4, nule: -7.1,zlin: 3.7, temp: -1.5, humidity: 64.4, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3629, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.6312, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a19_25.id, cols: 23.6, nule: -6.8,zlin: -0.5, temp: -1.5, humidity: 64.8, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3629, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.6312, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a21_15.id, cols: 23.6, nule: -6.8,zlin: -0.5, temp: -1.5, humidity: 64.7, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3629, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.6312, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a22_85.id, cols: 23.6, nule: -6.8,zlin: -0.5, temp: -1.5, humidity: 64.7, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3629, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.6312, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a24_75.id, cols: 23.6, nule: -6.8,zlin: -0.5, temp: -1.5, humidity: 64.7, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3630, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.6331, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a19_25.id, cols: 23.6, nule: -6.8,zlin: -0.5, temp: -1.6, humidity: 64.6, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3630, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.6331, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a21_15.id, cols: 23.6, nule: -6.8,zlin: -0.5, temp: -1.6, humidity: 64.8, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3630, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.6331, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a22_85.id, cols: 23.6, nule: -6.8,zlin: -0.5, temp: -1.6, humidity: 64.6, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3630, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.6331, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a24_75.id, cols: 23.6, nule: -6.8,zlin: -0.5, temp: -1.7, humidity: 64.6, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3631, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.637, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a19_25.id, cols: 24.8, nule: -5.6,zlin: -0.5, temp: -1.8, humidity: 65.0, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3631, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.637, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a21_15.id, cols: 24.8, nule: -5.6,zlin: -0.5, temp: -1.7, humidity: 64.9, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3631, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.637, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a22_85.id, cols: 24.8, nule: -5.6,zlin: -0.5, temp: -1.7, humidity: 64.7, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3631, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.637, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a24_75.id, cols: 24.8, nule: -5.6,zlin: -0.5, temp: -1.7, humidity: 64.9, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3632, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.645, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a38_75.id, cols: 26.1, nule: -5.0,zlin: 2.7, temp: -1.7, humidity: 64.9, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3632, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.645, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a36_25.id, cols: 26.1, nule: -5.0,zlin: 2.7, temp: -1.7, humidity: 65.0, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3632, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.645, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a36_0.id, cols: 26.1, nule: -5.0,zlin: 2.7, temp: -1.8, humidity: 65.0, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3633, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.6499, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a38_75.id, cols: 27.6, nule: -7.0,zlin: 2.7, temp: -1.9, humidity: 65.3, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3633, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.6499, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a36_25.id, cols: 27.6, nule: -7.0,zlin: 2.7, temp: -1.8, humidity: 65.2, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3633, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.6499, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a36_0.id, cols: 27.6, nule: -7.0,zlin: 2.7, temp: -1.8, humidity: 65.2, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3634, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.6548, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a43_75.id, cols: 28.6, nule: -4.4,zlin: 2.7, temp: -1.8, humidity: 65.6, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3634, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.6548, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a41_25.id, cols: 28.6, nule: -4.4,zlin: 2.7, temp: -2.0, humidity: 65.9, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3634, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.6548, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a41_0.id, cols: 28.6, nule: -4.4,zlin: 2.7, temp: -1.8, humidity: 65.8, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3635, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.6586, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a43_75.id, cols: 31.9, nule: -3.1,zlin: 2.7, temp: -2.0, humidity: 66.1, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3635, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.6586, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a41_25.id, cols: 31.9, nule: -3.1,zlin: 2.7, temp: -2.1, humidity: 66.1, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17281215=Source.where(j2000_name: '1728+1215').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3635, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.6586, source_id: @a17281215.id, longitude: '17:28:07', latitude: '+12:15:39', frequency_id: @a41_0.id, cols: 31.9, nule: -3.1,zlin: 2.7, temp: -2.1, humidity: 66.0, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3636, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.6638, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a19_25.id, cols: 31.9, nule: -3.1,zlin: -0.5, temp: -2.0, humidity: 66.2, pressure: 984.6, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3636, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.6638, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a21_15.id, cols: 31.9, nule: -3.1,zlin: -0.5, temp: -2.0, humidity: 66.2, pressure: 984.6, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3636, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.6638, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a22_85.id, cols: 31.9, nule: -3.1,zlin: -0.5, temp: -2.0, humidity: 66.1, pressure: 984.6, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3636, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.6638, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a24_75.id, cols: 31.9, nule: -3.1,zlin: -0.5, temp: -2.0, humidity: 66.1, pressure: 984.6, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3637, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.6657, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a19_25.id, cols: 31.9, nule: -3.1,zlin: -0.5, temp: -2.1, humidity: 66.4, pressure: 984.6, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3637, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.6657, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a21_15.id, cols: 31.9, nule: -3.1,zlin: -0.5, temp: -2.0, humidity: 66.5, pressure: 984.6, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3637, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.6657, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a22_85.id, cols: 31.9, nule: -3.1,zlin: -0.5, temp: -2.0, humidity: 66.3, pressure: 984.6, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3637, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.6657, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a24_75.id, cols: 31.9, nule: -3.1,zlin: -0.5, temp: -2.1, humidity: 66.6, pressure: 984.6, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3638, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.67, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a19_25.id, cols: 33.5, nule: 1.2,zlin: -0.5, temp: -2.1, humidity: 66.8, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3638, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.67, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a21_15.id, cols: 33.5, nule: 1.2,zlin: -0.5, temp: -2.1, humidity: 67.0, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3638, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.67, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a22_85.id, cols: 33.5, nule: 1.2,zlin: -0.5, temp: -2.1, humidity: 66.8, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3638, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.67, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a24_75.id, cols: 33.5, nule: 1.2,zlin: -0.5, temp: -2.1, humidity: 66.8, pressure: 984.5, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3639, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.675, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a38_75.id, cols: 34.6, nule: -2.5,zlin: 2.7, temp: -2.1, humidity: 67.1, pressure: 985.0, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3639, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.675, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a36_25.id, cols: 34.6, nule: -2.5,zlin: 2.7, temp: -2.1, humidity: 67.0, pressure: 985.0, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3639, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.675, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a36_0.id, cols: 34.6, nule: -2.5,zlin: 2.7, temp: -2.1, humidity: 67.0, pressure: 985.0, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3640, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.6788, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a38_75.id, cols: 36.0, nule: -0.3,zlin: 2.7, temp: -2.2, humidity: 67.0, pressure: 985.0, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3640, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.6788, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a36_25.id, cols: 36.0, nule: -0.3,zlin: 2.7, temp: -2.2, humidity: 66.9, pressure: 985.0, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3640, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.6788, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a36_0.id, cols: 36.0, nule: -0.3,zlin: 2.7, temp: -2.2, humidity: 67.0, pressure: 985.0, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3641, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.6838, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a43_75.id, cols: 35.7, nule: -3.0,zlin: 2.7, temp: -2.2, humidity: 66.7, pressure: 985.1, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3641, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.6838, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a41_25.id, cols: 35.7, nule: -3.0,zlin: 2.7, temp: -2.3, humidity: 66.7, pressure: 985.0, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3641, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.6838, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a41_0.id, cols: 35.7, nule: -3.0,zlin: 2.7, temp: -2.2, humidity: 66.8, pressure: 985.1, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3642, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.6876, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a43_75.id, cols: 34.9, nule: 0.2,zlin: 2.7, temp: -2.1, humidity: 67.1, pressure: 985.1, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3642, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.6876, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a41_25.id, cols: 34.9, nule: 0.2,zlin: 2.7, temp: -2.2, humidity: 67.0, pressure: 985.1, epoch_id: @a2026_11_27.id)
+@a17510938=Source.where(j2000_name: '1751+0938').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3642, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.6876, source_id: @a17510938.id, longitude: '17:51:32', latitude: '+09:39:00', frequency_id: @a41_0.id, cols: 34.9, nule: 0.2,zlin: 2.7, temp: -2.2, humidity: 67.0, pressure: 985.1, epoch_id: @a2026_11_27.id)
+@a17431935=Source.where(j2000_name: '1743+1935').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3643, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.6928, source_id: @a17431935.id, longitude: '17:43:57', latitude: '+19:35:08', frequency_id: @a16_75.id, cols: 34.9, nule: 0.2,zlin: 3.7, temp: -2.2, humidity: 68.0, pressure: 984.9, epoch_id: @a2026_11_27.id)
+@a17431935=Source.where(j2000_name: '1743+1935').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3643, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.6928, source_id: @a17431935.id, longitude: '17:43:57', latitude: '+19:35:08', frequency_id: @a14_25.id, cols: 34.9, nule: 0.2,zlin: 3.7, temp: -2.1, humidity: 68.1, pressure: 984.9, epoch_id: @a2026_11_27.id)
+@a17431935=Source.where(j2000_name: '1743+1935').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3643, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61371.6928, source_id: @a17431935.id, longitude: '17:43:57', latitude: '+19:35:08', frequency_id: @a14_0.id, cols: 34.9, nule: 0.2,zlin: 3.7, temp: -2.1, humidity: 68.1, pressure: 984.9, epoch_id: @a2026_11_27.id)
+@a17431935=Source.where(j2000_name: '1743+1935').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3644, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.6947, source_id: @a17431935.id, longitude: '17:43:57', latitude: '+19:35:08', frequency_id: @a16_75.id, cols: 34.9, nule: 0.2,zlin: 3.7, temp: -2.2, humidity: 68.1, pressure: 984.9, epoch_id: @a2026_11_27.id)
+@a17431935=Source.where(j2000_name: '1743+1935').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3644, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.6947, source_id: @a17431935.id, longitude: '17:43:57', latitude: '+19:35:08', frequency_id: @a14_25.id, cols: 34.9, nule: 0.2,zlin: 3.7, temp: -2.1, humidity: 68.2, pressure: 984.9, epoch_id: @a2026_11_27.id)
+@a17431935=Source.where(j2000_name: '1743+1935').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3644, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61371.6947, source_id: @a17431935.id, longitude: '17:43:57', latitude: '+19:35:08', frequency_id: @a14_0.id, cols: 34.9, nule: 0.2,zlin: 3.7, temp: -2.2, humidity: 68.1, pressure: 984.9, epoch_id: @a2026_11_27.id)
+@a17431935=Source.where(j2000_name: '1743+1935').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3645, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.6985, source_id: @a17431935.id, longitude: '17:43:57', latitude: '+19:35:08', frequency_id: @a16_75.id, cols: 32.7, nule: -4.6,zlin: 3.7, temp: -2.2, humidity: 68.4, pressure: 984.9, epoch_id: @a2026_11_27.id)
+@a17431935=Source.where(j2000_name: '1743+1935').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3645, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.6985, source_id: @a17431935.id, longitude: '17:43:57', latitude: '+19:35:08', frequency_id: @a14_25.id, cols: 32.7, nule: -4.6,zlin: 3.7, temp: -2.2, humidity: 68.4, pressure: 984.9, epoch_id: @a2026_11_27.id)
+@a17431935=Source.where(j2000_name: '1743+1935').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3645, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61371.6985, source_id: @a17431935.id, longitude: '17:43:57', latitude: '+19:35:08', frequency_id: @a14_0.id, cols: 32.7, nule: -4.6,zlin: 3.7, temp: -2.3, humidity: 68.4, pressure: 984.9, epoch_id: @a2026_11_27.id)
+@a17431935=Source.where(j2000_name: '1743+1935').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3646, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.7035, source_id: @a17431935.id, longitude: '17:43:57', latitude: '+19:35:08', frequency_id: @a19_25.id, cols: 31.9, nule: -7.8,zlin: -0.5, temp: -2.3, humidity: 69.4, pressure: 984.9, epoch_id: @a2026_11_27.id)
+@a17431935=Source.where(j2000_name: '1743+1935').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3646, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.7035, source_id: @a17431935.id, longitude: '17:43:57', latitude: '+19:35:08', frequency_id: @a21_15.id, cols: 31.9, nule: -7.8,zlin: -0.5, temp: -2.2, humidity: 68.9, pressure: 984.9, epoch_id: @a2026_11_27.id)
+@a17431935=Source.where(j2000_name: '1743+1935').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3646, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.7035, source_id: @a17431935.id, longitude: '17:43:57', latitude: '+19:35:08', frequency_id: @a22_85.id, cols: 31.9, nule: -7.8,zlin: -0.5, temp: -2.3, humidity: 69.3, pressure: 984.9, epoch_id: @a2026_11_27.id)
+@a17431935=Source.where(j2000_name: '1743+1935').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3646, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.7035, source_id: @a17431935.id, longitude: '17:43:57', latitude: '+19:35:08', frequency_id: @a24_75.id, cols: 31.9, nule: -7.8,zlin: -0.5, temp: -2.2, humidity: 69.2, pressure: 984.9, epoch_id: @a2026_11_27.id)
+@a17431935=Source.where(j2000_name: '1743+1935').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3647, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.7072, source_id: @a17431935.id, longitude: '17:43:57', latitude: '+19:35:08', frequency_id: @a19_25.id, cols: 33.8, nule: -3.9,zlin: -0.5, temp: -2.4, humidity: 69.4, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a17431935=Source.where(j2000_name: '1743+1935').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3647, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.7072, source_id: @a17431935.id, longitude: '17:43:57', latitude: '+19:35:08', frequency_id: @a21_15.id, cols: 33.8, nule: -3.9,zlin: -0.5, temp: -2.3, humidity: 69.5, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a17431935=Source.where(j2000_name: '1743+1935').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3647, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.7072, source_id: @a17431935.id, longitude: '17:43:57', latitude: '+19:35:08', frequency_id: @a22_85.id, cols: 33.8, nule: -3.9,zlin: -0.5, temp: -2.4, humidity: 69.5, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a17431935=Source.where(j2000_name: '1743+1935').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3647, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.7072, source_id: @a17431935.id, longitude: '17:43:57', latitude: '+19:35:08', frequency_id: @a24_75.id, cols: 33.8, nule: -3.9,zlin: -0.5, temp: -2.3, humidity: 69.5, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a18133144=Source.where(j2000_name: '1813+3144').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3648, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.7131, source_id: @a18133144.id, longitude: '18:13:35', latitude: '+31:44:17', frequency_id: @a16_75.id, cols: 32.3, nule: -7.0,zlin: 3.7, temp: -2.4, humidity: 69.7, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a18133144=Source.where(j2000_name: '1813+3144').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3648, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.7131, source_id: @a18133144.id, longitude: '18:13:35', latitude: '+31:44:17', frequency_id: @a14_25.id, cols: 32.3, nule: -7.0,zlin: 3.7, temp: -2.5, humidity: 69.6, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a18133144=Source.where(j2000_name: '1813+3144').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3648, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61371.7131, source_id: @a18133144.id, longitude: '18:13:35', latitude: '+31:44:17', frequency_id: @a14_0.id, cols: 32.3, nule: -7.0,zlin: 3.7, temp: -2.6, humidity: 69.8, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a18133144=Source.where(j2000_name: '1813+3144').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3649, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.7169, source_id: @a18133144.id, longitude: '18:13:35', latitude: '+31:44:17', frequency_id: @a16_75.id, cols: 32.3, nule: -7.0,zlin: 3.7, temp: -2.5, humidity: 70.0, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a18133144=Source.where(j2000_name: '1813+3144').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3649, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.7169, source_id: @a18133144.id, longitude: '18:13:35', latitude: '+31:44:17', frequency_id: @a14_25.id, cols: 32.3, nule: -7.0,zlin: 3.7, temp: -2.6, humidity: 69.7, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a18133144=Source.where(j2000_name: '1813+3144').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3649, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61371.7169, source_id: @a18133144.id, longitude: '18:13:35', latitude: '+31:44:17', frequency_id: @a14_0.id, cols: 32.3, nule: -7.0,zlin: 3.7, temp: -2.5, humidity: 69.8, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a18133144=Source.where(j2000_name: '1813+3144').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3650, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.7206, source_id: @a18133144.id, longitude: '18:13:35', latitude: '+31:44:17', frequency_id: @a16_75.id, cols: 32.3, nule: -7.0,zlin: 3.7, temp: -2.8, humidity: 70.4, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a18133144=Source.where(j2000_name: '1813+3144').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3650, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.7206, source_id: @a18133144.id, longitude: '18:13:35', latitude: '+31:44:17', frequency_id: @a14_25.id, cols: 32.3, nule: -7.0,zlin: 3.7, temp: -2.6, humidity: 70.0, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a18133144=Source.where(j2000_name: '1813+3144').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3650, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61371.7206, source_id: @a18133144.id, longitude: '18:13:35', latitude: '+31:44:17', frequency_id: @a14_0.id, cols: 32.3, nule: -7.0,zlin: 3.7, temp: -2.7, humidity: 70.2, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a18133144=Source.where(j2000_name: '1813+3144').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3651, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.7249, source_id: @a18133144.id, longitude: '18:13:35', latitude: '+31:44:17', frequency_id: @a16_75.id, cols: 19.8, nule: -6.9,zlin: 3.7, temp: -2.8, humidity: 70.7, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a18133144=Source.where(j2000_name: '1813+3144').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3651, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.7249, source_id: @a18133144.id, longitude: '18:13:35', latitude: '+31:44:17', frequency_id: @a14_25.id, cols: 19.8, nule: -6.9,zlin: 3.7, temp: -2.8, humidity: 70.7, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a18133144=Source.where(j2000_name: '1813+3144').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3651, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61371.7249, source_id: @a18133144.id, longitude: '18:13:35', latitude: '+31:44:17', frequency_id: @a14_0.id, cols: 19.8, nule: -6.9,zlin: 3.7, temp: -2.8, humidity: 70.7, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a18133144=Source.where(j2000_name: '1813+3144').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3652, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.73, source_id: @a18133144.id, longitude: '18:13:35', latitude: '+31:44:17', frequency_id: @a19_25.id, cols: 19.8, nule: -6.9,zlin: -0.5, temp: -3.1, humidity: 71.8, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a18133144=Source.where(j2000_name: '1813+3144').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3652, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.73, source_id: @a18133144.id, longitude: '18:13:35', latitude: '+31:44:17', frequency_id: @a21_15.id, cols: 19.8, nule: -6.9,zlin: -0.5, temp: -3.2, humidity: 72.0, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a18133144=Source.where(j2000_name: '1813+3144').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3652, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.73, source_id: @a18133144.id, longitude: '18:13:35', latitude: '+31:44:17', frequency_id: @a22_85.id, cols: 19.8, nule: -6.9,zlin: -0.5, temp: -3.0, humidity: 71.9, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a18133144=Source.where(j2000_name: '1813+3144').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3652, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.73, source_id: @a18133144.id, longitude: '18:13:35', latitude: '+31:44:17', frequency_id: @a24_75.id, cols: 19.8, nule: -6.9,zlin: -0.5, temp: -3.1, humidity: 71.8, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a18133144=Source.where(j2000_name: '1813+3144').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3653, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.7339, source_id: @a18133144.id, longitude: '18:13:35', latitude: '+31:44:17', frequency_id: @a19_25.id, cols: 20.0, nule: -7.1,zlin: -0.5, temp: -3.5, humidity: 72.7, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a18133144=Source.where(j2000_name: '1813+3144').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3653, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.7339, source_id: @a18133144.id, longitude: '18:13:35', latitude: '+31:44:17', frequency_id: @a21_15.id, cols: 20.0, nule: -7.1,zlin: -0.5, temp: -3.5, humidity: 72.6, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a18133144=Source.where(j2000_name: '1813+3144').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3653, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.7339, source_id: @a18133144.id, longitude: '18:13:35', latitude: '+31:44:17', frequency_id: @a22_85.id, cols: 20.0, nule: -7.1,zlin: -0.5, temp: -3.3, humidity: 72.3, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a18133144=Source.where(j2000_name: '1813+3144').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3653, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.7339, source_id: @a18133144.id, longitude: '18:13:35', latitude: '+31:44:17', frequency_id: @a24_75.id, cols: 20.0, nule: -7.1,zlin: -0.5, temp: -3.4, humidity: 72.5, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a17285013=Source.where(j2000_name: '1728+5013').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3654, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.7393, source_id: @a17285013.id, longitude: '17:28:18', latitude: '+50:13:10', frequency_id: @a16_75.id, cols: 14.5, nule: -5.3,zlin: 3.7, temp: -3.4, humidity: 73.5, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a17285013=Source.where(j2000_name: '1728+5013').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3654, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.7393, source_id: @a17285013.id, longitude: '17:28:18', latitude: '+50:13:10', frequency_id: @a14_25.id, cols: 14.5, nule: -5.3,zlin: 3.7, temp: -3.5, humidity: 73.6, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a17285013=Source.where(j2000_name: '1728+5013').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3654, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61371.7393, source_id: @a17285013.id, longitude: '17:28:18', latitude: '+50:13:10', frequency_id: @a14_0.id, cols: 14.5, nule: -5.3,zlin: 3.7, temp: -3.4, humidity: 73.5, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a17285013=Source.where(j2000_name: '1728+5013').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3655, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.7432, source_id: @a17285013.id, longitude: '17:28:18', latitude: '+50:13:10', frequency_id: @a16_75.id, cols: 29.1, nule: -10.4,zlin: 3.7, temp: -3.6, humidity: 74.2, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a17285013=Source.where(j2000_name: '1728+5013').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3655, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.7432, source_id: @a17285013.id, longitude: '17:28:18', latitude: '+50:13:10', frequency_id: @a14_25.id, cols: 29.1, nule: -10.4,zlin: 3.7, temp: -3.6, humidity: 74.3, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a17285013=Source.where(j2000_name: '1728+5013').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3655, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61371.7432, source_id: @a17285013.id, longitude: '17:28:18', latitude: '+50:13:10', frequency_id: @a14_0.id, cols: 29.1, nule: -10.4,zlin: 3.7, temp: -3.6, humidity: 74.2, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a17285013=Source.where(j2000_name: '1728+5013').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3656, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.7482, source_id: @a17285013.id, longitude: '17:28:18', latitude: '+50:13:10', frequency_id: @a19_25.id, cols: 25.2, nule: -9.8,zlin: -0.5, temp: -4.2, humidity: 74.7, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a17285013=Source.where(j2000_name: '1728+5013').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3656, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.7482, source_id: @a17285013.id, longitude: '17:28:18', latitude: '+50:13:10', frequency_id: @a21_15.id, cols: 25.2, nule: -9.8,zlin: -0.5, temp: -4.3, humidity: 75.0, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a17285013=Source.where(j2000_name: '1728+5013').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3656, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.7482, source_id: @a17285013.id, longitude: '17:28:18', latitude: '+50:13:10', frequency_id: @a22_85.id, cols: 25.2, nule: -9.8,zlin: -0.5, temp: -4.2, humidity: 74.8, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a17285013=Source.where(j2000_name: '1728+5013').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3656, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.7482, source_id: @a17285013.id, longitude: '17:28:18', latitude: '+50:13:10', frequency_id: @a24_75.id, cols: 25.2, nule: -9.8,zlin: -0.5, temp: -4.3, humidity: 75.1, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a17285013=Source.where(j2000_name: '1728+5013').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3657, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.752, source_id: @a17285013.id, longitude: '17:28:18', latitude: '+50:13:10', frequency_id: @a19_25.id, cols: 24.2, nule: -6.0,zlin: -0.5, temp: -4.4, humidity: 75.6, pressure: 985.9, epoch_id: @a2026_11_27.id)
+@a17285013=Source.where(j2000_name: '1728+5013').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3657, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.752, source_id: @a17285013.id, longitude: '17:28:18', latitude: '+50:13:10', frequency_id: @a21_15.id, cols: 24.2, nule: -6.0,zlin: -0.5, temp: -4.3, humidity: 75.3, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@a17285013=Source.where(j2000_name: '1728+5013').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3657, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.752, source_id: @a17285013.id, longitude: '17:28:18', latitude: '+50:13:10', frequency_id: @a22_85.id, cols: 24.2, nule: -6.0,zlin: -0.5, temp: -4.3, humidity: 75.5, pressure: 985.7, epoch_id: @a2026_11_27.id)
+@a17285013=Source.where(j2000_name: '1728+5013').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3657, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.752, source_id: @a17285013.id, longitude: '17:28:18', latitude: '+50:13:10', frequency_id: @a24_75.id, cols: 24.2, nule: -6.0,zlin: -0.5, temp: -4.3, humidity: 75.3, pressure: 985.4, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3658, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61371.7575, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a8_05.id, cols: 30.2, nule: -6.7,zlin: 2.5, temp: -4.5, humidity: 76.2, pressure: 985.8, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3658, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61371.7575, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a6_55.id, cols: 30.2, nule: -6.7,zlin: 2.5, temp: -4.5, humidity: 76.2, pressure: 985.8, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3658, febe: 'S45mm-EDDPOL', n_scans: 4, mjd: 61371.7575, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a6_3.id, cols: 30.2, nule: -6.7,zlin: 2.5, temp: -4.5, humidity: 76.2, pressure: 985.8, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3659, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61371.7595, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a8_05.id, cols: 30.2, nule: -6.7,zlin: 2.5, temp: -4.6, humidity: 76.4, pressure: 985.8, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3659, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61371.7595, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a6_55.id, cols: 30.2, nule: -6.7,zlin: 2.5, temp: -4.6, humidity: 76.4, pressure: 985.8, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3659, febe: 'S45mm-EDDPOL', n_scans: 4, mjd: 61371.7595, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a6_3.id, cols: 30.2, nule: -6.7,zlin: 2.5, temp: -4.6, humidity: 76.3, pressure: 985.8, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3661, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61371.7636, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a8_05.id, cols: 7.1, nule: -5.1,zlin: -0.3, temp: -4.6, humidity: 76.9, pressure: 985.8, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3661, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61371.7636, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a6_55.id, cols: 7.1, nule: -5.1,zlin: -0.3, temp: -4.6, humidity: 77.1, pressure: 985.8, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3661, febe: 'S45mm-EDDPOL', n_scans: 4, mjd: 61371.7636, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a6_3.id, cols: 7.1, nule: -5.1,zlin: -0.3, temp: -4.7, humidity: 77.1, pressure: 985.8, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3662, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61371.7657, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a8_05.id, cols: 8.8, nule: -7.9,zlin: -0.3, temp: -4.7, humidity: 77.1, pressure: 985.8, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3662, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61371.7657, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a6_55.id, cols: 8.8, nule: -7.9,zlin: -0.3, temp: -4.7, humidity: 77.4, pressure: 985.8, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3662, febe: 'S45mm-EDDPOL', n_scans: 4, mjd: 61371.7657, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a6_3.id, cols: 8.8, nule: -7.9,zlin: -0.3, temp: -4.7, humidity: 77.3, pressure: 985.8, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3663, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.769, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a16_75.id, cols: 9.1, nule: -7.3,zlin: 3.7, temp: -4.8, humidity: 77.4, pressure: 985.8, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3663, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.769, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a14_25.id, cols: 9.1, nule: -7.3,zlin: 3.7, temp: -4.8, humidity: 77.3, pressure: 985.8, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3663, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61371.769, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a14_0.id, cols: 9.1, nule: -7.3,zlin: 3.7, temp: -4.8, humidity: 77.3, pressure: 985.8, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3665, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.773, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a16_75.id, cols: 8.4, nule: -4.5,zlin: 0.6, temp: -4.9, humidity: 77.3, pressure: 985.8, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3665, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.773, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a14_25.id, cols: 8.4, nule: -4.5,zlin: 0.6, temp: -4.9, humidity: 77.3, pressure: 985.8, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3665, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61371.773, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a14_0.id, cols: 8.4, nule: -4.5,zlin: 0.6, temp: -4.9, humidity: 77.3, pressure: 985.8, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3666, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.775, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a16_75.id, cols: 12.9, nule: -4.5,zlin: 0.6, temp: -5.1, humidity: 77.6, pressure: 985.8, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3666, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.775, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a14_25.id, cols: 12.9, nule: -4.5,zlin: 0.6, temp: -5.1, humidity: 77.5, pressure: 985.8, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3666, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61371.775, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a14_0.id, cols: 12.9, nule: -4.5,zlin: 0.6, temp: -5.1, humidity: 77.6, pressure: 985.8, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3667, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.7782, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a19_25.id, cols: 12.9, nule: -4.1,zlin: -0.5, temp: -5.2, humidity: 78.1, pressure: 986.3, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3667, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.7782, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a21_15.id, cols: 12.9, nule: -4.1,zlin: -0.5, temp: -5.1, humidity: 78.2, pressure: 986.3, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3667, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.7782, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a22_85.id, cols: 12.9, nule: -4.1,zlin: -0.5, temp: -5.2, humidity: 78.0, pressure: 986.3, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3667, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.7782, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a24_75.id, cols: 12.9, nule: -4.1,zlin: -0.5, temp: -5.2, humidity: 78.0, pressure: 986.3, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3669, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.7823, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a19_25.id, cols: 8.3, nule: -1.1,zlin: -3.3, temp: -5.3, humidity: 79.4, pressure: 986.3, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3669, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.7823, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a21_15.id, cols: 8.3, nule: -1.1,zlin: -3.3, temp: -5.2, humidity: 79.3, pressure: 986.3, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3669, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.7823, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a22_85.id, cols: 8.3, nule: -1.1,zlin: -3.3, temp: -5.2, humidity: 79.0, pressure: 986.3, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3669, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.7823, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a24_75.id, cols: 8.3, nule: -1.1,zlin: -3.3, temp: -5.2, humidity: 79.0, pressure: 986.3, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3670, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.7842, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a19_25.id, cols: 9.9, nule: -3.4,zlin: -3.3, temp: -5.2, humidity: 79.7, pressure: 986.3, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3670, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.7842, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a21_15.id, cols: 9.9, nule: -3.4,zlin: -3.3, temp: -5.2, humidity: 80.2, pressure: 986.3, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3670, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.7842, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a22_85.id, cols: 9.9, nule: -3.4,zlin: -3.3, temp: -5.3, humidity: 80.0, pressure: 986.3, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3670, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.7842, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a24_75.id, cols: 9.9, nule: -3.4,zlin: -3.3, temp: -5.2, humidity: 80.0, pressure: 986.3, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3671, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.7891, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a38_75.id, cols: 10.8, nule: -4.0,zlin: 2.7, temp: -5.5, humidity: 80.3, pressure: 986.4, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3671, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.7891, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a36_25.id, cols: 10.8, nule: -4.0,zlin: 2.7, temp: -5.4, humidity: 80.2, pressure: 986.4, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3671, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.7891, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a36_0.id, cols: 10.8, nule: -4.0,zlin: 2.7, temp: -5.4, humidity: 80.2, pressure: 986.4, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3673, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.7943, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a38_75.id, cols: 6.6, nule: -3.2,zlin: -0.5, temp: -5.7, humidity: 81.1, pressure: 986.4, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3673, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.7943, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a36_25.id, cols: 6.6, nule: -3.2,zlin: -0.5, temp: -5.6, humidity: 81.2, pressure: 986.4, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3673, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.7943, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a36_0.id, cols: 6.6, nule: -3.2,zlin: -0.5, temp: -5.6, humidity: 81.2, pressure: 986.4, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3674, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.7979, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a38_75.id, cols: 9.1, nule: -4.5,zlin: -0.5, temp: -5.8, humidity: 80.9, pressure: 986.4, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3674, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.7979, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a36_25.id, cols: 9.1, nule: -4.5,zlin: -0.5, temp: -5.7, humidity: 81.1, pressure: 986.4, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3674, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.7979, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a36_0.id, cols: 9.1, nule: -4.5,zlin: -0.5, temp: -5.7, humidity: 81.0, pressure: 986.4, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3675, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.8027, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a43_75.id, cols: 9.9, nule: -4.1,zlin: -0.5, temp: -5.6, humidity: 82.0, pressure: 986.4, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3675, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.8027, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a41_25.id, cols: 9.9, nule: -4.1,zlin: -0.5, temp: -5.8, humidity: 82.3, pressure: 986.3, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3675, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.8027, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a41_0.id, cols: 9.9, nule: -4.1,zlin: -0.5, temp: -5.8, humidity: 82.0, pressure: 986.3, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3676, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.8062, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a43_75.id, cols: 9.2, nule: -4.6,zlin: -0.5, temp: -5.9, humidity: 82.6, pressure: 986.3, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3676, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.8062, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a41_25.id, cols: 9.2, nule: -4.6,zlin: -0.5, temp: -5.8, humidity: 83.0, pressure: 986.3, epoch_id: @a2026_11_27.id)
+@aNGC7027=Source.where(j2000_name: 'NGC7027').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3676, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.8062, source_id: @aNGC7027.id, longitude: '21:07:01', latitude: '+42:14:09', frequency_id: @a41_0.id, cols: 9.2, nule: -4.6,zlin: -0.5, temp: -5.8, humidity: 82.8, pressure: 986.3, epoch_id: @a2026_11_27.id)
+@a21192402=Source.where(j2000_name: '2119+2402').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3677, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61371.8113, source_id: @a21192402.id, longitude: '21:19:52', latitude: '+24:02:07', frequency_id: @a8_05.id, cols: 11.5, nule: -5.2,zlin: -0.3, temp: -5.8, humidity: 83.3, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a21192402=Source.where(j2000_name: '2119+2402').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3677, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61371.8113, source_id: @a21192402.id, longitude: '21:19:52', latitude: '+24:02:07', frequency_id: @a6_55.id, cols: 11.5, nule: -5.2,zlin: -0.3, temp: -6.1, humidity: 83.5, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a21192402=Source.where(j2000_name: '2119+2402').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3677, febe: 'S45mm-EDDPOL', n_scans: 8, mjd: 61371.8113, source_id: @a21192402.id, longitude: '21:19:52', latitude: '+24:02:07', frequency_id: @a6_3.id, cols: 11.5, nule: -5.2,zlin: -0.3, temp: -5.9, humidity: 83.3, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a21192402=Source.where(j2000_name: '2119+2402').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3678, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61371.8162, source_id: @a21192402.id, longitude: '21:19:52', latitude: '+24:02:07', frequency_id: @a8_05.id, cols: 20.0, nule: -4.0,zlin: -0.3, temp: -6.1, humidity: 83.8, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a21192402=Source.where(j2000_name: '2119+2402').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3678, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61371.8162, source_id: @a21192402.id, longitude: '21:19:52', latitude: '+24:02:07', frequency_id: @a6_55.id, cols: 20.0, nule: -4.0,zlin: -0.3, temp: -6.2, humidity: 83.9, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a21192402=Source.where(j2000_name: '2119+2402').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3678, febe: 'S45mm-EDDPOL', n_scans: 8, mjd: 61371.8162, source_id: @a21192402.id, longitude: '21:19:52', latitude: '+24:02:07', frequency_id: @a6_3.id, cols: 20.0, nule: -4.0,zlin: -0.3, temp: -6.2, humidity: 83.8, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a21252442=Source.where(j2000_name: '2125+2442').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3679, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61371.8213, source_id: @a21252442.id, longitude: '21:25:26', latitude: '+24:42:03', frequency_id: @a8_05.id, cols: 18.5, nule: -2.9,zlin: -0.3, temp: -6.3, humidity: 83.7, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a21252442=Source.where(j2000_name: '2125+2442').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3679, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61371.8213, source_id: @a21252442.id, longitude: '21:25:26', latitude: '+24:42:03', frequency_id: @a6_55.id, cols: 18.5, nule: -2.9,zlin: -0.3, temp: -6.3, humidity: 83.7, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a21252442=Source.where(j2000_name: '2125+2442').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3679, febe: 'S45mm-EDDPOL', n_scans: 8, mjd: 61371.8213, source_id: @a21252442.id, longitude: '21:25:26', latitude: '+24:42:03', frequency_id: @a6_3.id, cols: 18.5, nule: -2.9,zlin: -0.3, temp: -6.3, humidity: 83.5, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a21252442=Source.where(j2000_name: '2125+2442').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3680, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61371.8252, source_id: @a21252442.id, longitude: '21:25:26', latitude: '+24:42:03', frequency_id: @a8_05.id, cols: 28.2, nule: -0.6,zlin: -0.3, temp: -6.2, humidity: 83.4, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a21252442=Source.where(j2000_name: '2125+2442').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3680, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61371.8252, source_id: @a21252442.id, longitude: '21:25:26', latitude: '+24:42:03', frequency_id: @a6_55.id, cols: 28.2, nule: -0.6,zlin: -0.3, temp: -6.3, humidity: 83.7, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a21252442=Source.where(j2000_name: '2125+2442').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3680, febe: 'S45mm-EDDPOL', n_scans: 8, mjd: 61371.8252, source_id: @a21252442.id, longitude: '21:25:26', latitude: '+24:42:03', frequency_id: @a6_3.id, cols: 28.2, nule: -0.6,zlin: -0.3, temp: -6.2, humidity: 83.4, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3681, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.8331, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a19_25.id, cols: 34.0, nule: -3.4,zlin: -3.3, temp: -6.1, humidity: 84.2, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3681, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.8331, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a21_15.id, cols: 34.0, nule: -3.4,zlin: -3.3, temp: -6.2, humidity: 84.3, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3681, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.8331, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a22_85.id, cols: 34.0, nule: -3.4,zlin: -3.3, temp: -6.1, humidity: 84.2, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3681, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.8331, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a24_75.id, cols: 34.0, nule: -3.4,zlin: -3.3, temp: -6.2, humidity: 84.3, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3682, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.8351, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a19_25.id, cols: 34.0, nule: -3.4,zlin: -3.3, temp: -6.2, humidity: 84.4, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3682, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.8351, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a21_15.id, cols: 34.0, nule: -3.4,zlin: -3.3, temp: -6.1, humidity: 84.4, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3682, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.8351, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a22_85.id, cols: 34.0, nule: -3.4,zlin: -3.3, temp: -6.0, humidity: 84.4, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3682, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.8351, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a24_75.id, cols: 34.0, nule: -3.4,zlin: -3.3, temp: -6.0, humidity: 84.4, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3684, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.84, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a19_25.id, cols: 21.0, nule: -24.1,zlin: -3.3, temp: -6.1, humidity: 84.8, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3684, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.84, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a21_15.id, cols: 21.0, nule: -24.1,zlin: -3.3, temp: -6.1, humidity: 85.1, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3684, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.84, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a22_85.id, cols: 21.0, nule: -24.1,zlin: -3.3, temp: -6.0, humidity: 85.2, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3684, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.84, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a24_75.id, cols: 21.0, nule: -24.1,zlin: -3.3, temp: -6.1, humidity: 85.1, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3685, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.8455, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a38_75.id, cols: 23.2, nule: -25.5,zlin: -0.5, temp: -6.2, humidity: 85.4, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3685, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.8455, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a36_25.id, cols: 23.2, nule: -25.5,zlin: -0.5, temp: -6.3, humidity: 85.6, pressure: 986.7, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3685, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.8455, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a36_0.id, cols: 23.2, nule: -25.5,zlin: -0.5, temp: -6.2, humidity: 85.4, pressure: 986.8, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3686, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.8496, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a38_75.id, cols: 21.1, nule: -30.5,zlin: -0.5, temp: -6.4, humidity: 85.7, pressure: 986.7, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3686, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.8496, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a36_25.id, cols: 21.1, nule: -30.5,zlin: -0.5, temp: -6.5, humidity: 85.8, pressure: 986.7, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3686, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.8496, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a36_0.id, cols: 21.1, nule: -30.5,zlin: -0.5, temp: -6.5, humidity: 85.8, pressure: 986.7, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3687, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.8537, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a38_75.id, cols: 21.1, nule: -30.5,zlin: -0.5, temp: -6.4, humidity: 85.5, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3687, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.8537, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a36_25.id, cols: 21.1, nule: -30.5,zlin: -0.5, temp: -6.4, humidity: 85.2, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3687, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.8537, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a36_0.id, cols: 21.1, nule: -30.5,zlin: -0.5, temp: -6.3, humidity: 85.5, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3688, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.8578, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a38_75.id, cols: 22.6, nule: -34.4,zlin: -0.5, temp: -6.5, humidity: 84.8, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3688, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.8578, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a36_25.id, cols: 22.6, nule: -34.4,zlin: -0.5, temp: -6.4, humidity: 85.3, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3688, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.8578, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a36_0.id, cols: 22.6, nule: -34.4,zlin: -0.5, temp: -6.5, humidity: 84.8, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3689, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.8631, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a43_75.id, cols: 22.6, nule: -34.3,zlin: -0.5, temp: -6.4, humidity: 85.1, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3689, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.8631, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a41_25.id, cols: 22.6, nule: -34.3,zlin: -0.5, temp: -6.4, humidity: 85.1, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3689, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.8631, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a41_0.id, cols: 22.6, nule: -34.3,zlin: -0.5, temp: -6.3, humidity: 85.2, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3690, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.8673, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a43_75.id, cols: 23.6, nule: -35.9,zlin: -0.5, temp: -6.4, humidity: 85.3, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3690, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.8673, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a41_25.id, cols: 23.6, nule: -35.9,zlin: -0.5, temp: -6.5, humidity: 85.3, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02111051=Source.where(j2000_name: '0211+1051').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3690, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.8673, source_id: @a02111051.id, longitude: '02:11:13', latitude: '+10:51:34', frequency_id: @a41_0.id, cols: 23.6, nule: -35.9,zlin: -0.5, temp: -6.4, humidity: 85.3, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3691, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.8727, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a16_75.id, cols: 23.6, nule: -35.9,zlin: 0.6, temp: -6.4, humidity: 87.3, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3691, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.8727, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a14_25.id, cols: 23.6, nule: -35.9,zlin: 0.6, temp: -6.5, humidity: 86.8, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3691, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61371.8727, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a14_0.id, cols: 23.6, nule: -35.9,zlin: 0.6, temp: -6.5, humidity: 86.8, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3692, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.8747, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a16_75.id, cols: 23.6, nule: -35.9,zlin: 0.6, temp: -6.4, humidity: 87.5, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3692, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.8747, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a14_25.id, cols: 23.6, nule: -35.9,zlin: 0.6, temp: -6.4, humidity: 87.7, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3692, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61371.8747, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a14_0.id, cols: 23.6, nule: -35.9,zlin: 0.6, temp: -6.3, humidity: 88.2, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3693, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.8787, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a16_75.id, cols: 27.8, nule: -8.4,zlin: 0.6, temp: -6.3, humidity: 88.4, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3693, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.8787, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a14_25.id, cols: 27.8, nule: -8.4,zlin: 0.6, temp: -6.3, humidity: 88.4, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3693, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61371.8787, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a14_0.id, cols: 27.8, nule: -8.4,zlin: 0.6, temp: -6.3, humidity: 88.4, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3694, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.8841, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a19_25.id, cols: 30.4, nule: -12.0,zlin: -3.3, temp: -6.3, humidity: 89.2, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3694, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.8841, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a21_15.id, cols: 30.4, nule: -12.0,zlin: -3.3, temp: -6.3, humidity: 89.2, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3694, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.8841, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a22_85.id, cols: 30.4, nule: -12.0,zlin: -3.3, temp: -6.4, humidity: 89.2, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3694, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.8841, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a24_75.id, cols: 30.4, nule: -12.0,zlin: -3.3, temp: -6.3, humidity: 89.2, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3695, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.886, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a19_25.id, cols: 30.4, nule: -12.0,zlin: -3.3, temp: -6.5, humidity: 89.4, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3695, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.886, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a21_15.id, cols: 30.4, nule: -12.0,zlin: -3.3, temp: -6.6, humidity: 89.6, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3695, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.886, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a22_85.id, cols: 30.4, nule: -12.0,zlin: -3.3, temp: -6.5, humidity: 89.4, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3695, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.886, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a24_75.id, cols: 30.4, nule: -12.0,zlin: -3.3, temp: -6.5, humidity: 89.7, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3696, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.8902, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a19_25.id, cols: 30.4, nule: -12.2,zlin: -3.3, temp: -6.7, humidity: 89.8, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3696, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.8902, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a21_15.id, cols: 30.4, nule: -12.2,zlin: -3.3, temp: -6.9, humidity: 90.1, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3696, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.8902, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a22_85.id, cols: 30.4, nule: -12.2,zlin: -3.3, temp: -6.7, humidity: 89.8, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3696, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.8902, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a24_75.id, cols: 30.4, nule: -12.2,zlin: -3.3, temp: -6.8, humidity: 90.3, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3697, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.8954, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a38_75.id, cols: 29.9, nule: -12.2,zlin: -0.5, temp: -7.0, humidity: 91.2, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3697, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.8954, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a36_25.id, cols: 29.9, nule: -12.2,zlin: -0.5, temp: -7.0, humidity: 91.4, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3697, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.8954, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a36_0.id, cols: 29.9, nule: -12.2,zlin: -0.5, temp: -7.0, humidity: 91.2, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3698, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.8996, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a38_75.id, cols: 27.7, nule: -8.7,zlin: -0.5, temp: -7.0, humidity: 91.8, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3698, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.8996, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a36_25.id, cols: 27.7, nule: -8.7,zlin: -0.5, temp: -7.0, humidity: 91.6, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a02170144=Source.where(j2000_name: '0217+0144').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3698, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.8996, source_id: @a02170144.id, longitude: '02:17:48', latitude: '+01:44:49', frequency_id: @a36_0.id, cols: 27.7, nule: -8.7,zlin: -0.5, temp: -6.9, humidity: 91.6, pressure: 987.2, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3699, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61371.9052, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a8_05.id, cols: 27.9, nule: -7.0,zlin: -0.3, temp: -7.0, humidity: 91.9, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3699, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61371.9052, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a6_55.id, cols: 27.9, nule: -7.0,zlin: -0.3, temp: -7.0, humidity: 91.9, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3699, febe: 'S45mm-EDDPOL', n_scans: 4, mjd: 61371.9052, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a6_3.id, cols: 27.9, nule: -7.0,zlin: -0.3, temp: -6.9, humidity: 91.8, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3700, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61371.9071, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a8_05.id, cols: 27.9, nule: -7.0,zlin: -0.3, temp: -6.8, humidity: 91.9, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3700, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61371.9071, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a6_55.id, cols: 27.9, nule: -7.0,zlin: -0.3, temp: -6.9, humidity: 92.3, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3700, febe: 'S45mm-EDDPOL', n_scans: 8, mjd: 61371.9071, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a6_3.id, cols: 27.9, nule: -7.0,zlin: -0.3, temp: -6.8, humidity: 92.0, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3701, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61371.9111, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a8_05.id, cols: 33.7, nule: 4.8,zlin: -0.3, temp: -6.9, humidity: 92.7, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3701, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61371.9111, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a6_55.id, cols: 33.7, nule: 4.8,zlin: -0.3, temp: -7.1, humidity: 92.8, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3701, febe: 'S45mm-EDDPOL', n_scans: 8, mjd: 61371.9111, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a6_3.id, cols: 33.7, nule: 4.8,zlin: -0.3, temp: -7.1, humidity: 92.8, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3702, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.916, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a16_75.id, cols: 30.8, nule: 5.1,zlin: 0.6, temp: -7.1, humidity: 92.9, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3702, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.916, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a14_25.id, cols: 30.8, nule: 5.1,zlin: 0.6, temp: -7.1, humidity: 93.0, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3702, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61371.916, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a14_0.id, cols: 30.8, nule: 5.1,zlin: 0.6, temp: -7.1, humidity: 93.0, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3703, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.9179, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a16_75.id, cols: 30.8, nule: 5.1,zlin: 0.6, temp: -7.0, humidity: 93.0, pressure: 987.6, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3703, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.9179, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a14_25.id, cols: 30.8, nule: 5.1,zlin: 0.6, temp: -7.0, humidity: 93.1, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3703, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61371.9179, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a14_0.id, cols: 30.8, nule: 5.1,zlin: 0.6, temp: -7.3, humidity: 93.2, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3704, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.9218, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a16_75.id, cols: 29.6, nule: 12.8,zlin: 0.6, temp: -7.2, humidity: 93.3, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3704, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.9218, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a14_25.id, cols: 29.6, nule: 12.8,zlin: 0.6, temp: -6.8, humidity: 93.3, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3704, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61371.9218, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a14_0.id, cols: 29.6, nule: 12.8,zlin: 0.6, temp: -7.0, humidity: 93.3, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3705, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.9268, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a19_25.id, cols: 29.0, nule: 9.9,zlin: -3.3, temp: -6.7, humidity: 93.0, pressure: 987.6, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3705, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.9268, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a21_15.id, cols: 29.0, nule: 9.9,zlin: -3.3, temp: -6.7, humidity: 93.1, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3705, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.9268, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a22_85.id, cols: 29.0, nule: 9.9,zlin: -3.3, temp: -6.8, humidity: 93.0, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3705, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.9268, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a24_75.id, cols: 29.0, nule: 9.9,zlin: -3.3, temp: -6.7, humidity: 93.1, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3706, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9286, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a19_25.id, cols: 29.0, nule: 9.9,zlin: -3.3, temp: -6.8, humidity: 93.2, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3706, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9286, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a21_15.id, cols: 29.0, nule: 9.9,zlin: -3.3, temp: -6.8, humidity: 93.2, pressure: 987.6, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3706, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9286, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a22_85.id, cols: 29.0, nule: 9.9,zlin: -3.3, temp: -6.7, humidity: 93.2, pressure: 987.6, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3706, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9286, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a24_75.id, cols: 29.0, nule: 9.9,zlin: -3.3, temp: -6.8, humidity: 93.3, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3707, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9323, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a19_25.id, cols: 30.2, nule: 11.6,zlin: -3.3, temp: -6.8, humidity: 93.1, pressure: 987.6, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3707, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9323, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a21_15.id, cols: 30.2, nule: 11.6,zlin: -3.3, temp: -6.8, humidity: 93.0, pressure: 987.6, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3707, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9323, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a22_85.id, cols: 30.2, nule: 11.6,zlin: -3.3, temp: -6.8, humidity: 93.3, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a03242918=Source.where(j2000_name: '0324-2918').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3707, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9323, source_id: @a03242918.id, longitude: '03:24:44', latitude: '-29:18:21', frequency_id: @a24_75.id, cols: 30.2, nule: 11.6,zlin: -3.3, temp: -6.8, humidity: 93.1, pressure: 987.6, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3708, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.9394, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a19_25.id, cols: 31.5, nule: 12.6,zlin: -3.3, temp: -7.1, humidity: 93.4, pressure: 987.6, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3708, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.9394, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a21_15.id, cols: 31.5, nule: 12.6,zlin: -3.3, temp: -7.1, humidity: 93.3, pressure: 987.6, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3708, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.9394, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a22_85.id, cols: 31.5, nule: 12.6,zlin: -3.3, temp: -7.1, humidity: 93.4, pressure: 987.6, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3708, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.9394, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a24_75.id, cols: 31.5, nule: 12.6,zlin: -3.3, temp: -7.2, humidity: 93.3, pressure: 987.6, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3709, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9415, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a19_25.id, cols: 31.5, nule: 12.6,zlin: -3.3, temp: -7.2, humidity: 93.6, pressure: 987.6, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3709, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9415, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a21_15.id, cols: 31.5, nule: 12.6,zlin: -3.3, temp: -7.2, humidity: 93.5, pressure: 987.6, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3709, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9415, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a22_85.id, cols: 31.5, nule: 12.6,zlin: -3.3, temp: -7.1, humidity: 93.6, pressure: 987.6, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3709, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9415, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a24_75.id, cols: 31.5, nule: 12.6,zlin: -3.3, temp: -7.1, humidity: 93.6, pressure: 987.6, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3710, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9459, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a19_25.id, cols: 20.6, nule: -1.1,zlin: -3.3, temp: -6.9, humidity: 93.6, pressure: 987.6, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3710, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9459, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a21_15.id, cols: 20.6, nule: -1.1,zlin: -3.3, temp: -7.0, humidity: 93.7, pressure: 987.6, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3710, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9459, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a22_85.id, cols: 20.6, nule: -1.1,zlin: -3.3, temp: -7.0, humidity: 93.7, pressure: 987.6, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3710, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9459, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a24_75.id, cols: 20.6, nule: -1.1,zlin: -3.3, temp: -6.9, humidity: 93.6, pressure: 987.6, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3711, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.9513, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a38_75.id, cols: 20.0, nule: 0.4,zlin: -0.5, temp: -6.8, humidity: 93.9, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3711, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.9513, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a36_25.id, cols: 20.0, nule: 0.4,zlin: -0.5, temp: -6.8, humidity: 93.9, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3711, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.9513, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a36_0.id, cols: 20.0, nule: 0.4,zlin: -0.5, temp: -6.8, humidity: 93.9, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3712, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.9555, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a38_75.id, cols: 16.2, nule: 0.6,zlin: -0.5, temp: -6.8, humidity: 93.9, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3712, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.9555, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a36_25.id, cols: 16.2, nule: 0.6,zlin: -0.5, temp: -6.8, humidity: 94.0, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3712, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.9555, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a36_0.id, cols: 16.2, nule: 0.6,zlin: -0.5, temp: -6.8, humidity: 94.0, pressure: 987.7, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3713, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.9607, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a43_75.id, cols: 18.0, nule: -1.9,zlin: -0.5, temp: -6.7, humidity: 94.1, pressure: 988.2, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3713, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.9607, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a41_25.id, cols: 18.0, nule: -1.9,zlin: -0.5, temp: -6.8, humidity: 94.3, pressure: 988.2, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3713, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.9607, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a41_0.id, cols: 18.0, nule: -1.9,zlin: -0.5, temp: -6.8, humidity: 94.2, pressure: 988.2, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3714, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.9648, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a43_75.id, cols: 20.0, nule: -1.2,zlin: -0.5, temp: -6.7, humidity: 94.4, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3714, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61371.9648, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a41_25.id, cols: 20.0, nule: -1.2,zlin: -0.5, temp: -6.7, humidity: 94.3, pressure: 988.2, epoch_id: @a2026_11_27.id)
+@a02213556=Source.where(j2000_name: '0221+3556').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3714, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61371.9648, source_id: @a02213556.id, longitude: '02:21:05', latitude: '+35:56:13', frequency_id: @a41_0.id, cols: 20.0, nule: -1.2,zlin: -0.5, temp: -6.7, humidity: 94.4, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a03164119=Source.where(j2000_name: '0316+4119').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3715, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.9703, source_id: @a03164119.id, longitude: '03:16:42', latitude: '+41:19:29', frequency_id: @a16_75.id, cols: 20.0, nule: -1.2,zlin: 0.6, temp: -6.8, humidity: 94.5, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a03164119=Source.where(j2000_name: '0316+4119').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3715, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61371.9703, source_id: @a03164119.id, longitude: '03:16:42', latitude: '+41:19:29', frequency_id: @a14_25.id, cols: 20.0, nule: -1.2,zlin: 0.6, temp: -6.8, humidity: 94.5, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a03164119=Source.where(j2000_name: '0316+4119').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3715, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61371.9703, source_id: @a03164119.id, longitude: '03:16:42', latitude: '+41:19:29', frequency_id: @a14_0.id, cols: 20.0, nule: -1.2,zlin: 0.6, temp: -6.8, humidity: 94.5, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a03164119=Source.where(j2000_name: '0316+4119').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3716, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.9725, source_id: @a03164119.id, longitude: '03:16:42', latitude: '+41:19:29', frequency_id: @a16_75.id, cols: 20.0, nule: -1.2,zlin: 0.6, temp: -7.0, humidity: 94.5, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a03164119=Source.where(j2000_name: '0316+4119').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3716, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.9725, source_id: @a03164119.id, longitude: '03:16:42', latitude: '+41:19:29', frequency_id: @a14_25.id, cols: 20.0, nule: -1.2,zlin: 0.6, temp: -7.2, humidity: 94.6, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a03164119=Source.where(j2000_name: '0316+4119').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3716, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61371.9725, source_id: @a03164119.id, longitude: '03:16:42', latitude: '+41:19:29', frequency_id: @a14_0.id, cols: 20.0, nule: -1.2,zlin: 0.6, temp: -7.0, humidity: 94.5, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a03164119=Source.where(j2000_name: '0316+4119').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3717, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.9769, source_id: @a03164119.id, longitude: '03:16:42', latitude: '+41:19:29', frequency_id: @a16_75.id, cols: 12.1, nule: -2.6,zlin: 0.6, temp: -7.2, humidity: 94.6, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a03164119=Source.where(j2000_name: '0316+4119').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3717, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61371.9769, source_id: @a03164119.id, longitude: '03:16:42', latitude: '+41:19:29', frequency_id: @a14_25.id, cols: 12.1, nule: -2.6,zlin: 0.6, temp: -7.0, humidity: 94.6, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a03164119=Source.where(j2000_name: '0316+4119').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3717, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61371.9769, source_id: @a03164119.id, longitude: '03:16:42', latitude: '+41:19:29', frequency_id: @a14_0.id, cols: 12.1, nule: -2.6,zlin: 0.6, temp: -7.1, humidity: 94.7, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a03164119=Source.where(j2000_name: '0316+4119').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3718, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.9828, source_id: @a03164119.id, longitude: '03:16:42', latitude: '+41:19:29', frequency_id: @a19_25.id, cols: 18.1, nule: -2.5,zlin: -3.3, temp: -6.9, humidity: 94.5, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a03164119=Source.where(j2000_name: '0316+4119').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3718, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.9828, source_id: @a03164119.id, longitude: '03:16:42', latitude: '+41:19:29', frequency_id: @a21_15.id, cols: 18.1, nule: -2.5,zlin: -3.3, temp: -6.9, humidity: 94.6, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a03164119=Source.where(j2000_name: '0316+4119').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3718, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.9828, source_id: @a03164119.id, longitude: '03:16:42', latitude: '+41:19:29', frequency_id: @a22_85.id, cols: 18.1, nule: -2.5,zlin: -3.3, temp: -6.8, humidity: 94.5, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a03164119=Source.where(j2000_name: '0316+4119').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3718, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.9828, source_id: @a03164119.id, longitude: '03:16:42', latitude: '+41:19:29', frequency_id: @a24_75.id, cols: 18.1, nule: -2.5,zlin: -3.3, temp: -6.9, humidity: 94.5, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a03164119=Source.where(j2000_name: '0316+4119').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3719, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9849, source_id: @a03164119.id, longitude: '03:16:42', latitude: '+41:19:29', frequency_id: @a19_25.id, cols: 18.1, nule: -2.5,zlin: -3.3, temp: -6.8, humidity: 94.6, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a03164119=Source.where(j2000_name: '0316+4119').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3719, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9849, source_id: @a03164119.id, longitude: '03:16:42', latitude: '+41:19:29', frequency_id: @a21_15.id, cols: 18.1, nule: -2.5,zlin: -3.3, temp: -6.9, humidity: 94.6, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a03164119=Source.where(j2000_name: '0316+4119').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3719, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9849, source_id: @a03164119.id, longitude: '03:16:42', latitude: '+41:19:29', frequency_id: @a22_85.id, cols: 18.1, nule: -2.5,zlin: -3.3, temp: -6.9, humidity: 94.6, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a03164119=Source.where(j2000_name: '0316+4119').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3719, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9849, source_id: @a03164119.id, longitude: '03:16:42', latitude: '+41:19:29', frequency_id: @a24_75.id, cols: 18.1, nule: -2.5,zlin: -3.3, temp: -6.8, humidity: 94.6, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a03164119=Source.where(j2000_name: '0316+4119').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3720, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9891, source_id: @a03164119.id, longitude: '03:16:42', latitude: '+41:19:29', frequency_id: @a19_25.id, cols: 19.6, nule: 8.4,zlin: -3.3, temp: -6.8, humidity: 94.7, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a03164119=Source.where(j2000_name: '0316+4119').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3720, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9891, source_id: @a03164119.id, longitude: '03:16:42', latitude: '+41:19:29', frequency_id: @a21_15.id, cols: 19.6, nule: 8.4,zlin: -3.3, temp: -6.9, humidity: 94.8, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a03164119=Source.where(j2000_name: '0316+4119').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3720, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9891, source_id: @a03164119.id, longitude: '03:16:42', latitude: '+41:19:29', frequency_id: @a22_85.id, cols: 19.6, nule: 8.4,zlin: -3.3, temp: -6.8, humidity: 94.7, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a03164119=Source.where(j2000_name: '0316+4119').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3720, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9891, source_id: @a03164119.id, longitude: '03:16:42', latitude: '+41:19:29', frequency_id: @a24_75.id, cols: 19.6, nule: 8.4,zlin: -3.3, temp: -6.9, humidity: 94.7, pressure: 988.1, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3721, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.9962, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a19_25.id, cols: 14.4, nule: 3.1,zlin: -3.3, temp: -7.0, humidity: 94.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3721, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.9962, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a21_15.id, cols: 14.4, nule: 3.1,zlin: -3.3, temp: -7.0, humidity: 94.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3721, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.9962, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a22_85.id, cols: 14.4, nule: 3.1,zlin: -3.3, temp: -7.0, humidity: 94.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3721, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61371.9962, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a24_75.id, cols: 14.4, nule: 3.1,zlin: -3.3, temp: -7.0, humidity: 94.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3722, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9983, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a19_25.id, cols: 14.4, nule: 3.1,zlin: -3.3, temp: -6.8, humidity: 94.8, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3722, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9983, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a21_15.id, cols: 14.4, nule: 3.1,zlin: -3.3, temp: -6.8, humidity: 94.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3722, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9983, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a22_85.id, cols: 14.4, nule: 3.1,zlin: -3.3, temp: -7.0, humidity: 94.8, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3722, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61371.9983, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a24_75.id, cols: 14.4, nule: 3.1,zlin: -3.3, temp: -6.9, humidity: 94.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3723, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.0023, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a19_25.id, cols: 21.6, nule: -3.5,zlin: -3.3, temp: -7.0, humidity: 94.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3723, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.0023, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a21_15.id, cols: 21.6, nule: -3.5,zlin: -3.3, temp: -6.9, humidity: 94.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3723, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.0023, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a22_85.id, cols: 21.6, nule: -3.5,zlin: -3.3, temp: -7.0, humidity: 94.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3723, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.0023, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a24_75.id, cols: 21.6, nule: -3.5,zlin: -3.3, temp: -7.0, humidity: 94.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3724, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.0075, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a38_75.id, cols: 21.4, nule: -5.8,zlin: -0.5, temp: -6.9, humidity: 94.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3724, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.0075, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a36_25.id, cols: 21.4, nule: -5.8,zlin: -0.5, temp: -6.9, humidity: 95.0, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3724, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.0075, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a36_0.id, cols: 21.4, nule: -5.8,zlin: -0.5, temp: -6.8, humidity: 94.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3725, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.0115, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a38_75.id, cols: 20.7, nule: -2.8,zlin: -0.5, temp: -6.9, humidity: 95.0, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3725, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.0115, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a36_25.id, cols: 20.7, nule: -2.8,zlin: -0.5, temp: -6.9, humidity: 95.0, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3725, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.0115, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a36_0.id, cols: 20.7, nule: -2.8,zlin: -0.5, temp: -7.0, humidity: 95.1, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3726, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.0166, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a43_75.id, cols: 20.7, nule: -3.3,zlin: -0.5, temp: -7.0, humidity: 95.1, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3726, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.0166, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a41_25.id, cols: 20.7, nule: -3.3,zlin: -0.5, temp: -7.1, humidity: 95.1, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3726, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.0166, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a41_0.id, cols: 20.7, nule: -3.3,zlin: -0.5, temp: -7.0, humidity: 95.1, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3727, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.0207, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a43_75.id, cols: 24.0, nule: -1.6,zlin: -0.5, temp: -7.6, humidity: 95.1, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3727, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.0207, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a41_25.id, cols: 24.0, nule: -1.6,zlin: -0.5, temp: -7.5, humidity: 95.1, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05090541=Source.where(j2000_name: '0509+0541').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3727, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.0207, source_id: @a05090541.id, longitude: '05:09:25', latitude: '+05:41:35', frequency_id: @a41_0.id, cols: 24.0, nule: -1.6,zlin: -0.5, temp: -7.6, humidity: 95.1, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3728, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61372.0287, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a8_05.id, cols: 30.8, nule: 5.1,zlin: -0.3, temp: -7.4, humidity: 95.2, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3728, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61372.0287, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a6_55.id, cols: 30.8, nule: 5.1,zlin: -0.3, temp: -7.3, humidity: 95.2, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3728, febe: 'S45mm-EDDPOL', n_scans: 4, mjd: 61372.0287, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a6_3.id, cols: 30.8, nule: 5.1,zlin: -0.3, temp: -7.5, humidity: 95.2, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3729, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61372.0307, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a8_05.id, cols: 30.8, nule: 5.1,zlin: -0.3, temp: -7.4, humidity: 95.2, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3729, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61372.0307, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a6_55.id, cols: 30.8, nule: 5.1,zlin: -0.3, temp: -7.4, humidity: 95.2, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3729, febe: 'S45mm-EDDPOL', n_scans: 4, mjd: 61372.0307, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a6_3.id, cols: 30.8, nule: 5.1,zlin: -0.3, temp: -7.4, humidity: 95.2, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3731, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61372.0347, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a8_05.id, cols: 28.4, nule: -4.3,zlin: 1.8, temp: -7.3, humidity: 95.3, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3731, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61372.0347, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a6_55.id, cols: 28.4, nule: -4.3,zlin: 1.8, temp: -7.3, humidity: 95.3, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3731, febe: 'S45mm-EDDPOL', n_scans: 4, mjd: 61372.0347, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a6_3.id, cols: 28.4, nule: -4.3,zlin: 1.8, temp: -7.3, humidity: 95.3, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3732, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61372.0366, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a8_05.id, cols: 31.6, nule: -3.6,zlin: 1.8, temp: -7.3, humidity: 95.3, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3732, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61372.0366, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a6_55.id, cols: 31.6, nule: -3.6,zlin: 1.8, temp: -7.3, humidity: 95.3, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3732, febe: 'S45mm-EDDPOL', n_scans: 4, mjd: 61372.0366, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a6_3.id, cols: 31.6, nule: -3.6,zlin: 1.8, temp: -7.3, humidity: 95.3, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3733, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.0398, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a16_75.id, cols: 28.9, nule: -8.1,zlin: 0.6, temp: -7.3, humidity: 95.3, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3733, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.0398, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a14_25.id, cols: 28.9, nule: -8.1,zlin: 0.6, temp: -7.3, humidity: 95.3, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3733, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61372.0398, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a14_0.id, cols: 28.9, nule: -8.1,zlin: 0.6, temp: -7.2, humidity: 95.3, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3734, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.0417, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a16_75.id, cols: 28.9, nule: -8.1,zlin: 0.6, temp: -7.3, humidity: 95.3, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3734, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.0417, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a14_25.id, cols: 28.9, nule: -8.1,zlin: 0.6, temp: -7.4, humidity: 95.3, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3734, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61372.0417, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a14_0.id, cols: 28.9, nule: -8.1,zlin: 0.6, temp: -7.4, humidity: 95.3, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3736, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.0454, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a16_75.id, cols: 33.1, nule: -0.3,zlin: 2.5, temp: -7.2, humidity: 95.4, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3736, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.0454, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a14_25.id, cols: 33.1, nule: -0.3,zlin: 2.5, temp: -7.2, humidity: 95.4, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3736, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61372.0454, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a14_0.id, cols: 33.1, nule: -0.3,zlin: 2.5, temp: -7.2, humidity: 95.4, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3737, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.0473, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a16_75.id, cols: 33.0, nule: -0.2,zlin: 2.5, temp: -7.2, humidity: 95.4, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3737, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.0473, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a14_25.id, cols: 33.0, nule: -0.2,zlin: 2.5, temp: -7.2, humidity: 95.4, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3737, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61372.0473, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a14_0.id, cols: 33.0, nule: -0.2,zlin: 2.5, temp: -7.2, humidity: 95.4, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3738, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.0505, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a19_25.id, cols: 33.0, nule: -3.4,zlin: -3.3, temp: -7.2, humidity: 95.4, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3738, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.0505, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a21_15.id, cols: 33.0, nule: -3.4,zlin: -3.3, temp: -7.2, humidity: 95.4, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3738, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.0505, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a22_85.id, cols: 33.0, nule: -3.4,zlin: -3.3, temp: -7.2, humidity: 95.4, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3738, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.0505, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a24_75.id, cols: 33.0, nule: -3.4,zlin: -3.3, temp: -7.2, humidity: 95.4, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3740, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.0543, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a19_25.id, cols: 29.8, nule: 1.2,zlin: -1.7, temp: -7.3, humidity: 95.5, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3740, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.0543, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a21_15.id, cols: 29.8, nule: 1.2,zlin: -1.7, temp: -7.3, humidity: 95.5, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3740, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.0543, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a22_85.id, cols: 29.8, nule: 1.2,zlin: -1.7, temp: -7.2, humidity: 95.5, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3740, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.0543, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a24_75.id, cols: 29.8, nule: 1.2,zlin: -1.7, temp: -7.2, humidity: 95.5, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3741, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.0561, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a19_25.id, cols: 29.6, nule: 2.3,zlin: -1.7, temp: -7.3, humidity: 95.5, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3741, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.0561, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a21_15.id, cols: 29.6, nule: 2.3,zlin: -1.7, temp: -7.3, humidity: 95.5, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3741, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.0561, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a22_85.id, cols: 29.6, nule: 2.3,zlin: -1.7, temp: -7.2, humidity: 95.5, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3741, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.0561, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a24_75.id, cols: 29.6, nule: 2.3,zlin: -1.7, temp: -7.2, humidity: 95.5, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3742, febe: 'S7mm-OPTOCBE', n_scans: 4, mjd: 61372.061, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a38_75.id, cols: 29.3, nule: -0.2,zlin: -0.5, temp: -7.3, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3742, febe: 'S7mm-OPTOCBE', n_scans: 4, mjd: 61372.061, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a36_25.id, cols: 29.3, nule: -0.2,zlin: -0.5, temp: -7.2, humidity: 95.5, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3742, febe: 'S7mm-EDDPOL', n_scans: 4, mjd: 61372.061, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a36_0.id, cols: 29.3, nule: -0.2,zlin: -0.5, temp: -7.3, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3743, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.0628, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a38_75.id, cols: 29.3, nule: -0.2,zlin: -0.5, temp: -7.3, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3743, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.0628, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a36_25.id, cols: 29.3, nule: -0.2,zlin: -0.5, temp: -7.3, humidity: 95.5, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3743, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.0628, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a36_0.id, cols: 29.3, nule: -0.2,zlin: -0.5, temp: -7.4, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3745, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.068, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a38_75.id, cols: 27.9, nule: -0.9,zlin: 1.4, temp: -7.3, humidity: 95.7, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3745, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.068, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a36_25.id, cols: 27.9, nule: -0.9,zlin: 1.4, temp: -7.3, humidity: 95.7, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3745, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.068, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a36_0.id, cols: 27.9, nule: -0.9,zlin: 1.4, temp: -7.3, humidity: 95.7, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3746, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.0715, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a38_75.id, cols: 23.4, nule: -1.0,zlin: 1.4, temp: -7.2, humidity: 95.7, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3746, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.0715, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a36_25.id, cols: 23.4, nule: -1.0,zlin: 1.4, temp: -7.2, humidity: 95.7, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3746, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.0715, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a36_0.id, cols: 23.4, nule: -1.0,zlin: 1.4, temp: -7.2, humidity: 95.7, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3747, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.0763, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a43_75.id, cols: 24.5, nule: -2.5,zlin: 1.4, temp: -7.2, humidity: 95.7, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3747, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.0763, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a41_25.id, cols: 24.5, nule: -2.5,zlin: 1.4, temp: -7.2, humidity: 95.7, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3747, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.0763, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a41_0.id, cols: 24.5, nule: -2.5,zlin: 1.4, temp: -7.2, humidity: 95.7, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3748, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.0798, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a43_75.id, cols: 23.2, nule: -2.4,zlin: 1.4, temp: -7.1, humidity: 95.7, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3748, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.0798, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a41_25.id, cols: 23.2, nule: -2.4,zlin: 1.4, temp: -7.1, humidity: 95.7, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@aW3OH=Source.where(j2000_name: 'W3OH').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3748, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.0798, source_id: @aW3OH.id, longitude: '02:27:04', latitude: '+61:52:21', frequency_id: @a41_0.id, cols: 23.2, nule: -2.4,zlin: 1.4, temp: -7.0, humidity: 95.7, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3749, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.0849, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a16_75.id, cols: 20.4, nule: -3.1,zlin: 2.5, temp: -6.8, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3749, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.0849, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a14_25.id, cols: 20.4, nule: -3.1,zlin: 2.5, temp: -6.7, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3749, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61372.0849, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a14_0.id, cols: 20.4, nule: -3.1,zlin: 2.5, temp: -6.8, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3750, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.0868, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a16_75.id, cols: 20.4, nule: -3.1,zlin: 2.5, temp: -6.6, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3750, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.0868, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a14_25.id, cols: 20.4, nule: -3.1,zlin: 2.5, temp: -6.6, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3750, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61372.0868, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a14_0.id, cols: 20.4, nule: -3.1,zlin: 2.5, temp: -6.6, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3751, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.0907, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a16_75.id, cols: 32.9, nule: 3.5,zlin: 2.5, temp: -6.4, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3751, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.0907, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a14_25.id, cols: 32.9, nule: 3.5,zlin: 2.5, temp: -6.6, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3751, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61372.0907, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a14_0.id, cols: 32.9, nule: 3.5,zlin: 2.5, temp: -6.7, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3752, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.0945, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a16_75.id, cols: 40.6, nule: -9.6,zlin: 2.5, temp: -6.6, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3752, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.0945, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a14_25.id, cols: 40.6, nule: -9.6,zlin: 2.5, temp: -6.5, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3752, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61372.0945, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a14_0.id, cols: 40.6, nule: -9.6,zlin: 2.5, temp: -6.7, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3753, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.0984, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a16_75.id, cols: 43.6, nule: -8.4,zlin: 2.5, temp: -6.5, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3753, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.0984, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a14_25.id, cols: 43.6, nule: -8.4,zlin: 2.5, temp: -6.6, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3753, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61372.0984, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a14_0.id, cols: 43.6, nule: -8.4,zlin: 2.5, temp: -6.5, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3754, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.1022, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a16_75.id, cols: 24.2, nule: -5.8,zlin: 2.5, temp: -6.1, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3754, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.1022, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a14_25.id, cols: 24.2, nule: -5.8,zlin: 2.5, temp: -6.1, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3754, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61372.1022, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a14_0.id, cols: 24.2, nule: -5.8,zlin: 2.5, temp: -6.2, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3755, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.1072, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a19_25.id, cols: 29.8, nule: -3.8,zlin: -1.7, temp: -6.1, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3755, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.1072, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a21_15.id, cols: 29.8, nule: -3.8,zlin: -1.7, temp: -6.1, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3755, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.1072, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a22_85.id, cols: 29.8, nule: -3.8,zlin: -1.7, temp: -6.1, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3755, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.1072, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a24_75.id, cols: 29.8, nule: -3.8,zlin: -1.7, temp: -6.3, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3756, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1091, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a19_25.id, cols: 29.8, nule: -3.8,zlin: -1.7, temp: -5.9, humidity: 95.9, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3756, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1091, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a21_15.id, cols: 29.8, nule: -3.8,zlin: -1.7, temp: -6.1, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3756, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1091, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a22_85.id, cols: 29.8, nule: -3.8,zlin: -1.7, temp: -5.9, humidity: 95.9, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3756, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1091, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a24_75.id, cols: 29.8, nule: -3.8,zlin: -1.7, temp: -6.1, humidity: 95.8, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3757, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1128, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a19_25.id, cols: 30.9, nule: 5.4,zlin: -1.7, temp: -5.7, humidity: 95.9, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3757, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1128, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a21_15.id, cols: 30.9, nule: 5.4,zlin: -1.7, temp: -5.9, humidity: 95.9, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3757, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1128, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a22_85.id, cols: 30.9, nule: 5.4,zlin: -1.7, temp: -5.9, humidity: 95.9, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02145144=Source.where(j2000_name: '0214+5144').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3757, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1128, source_id: @a02145144.id, longitude: '02:14:17', latitude: '+51:44:51', frequency_id: @a24_75.id, cols: 30.9, nule: 5.4,zlin: -1.7, temp: -6.0, humidity: 95.9, pressure: 988.5, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3758, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61372.1177, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a8_05.id, cols: 32.1, nule: 3.6,zlin: 1.8, temp: -5.6, humidity: 95.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3758, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61372.1177, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a6_55.id, cols: 32.1, nule: 3.6,zlin: 1.8, temp: -5.6, humidity: 95.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3758, febe: 'S45mm-EDDPOL', n_scans: 4, mjd: 61372.1177, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a6_3.id, cols: 32.1, nule: 3.6,zlin: 1.8, temp: -5.5, humidity: 95.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3759, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61372.1196, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a8_05.id, cols: 32.1, nule: 3.6,zlin: 1.8, temp: -5.1, humidity: 95.8, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3759, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61372.1196, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a6_55.id, cols: 32.1, nule: 3.6,zlin: 1.8, temp: -5.1, humidity: 95.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3759, febe: 'S45mm-EDDPOL', n_scans: 8, mjd: 61372.1196, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a6_3.id, cols: 32.1, nule: 3.6,zlin: 1.8, temp: -5.2, humidity: 95.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3760, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61372.1234, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a8_05.id, cols: 24.4, nule: 2.0,zlin: 1.8, temp: -5.4, humidity: 95.8, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3760, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61372.1234, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a6_55.id, cols: 24.4, nule: 2.0,zlin: 1.8, temp: -5.3, humidity: 95.8, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3760, febe: 'S45mm-EDDPOL', n_scans: 8, mjd: 61372.1234, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a6_3.id, cols: 24.4, nule: 2.0,zlin: 1.8, temp: -5.3, humidity: 95.8, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3761, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.1285, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a16_75.id, cols: 34.0, nule: 1.7,zlin: 2.5, temp: -5.7, humidity: 95.8, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3761, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.1285, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a14_25.id, cols: 34.0, nule: 1.7,zlin: 2.5, temp: -5.5, humidity: 95.8, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3761, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61372.1285, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a14_0.id, cols: 34.0, nule: 1.7,zlin: 2.5, temp: -5.7, humidity: 95.8, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3762, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.1304, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a16_75.id, cols: 34.0, nule: 1.7,zlin: 2.5, temp: -5.4, humidity: 95.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3762, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.1304, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a14_25.id, cols: 34.0, nule: 1.7,zlin: 2.5, temp: -5.3, humidity: 95.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3762, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61372.1304, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a14_0.id, cols: 34.0, nule: 1.7,zlin: 2.5, temp: -5.3, humidity: 95.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3763, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.1342, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a16_75.id, cols: 33.8, nule: 6.3,zlin: 2.5, temp: -4.9, humidity: 95.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3763, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.1342, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a14_25.id, cols: 33.8, nule: 6.3,zlin: 2.5, temp: -5.2, humidity: 95.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3763, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61372.1342, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a14_0.id, cols: 33.8, nule: 6.3,zlin: 2.5, temp: -4.8, humidity: 95.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3764, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.1392, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a19_25.id, cols: 30.5, nule: 3.4,zlin: -1.7, temp: -4.6, humidity: 95.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3764, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.1392, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a21_15.id, cols: 30.5, nule: 3.4,zlin: -1.7, temp: -4.9, humidity: 95.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3764, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.1392, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a22_85.id, cols: 30.5, nule: 3.4,zlin: -1.7, temp: -4.9, humidity: 95.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3764, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.1392, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a24_75.id, cols: 30.5, nule: 3.4,zlin: -1.7, temp: -4.6, humidity: 95.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3765, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1411, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a19_25.id, cols: 30.5, nule: 3.4,zlin: -1.7, temp: -4.5, humidity: 95.9, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3765, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1411, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a21_15.id, cols: 30.5, nule: 3.4,zlin: -1.7, temp: -4.4, humidity: 95.8, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3765, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1411, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a22_85.id, cols: 30.5, nule: 3.4,zlin: -1.7, temp: -4.5, humidity: 95.8, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3765, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1411, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a24_75.id, cols: 30.5, nule: 3.4,zlin: -1.7, temp: -4.6, humidity: 95.8, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3766, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1448, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a19_25.id, cols: 31.9, nule: 2.4,zlin: -1.7, temp: -4.4, humidity: 95.7, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3766, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1448, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a21_15.id, cols: 31.9, nule: 2.4,zlin: -1.7, temp: -4.4, humidity: 95.7, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3766, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1448, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a22_85.id, cols: 31.9, nule: 2.4,zlin: -1.7, temp: -4.5, humidity: 95.8, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a02574338=Source.where(j2000_name: '0257+4338').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3766, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1448, source_id: @a02574338.id, longitude: '02:57:59', latitude: '+43:38:37', frequency_id: @a24_75.id, cols: 31.9, nule: 2.4,zlin: -1.7, temp: -4.3, humidity: 95.8, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3767, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61372.1504, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a8_05.id, cols: 39.0, nule: 5.9,zlin: 1.8, temp: -4.2, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3767, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61372.1504, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a6_55.id, cols: 39.0, nule: 5.9,zlin: 1.8, temp: -4.3, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3767, febe: 'S45mm-EDDPOL', n_scans: 4, mjd: 61372.1504, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a6_3.id, cols: 39.0, nule: 5.9,zlin: 1.8, temp: -4.2, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3768, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61372.1523, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a8_05.id, cols: 39.0, nule: 5.9,zlin: 1.8, temp: -3.9, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3768, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61372.1523, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a6_55.id, cols: 39.0, nule: 5.9,zlin: 1.8, temp: -3.8, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3768, febe: 'S45mm-EDDPOL', n_scans: 8, mjd: 61372.1523, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a6_3.id, cols: 39.0, nule: 5.9,zlin: 1.8, temp: -3.8, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3769, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61372.1562, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a8_05.id, cols: 34.8, nule: 4.7,zlin: 1.8, temp: -3.6, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3769, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61372.1562, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a6_55.id, cols: 34.8, nule: 4.7,zlin: 1.8, temp: -3.6, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3769, febe: 'S45mm-EDDPOL', n_scans: 8, mjd: 61372.1562, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a6_3.id, cols: 34.8, nule: 4.7,zlin: 1.8, temp: -3.6, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3770, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.1613, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a19_25.id, cols: 37.7, nule: 2.5,zlin: -1.7, temp: -3.5, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3770, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.1613, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a21_15.id, cols: 37.7, nule: 2.5,zlin: -1.7, temp: -3.5, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3770, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.1613, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a22_85.id, cols: 37.7, nule: 2.5,zlin: -1.7, temp: -3.4, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3770, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.1613, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a24_75.id, cols: 37.7, nule: 2.5,zlin: -1.7, temp: -3.4, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3771, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1631, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a19_25.id, cols: 37.7, nule: 2.5,zlin: -1.7, temp: -3.4, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3771, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1631, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a21_15.id, cols: 37.7, nule: 2.5,zlin: -1.7, temp: -3.3, humidity: 95.7, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3771, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1631, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a22_85.id, cols: 37.7, nule: 2.5,zlin: -1.7, temp: -3.3, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3771, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1631, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a24_75.id, cols: 37.7, nule: 2.5,zlin: -1.7, temp: -3.2, humidity: 95.7, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3772, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1672, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a19_25.id, cols: 34.5, nule: 9.2,zlin: -1.7, temp: -3.0, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3772, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1672, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a21_15.id, cols: 34.5, nule: 9.2,zlin: -1.7, temp: -3.1, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3772, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1672, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a22_85.id, cols: 34.5, nule: 9.2,zlin: -1.7, temp: -3.1, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3772, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1672, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a24_75.id, cols: 34.5, nule: 9.2,zlin: -1.7, temp: -3.0, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3773, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.1721, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a38_75.id, cols: 37.7, nule: 9.6,zlin: 1.4, temp: -3.0, humidity: 95.5, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3773, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.1721, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a36_25.id, cols: 37.7, nule: 9.6,zlin: 1.4, temp: -3.0, humidity: 95.5, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3773, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.1721, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a36_0.id, cols: 37.7, nule: 9.6,zlin: 1.4, temp: -3.1, humidity: 95.6, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3774, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.1758, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a38_75.id, cols: 33.5, nule: 9.8,zlin: 1.4, temp: -3.0, humidity: 95.5, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3774, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.1758, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a36_25.id, cols: 33.5, nule: 9.8,zlin: 1.4, temp: -3.0, humidity: 95.5, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3774, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.1758, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a36_0.id, cols: 33.5, nule: 9.8,zlin: 1.4, temp: -3.0, humidity: 95.5, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3775, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.1809, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a43_75.id, cols: 31.0, nule: 4.8,zlin: 1.4, temp: -3.0, humidity: 95.4, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3775, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.1809, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a41_25.id, cols: 31.0, nule: 4.8,zlin: 1.4, temp: -2.8, humidity: 95.4, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3775, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.1809, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a41_0.id, cols: 31.0, nule: 4.8,zlin: 1.4, temp: -2.9, humidity: 95.4, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3776, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.1847, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a43_75.id, cols: 31.0, nule: 0.8,zlin: 1.4, temp: -2.8, humidity: 95.4, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3776, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.1847, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a41_25.id, cols: 31.0, nule: 0.8,zlin: 1.4, temp: -2.8, humidity: 95.4, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a05021338=Source.where(j2000_name: '0502+1338').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3776, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.1847, source_id: @a05021338.id, longitude: '05:02:33', latitude: '+13:38:10', frequency_id: @a41_0.id, cols: 31.0, nule: 0.8,zlin: 1.4, temp: -2.9, humidity: 95.4, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a3C138=Source.where(j2000_name: '3C138').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3777, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61372.1894, source_id: @a3C138.id, longitude: '05:21:09', latitude: '+16:38:22', frequency_id: @a8_05.id, cols: 31.0, nule: 0.8,zlin: 1.8, temp: -2.8, humidity: 95.4, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a3C138=Source.where(j2000_name: '3C138').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3777, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61372.1894, source_id: @a3C138.id, longitude: '05:21:09', latitude: '+16:38:22', frequency_id: @a6_55.id, cols: 31.0, nule: 0.8,zlin: 1.8, temp: -2.8, humidity: 95.4, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a3C138=Source.where(j2000_name: '3C138').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3777, febe: 'S45mm-EDDPOL', n_scans: 4, mjd: 61372.1894, source_id: @a3C138.id, longitude: '05:21:09', latitude: '+16:38:22', frequency_id: @a6_3.id, cols: 31.0, nule: 0.8,zlin: 1.8, temp: -2.8, humidity: 95.4, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a3C138=Source.where(j2000_name: '3C138').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3778, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61372.1914, source_id: @a3C138.id, longitude: '05:21:09', latitude: '+16:38:22', frequency_id: @a8_05.id, cols: 31.0, nule: 0.8,zlin: 1.8, temp: -2.8, humidity: 95.3, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a3C138=Source.where(j2000_name: '3C138').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3778, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61372.1914, source_id: @a3C138.id, longitude: '05:21:09', latitude: '+16:38:22', frequency_id: @a6_55.id, cols: 31.0, nule: 0.8,zlin: 1.8, temp: -2.8, humidity: 95.3, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a3C138=Source.where(j2000_name: '3C138').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3778, febe: 'S45mm-EDDPOL', n_scans: 8, mjd: 61372.1914, source_id: @a3C138.id, longitude: '05:21:09', latitude: '+16:38:22', frequency_id: @a6_3.id, cols: 31.0, nule: 0.8,zlin: 1.8, temp: -2.8, humidity: 95.3, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a3C138=Source.where(j2000_name: '3C138').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3779, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.1966, source_id: @a3C138.id, longitude: '05:21:09', latitude: '+16:38:22', frequency_id: @a19_25.id, cols: 32.5, nule: -1.0,zlin: -1.7, temp: -2.8, humidity: 95.2, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a3C138=Source.where(j2000_name: '3C138').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3779, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.1966, source_id: @a3C138.id, longitude: '05:21:09', latitude: '+16:38:22', frequency_id: @a21_15.id, cols: 32.5, nule: -1.0,zlin: -1.7, temp: -2.8, humidity: 95.2, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a3C138=Source.where(j2000_name: '3C138').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3779, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.1966, source_id: @a3C138.id, longitude: '05:21:09', latitude: '+16:38:22', frequency_id: @a22_85.id, cols: 32.5, nule: -1.0,zlin: -1.7, temp: -2.8, humidity: 95.3, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a3C138=Source.where(j2000_name: '3C138').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3779, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.1966, source_id: @a3C138.id, longitude: '05:21:09', latitude: '+16:38:22', frequency_id: @a24_75.id, cols: 32.5, nule: -1.0,zlin: -1.7, temp: -2.8, humidity: 95.3, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a3C138=Source.where(j2000_name: '3C138').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3780, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1985, source_id: @a3C138.id, longitude: '05:21:09', latitude: '+16:38:22', frequency_id: @a19_25.id, cols: 32.5, nule: -1.0,zlin: -1.7, temp: -2.7, humidity: 95.2, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a3C138=Source.where(j2000_name: '3C138').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3780, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1985, source_id: @a3C138.id, longitude: '05:21:09', latitude: '+16:38:22', frequency_id: @a21_15.id, cols: 32.5, nule: -1.0,zlin: -1.7, temp: -2.6, humidity: 95.3, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a3C138=Source.where(j2000_name: '3C138').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3780, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1985, source_id: @a3C138.id, longitude: '05:21:09', latitude: '+16:38:22', frequency_id: @a22_85.id, cols: 32.5, nule: -1.0,zlin: -1.7, temp: -2.7, humidity: 95.3, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a3C138=Source.where(j2000_name: '3C138').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3780, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.1985, source_id: @a3C138.id, longitude: '05:21:09', latitude: '+16:38:22', frequency_id: @a24_75.id, cols: 32.5, nule: -1.0,zlin: -1.7, temp: -2.7, humidity: 95.3, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3781, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.2045, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a19_25.id, cols: 32.3, nule: -2.4,zlin: -1.7, temp: -2.6, humidity: 95.2, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3781, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.2045, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a21_15.id, cols: 32.3, nule: -2.4,zlin: -1.7, temp: -2.7, humidity: 95.2, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3781, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.2045, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a22_85.id, cols: 32.3, nule: -2.4,zlin: -1.7, temp: -2.6, humidity: 95.2, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3781, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.2045, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a24_75.id, cols: 32.3, nule: -2.4,zlin: -1.7, temp: -2.7, humidity: 95.2, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3782, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.2064, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a19_25.id, cols: 32.3, nule: -2.4,zlin: -1.7, temp: -2.7, humidity: 95.1, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3782, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.2064, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a21_15.id, cols: 32.3, nule: -2.4,zlin: -1.7, temp: -2.7, humidity: 95.1, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3782, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.2064, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a22_85.id, cols: 32.3, nule: -2.4,zlin: -1.7, temp: -2.7, humidity: 95.1, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3782, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.2064, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a24_75.id, cols: 32.3, nule: -2.4,zlin: -1.7, temp: -2.7, humidity: 95.2, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3783, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.2103, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a19_25.id, cols: 23.9, nule: 1.2,zlin: -1.7, temp: -2.7, humidity: 95.2, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3783, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.2103, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a21_15.id, cols: 23.9, nule: 1.2,zlin: -1.7, temp: -2.7, humidity: 95.1, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3783, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.2103, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a22_85.id, cols: 23.9, nule: 1.2,zlin: -1.7, temp: -2.7, humidity: 95.2, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3783, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.2103, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a24_75.id, cols: 23.9, nule: 1.2,zlin: -1.7, temp: -2.7, humidity: 95.1, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3784, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.2141, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a19_25.id, cols: 28.2, nule: 7.2,zlin: -1.7, temp: -2.8, humidity: 95.1, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3784, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.2141, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a21_15.id, cols: 28.2, nule: 7.2,zlin: -1.7, temp: -2.8, humidity: 95.1, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3784, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.2141, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a22_85.id, cols: 28.2, nule: 7.2,zlin: -1.7, temp: -2.8, humidity: 95.1, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3784, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.2141, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a24_75.id, cols: 28.2, nule: 7.2,zlin: -1.7, temp: -2.8, humidity: 95.1, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3785, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.2192, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a38_75.id, cols: 29.5, nule: 5.3,zlin: 1.4, temp: -2.5, humidity: 95.1, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3785, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.2192, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a36_25.id, cols: 29.5, nule: 5.3,zlin: 1.4, temp: -2.5, humidity: 95.1, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3785, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.2192, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a36_0.id, cols: 29.5, nule: 5.3,zlin: 1.4, temp: -2.6, humidity: 95.1, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3786, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.223, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a38_75.id, cols: 27.8, nule: 1.7,zlin: 1.4, temp: -2.4, humidity: 95.1, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3786, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.223, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a36_25.id, cols: 27.8, nule: 1.7,zlin: 1.4, temp: -2.4, humidity: 95.1, pressure: 988.7, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3786, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.223, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a36_0.id, cols: 27.8, nule: 1.7,zlin: 1.4, temp: -2.5, humidity: 95.1, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3787, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.2281, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a43_75.id, cols: 29.1, nule: -4.0,zlin: 1.4, temp: -2.3, humidity: 95.0, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3787, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.2281, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a41_25.id, cols: 29.1, nule: -4.0,zlin: 1.4, temp: -2.4, humidity: 95.1, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3787, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.2281, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a41_0.id, cols: 29.1, nule: -4.0,zlin: 1.4, temp: -2.3, humidity: 95.0, pressure: 988.6, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3788, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.2319, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a43_75.id, cols: 27.6, nule: -1.4,zlin: 1.4, temp: -2.3, humidity: 95.0, pressure: 989.2, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3788, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.2319, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a41_25.id, cols: 27.6, nule: -1.4,zlin: 1.4, temp: -2.4, humidity: 95.0, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08250309=Source.where(j2000_name: '0825+0309').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3788, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.2319, source_id: @a08250309.id, longitude: '08:25:50', latitude: '+03:09:24', frequency_id: @a41_0.id, cols: 27.6, nule: -1.4,zlin: 1.4, temp: -2.4, humidity: 95.0, pressure: 989.2, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3789, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.2372, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a19_25.id, cols: 27.6, nule: -1.4,zlin: -1.7, temp: -2.3, humidity: 94.9, pressure: 989.0, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3789, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.2372, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a21_15.id, cols: 27.6, nule: -1.4,zlin: -1.7, temp: -2.3, humidity: 94.9, pressure: 989.0, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3789, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.2372, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a22_85.id, cols: 27.6, nule: -1.4,zlin: -1.7, temp: -2.3, humidity: 94.9, pressure: 989.0, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3789, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.2372, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a24_75.id, cols: 27.6, nule: -1.4,zlin: -1.7, temp: -2.4, humidity: 94.9, pressure: 989.0, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3790, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.2391, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a19_25.id, cols: 27.6, nule: -1.4,zlin: -1.7, temp: -2.3, humidity: 94.9, pressure: 989.0, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3790, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.2391, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a21_15.id, cols: 27.6, nule: -1.4,zlin: -1.7, temp: -2.3, humidity: 94.9, pressure: 989.0, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3790, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.2391, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a22_85.id, cols: 27.6, nule: -1.4,zlin: -1.7, temp: -2.3, humidity: 94.9, pressure: 989.0, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3790, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.2391, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a24_75.id, cols: 27.6, nule: -1.4,zlin: -1.7, temp: -2.3, humidity: 94.9, pressure: 989.0, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3791, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.243, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a19_25.id, cols: 31.6, nule: -4.6,zlin: -1.7, temp: -2.4, humidity: 94.9, pressure: 989.0, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3791, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.243, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a21_15.id, cols: 31.6, nule: -4.6,zlin: -1.7, temp: -2.3, humidity: 94.9, pressure: 989.0, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3791, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.243, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a22_85.id, cols: 31.6, nule: -4.6,zlin: -1.7, temp: -2.3, humidity: 94.9, pressure: 989.0, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3791, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.243, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a24_75.id, cols: 31.6, nule: -4.6,zlin: -1.7, temp: -2.3, humidity: 95.0, pressure: 989.0, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3792, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.2481, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a38_75.id, cols: 32.0, nule: -1.7,zlin: 1.4, temp: -2.3, humidity: 94.9, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3792, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.2481, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a36_25.id, cols: 32.0, nule: -1.7,zlin: 1.4, temp: -2.2, humidity: 94.9, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3792, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.2481, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a36_0.id, cols: 32.0, nule: -1.7,zlin: 1.4, temp: -2.3, humidity: 94.9, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3793, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.252, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a38_75.id, cols: 30.3, nule: -3.4,zlin: 1.4, temp: -2.3, humidity: 94.9, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3793, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.252, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a36_25.id, cols: 30.3, nule: -3.4,zlin: 1.4, temp: -2.3, humidity: 94.8, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3793, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.252, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a36_0.id, cols: 30.3, nule: -3.4,zlin: 1.4, temp: -2.3, humidity: 94.8, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3794, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.257, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a43_75.id, cols: 31.2, nule: -7.2,zlin: 1.4, temp: -2.3, humidity: 94.8, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3794, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.257, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a41_25.id, cols: 31.2, nule: -7.2,zlin: 1.4, temp: -2.3, humidity: 94.7, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3794, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.257, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a41_0.id, cols: 31.2, nule: -7.2,zlin: 1.4, temp: -2.3, humidity: 94.7, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3795, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.2609, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a43_75.id, cols: 32.9, nule: -7.8,zlin: 1.4, temp: -2.3, humidity: 94.7, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3795, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.2609, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a41_25.id, cols: 32.9, nule: -7.8,zlin: 1.4, temp: -2.3, humidity: 94.7, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08310429=Source.where(j2000_name: '0831+0429').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3795, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.2609, source_id: @a08310429.id, longitude: '08:31:48', latitude: '+04:29:39', frequency_id: @a41_0.id, cols: 32.9, nule: -7.8,zlin: 1.4, temp: -2.2, humidity: 94.7, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08542006=Source.where(j2000_name: '0854+2006').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3796, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61372.2659, source_id: @a08542006.id, longitude: '08:54:48', latitude: '+20:06:30', frequency_id: @a8_05.id, cols: 32.9, nule: -7.8,zlin: 1.8, temp: -2.4, humidity: 94.6, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08542006=Source.where(j2000_name: '0854+2006').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3796, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61372.2659, source_id: @a08542006.id, longitude: '08:54:48', latitude: '+20:06:30', frequency_id: @a6_55.id, cols: 32.9, nule: -7.8,zlin: 1.8, temp: -2.4, humidity: 94.6, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08542006=Source.where(j2000_name: '0854+2006').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3796, febe: 'S45mm-EDDPOL', n_scans: 4, mjd: 61372.2659, source_id: @a08542006.id, longitude: '08:54:48', latitude: '+20:06:30', frequency_id: @a6_3.id, cols: 32.9, nule: -7.8,zlin: 1.8, temp: -2.4, humidity: 94.6, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08542006=Source.where(j2000_name: '0854+2006').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3797, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61372.2679, source_id: @a08542006.id, longitude: '08:54:48', latitude: '+20:06:30', frequency_id: @a8_05.id, cols: 32.9, nule: -7.8,zlin: 1.8, temp: -2.4, humidity: 94.6, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08542006=Source.where(j2000_name: '0854+2006').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3797, febe: 'S45mm-OPTOCBE', n_scans: 8, mjd: 61372.2679, source_id: @a08542006.id, longitude: '08:54:48', latitude: '+20:06:30', frequency_id: @a6_55.id, cols: 32.9, nule: -7.8,zlin: 1.8, temp: -2.3, humidity: 94.6, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08542006=Source.where(j2000_name: '0854+2006').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3797, febe: 'S45mm-EDDPOL', n_scans: 8, mjd: 61372.2679, source_id: @a08542006.id, longitude: '08:54:48', latitude: '+20:06:30', frequency_id: @a6_3.id, cols: 32.9, nule: -7.8,zlin: 1.8, temp: -2.3, humidity: 94.6, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08542006=Source.where(j2000_name: '0854+2006').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3798, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.273, source_id: @a08542006.id, longitude: '08:54:48', latitude: '+20:06:30', frequency_id: @a19_25.id, cols: 26.3, nule: -7.9,zlin: -1.7, temp: -2.4, humidity: 94.6, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08542006=Source.where(j2000_name: '0854+2006').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3798, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.273, source_id: @a08542006.id, longitude: '08:54:48', latitude: '+20:06:30', frequency_id: @a21_15.id, cols: 26.3, nule: -7.9,zlin: -1.7, temp: -2.4, humidity: 94.6, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08542006=Source.where(j2000_name: '0854+2006').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3798, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.273, source_id: @a08542006.id, longitude: '08:54:48', latitude: '+20:06:30', frequency_id: @a22_85.id, cols: 26.3, nule: -7.9,zlin: -1.7, temp: -2.4, humidity: 94.6, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08542006=Source.where(j2000_name: '0854+2006').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3798, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.273, source_id: @a08542006.id, longitude: '08:54:48', latitude: '+20:06:30', frequency_id: @a24_75.id, cols: 26.3, nule: -7.9,zlin: -1.7, temp: -2.4, humidity: 94.6, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08542006=Source.where(j2000_name: '0854+2006').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3799, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.275, source_id: @a08542006.id, longitude: '08:54:48', latitude: '+20:06:30', frequency_id: @a19_25.id, cols: 26.3, nule: -7.9,zlin: -1.7, temp: -2.4, humidity: 94.6, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08542006=Source.where(j2000_name: '0854+2006').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3799, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.275, source_id: @a08542006.id, longitude: '08:54:48', latitude: '+20:06:30', frequency_id: @a21_15.id, cols: 26.3, nule: -7.9,zlin: -1.7, temp: -2.4, humidity: 94.6, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08542006=Source.where(j2000_name: '0854+2006').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3799, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.275, source_id: @a08542006.id, longitude: '08:54:48', latitude: '+20:06:30', frequency_id: @a22_85.id, cols: 26.3, nule: -7.9,zlin: -1.7, temp: -2.4, humidity: 94.6, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a08542006=Source.where(j2000_name: '0854+2006').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3799, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.275, source_id: @a08542006.id, longitude: '08:54:48', latitude: '+20:06:30', frequency_id: @a24_75.id, cols: 26.3, nule: -7.9,zlin: -1.7, temp: -2.4, humidity: 94.6, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3800, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61372.2828, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a8_05.id, cols: 26.3, nule: -7.9,zlin: 1.8, temp: -2.6, humidity: 94.5, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3800, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61372.2828, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a6_55.id, cols: 26.3, nule: -7.9,zlin: 1.8, temp: -2.6, humidity: 94.5, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3800, febe: 'S45mm-EDDPOL', n_scans: 4, mjd: 61372.2828, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a6_3.id, cols: 26.3, nule: -7.9,zlin: 1.8, temp: -2.6, humidity: 94.5, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3801, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61372.2849, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a8_05.id, cols: 26.3, nule: -7.9,zlin: 1.8, temp: -2.6, humidity: 94.4, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3801, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61372.2849, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a6_55.id, cols: 26.3, nule: -7.9,zlin: 1.8, temp: -2.6, humidity: 94.4, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3801, febe: 'S45mm-EDDPOL', n_scans: 4, mjd: 61372.2849, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a6_3.id, cols: 26.3, nule: -7.9,zlin: 1.8, temp: -2.6, humidity: 94.4, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a8_05=Frequency.where(freq_ghz: 8.05).first_or_create
+Observation.create(scan_nr: 3802, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61372.287, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a8_05.id, cols: 20.1, nule: -7.4,zlin: 1.8, temp: -2.7, humidity: 94.4, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a6_55=Frequency.where(freq_ghz: 6.55).first_or_create
+Observation.create(scan_nr: 3802, febe: 'S45mm-OPTOCBE', n_scans: 4, mjd: 61372.287, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a6_55.id, cols: 20.1, nule: -7.4,zlin: 1.8, temp: -2.7, humidity: 94.4, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a6_3=Frequency.where(freq_ghz: 6.3).first_or_create
+Observation.create(scan_nr: 3802, febe: 'S45mm-EDDPOL', n_scans: 4, mjd: 61372.287, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a6_3.id, cols: 20.1, nule: -7.4,zlin: 1.8, temp: -2.7, humidity: 94.4, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3803, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.2902, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a16_75.id, cols: 22.4, nule: -6.5,zlin: 2.5, temp: -2.6, humidity: 94.5, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3803, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.2902, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a14_25.id, cols: 22.4, nule: -6.5,zlin: 2.5, temp: -2.6, humidity: 94.5, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3803, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61372.2902, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a14_0.id, cols: 22.4, nule: -6.5,zlin: 2.5, temp: -2.7, humidity: 94.5, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3805, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.2941, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a16_75.id, cols: 24.5, nule: -11.3,zlin: 2.6, temp: -2.7, humidity: 94.5, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3805, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.2941, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a14_25.id, cols: 24.5, nule: -11.3,zlin: 2.6, temp: -2.7, humidity: 94.5, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3805, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61372.2941, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a14_0.id, cols: 24.5, nule: -11.3,zlin: 2.6, temp: -2.7, humidity: 94.5, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3806, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.2962, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a16_75.id, cols: 26.3, nule: -11.4,zlin: 2.6, temp: -2.8, humidity: 94.5, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3806, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.2962, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a14_25.id, cols: 26.3, nule: -11.4,zlin: 2.6, temp: -2.8, humidity: 94.5, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3806, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61372.2962, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a14_0.id, cols: 26.3, nule: -11.4,zlin: 2.6, temp: -2.7, humidity: 94.5, pressure: 989.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3807, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.2995, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a19_25.id, cols: 24.9, nule: -10.1,zlin: -1.7, temp: -2.8, humidity: 94.5, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3807, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.2995, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a21_15.id, cols: 24.9, nule: -10.1,zlin: -1.7, temp: -2.8, humidity: 94.5, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3807, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.2995, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a22_85.id, cols: 24.9, nule: -10.1,zlin: -1.7, temp: -2.8, humidity: 94.6, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3807, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.2995, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a24_75.id, cols: 24.9, nule: -10.1,zlin: -1.7, temp: -2.8, humidity: 94.5, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3808, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.3016, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a19_25.id, cols: 24.9, nule: -10.1,zlin: -1.7, temp: -2.7, humidity: 94.6, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3808, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.3016, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a21_15.id, cols: 24.9, nule: -10.1,zlin: -1.7, temp: -2.7, humidity: 94.6, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3808, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.3016, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a22_85.id, cols: 24.9, nule: -10.1,zlin: -1.7, temp: -2.8, humidity: 94.6, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3808, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.3016, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a24_75.id, cols: 24.9, nule: -10.1,zlin: -1.7, temp: -2.8, humidity: 94.6, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3810, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.3058, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a19_25.id, cols: 23.6, nule: -9.3,zlin: -1.4, temp: -2.8, humidity: 94.7, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3810, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.3058, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a21_15.id, cols: 23.6, nule: -9.3,zlin: -1.4, temp: -2.8, humidity: 94.7, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3810, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.3058, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a22_85.id, cols: 23.6, nule: -9.3,zlin: -1.4, temp: -2.8, humidity: 94.7, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3810, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.3058, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a24_75.id, cols: 23.6, nule: -9.3,zlin: -1.4, temp: -2.8, humidity: 94.7, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3811, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.3079, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a19_25.id, cols: 23.9, nule: -10.3,zlin: -1.4, temp: -2.8, humidity: 94.7, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3811, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.3079, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a21_15.id, cols: 23.9, nule: -10.3,zlin: -1.4, temp: -2.9, humidity: 94.7, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3811, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.3079, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a22_85.id, cols: 23.9, nule: -10.3,zlin: -1.4, temp: -2.8, humidity: 94.8, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3811, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.3079, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a24_75.id, cols: 23.9, nule: -10.3,zlin: -1.4, temp: -2.8, humidity: 94.7, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3812, febe: 'S7mm-OPTOCBE', n_scans: 4, mjd: 61372.3131, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a38_75.id, cols: 23.8, nule: -10.3,zlin: 1.4, temp: -2.8, humidity: 94.7, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3812, febe: 'S7mm-OPTOCBE', n_scans: 4, mjd: 61372.3131, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a36_25.id, cols: 23.8, nule: -10.3,zlin: 1.4, temp: -2.8, humidity: 94.7, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3812, febe: 'S7mm-EDDPOL', n_scans: 4, mjd: 61372.3131, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a36_0.id, cols: 23.8, nule: -10.3,zlin: 1.4, temp: -2.8, humidity: 94.7, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3813, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.3152, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a38_75.id, cols: 23.8, nule: -10.3,zlin: 1.4, temp: -3.0, humidity: 94.7, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3813, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.3152, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a36_25.id, cols: 23.8, nule: -10.3,zlin: 1.4, temp: -2.9, humidity: 94.7, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3813, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.3152, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a36_0.id, cols: 23.8, nule: -10.3,zlin: 1.4, temp: -2.9, humidity: 94.7, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3815, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.321, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a38_75.id, cols: 19.9, nule: -13.9,zlin: 0.4, temp: -3.0, humidity: 94.7, pressure: 989.6, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3815, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.321, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a36_25.id, cols: 19.9, nule: -13.9,zlin: 0.4, temp: -3.0, humidity: 94.7, pressure: 990.1, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3815, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.321, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a36_0.id, cols: 19.9, nule: -13.9,zlin: 0.4, temp: -3.1, humidity: 94.7, pressure: 989.6, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3816, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.3251, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a38_75.id, cols: 20.1, nule: -13.7,zlin: 0.4, temp: -3.1, humidity: 94.7, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3816, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.3251, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a36_25.id, cols: 20.1, nule: -13.7,zlin: 0.4, temp: -3.1, humidity: 94.7, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3816, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.3251, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a36_0.id, cols: 20.1, nule: -13.7,zlin: 0.4, temp: -3.1, humidity: 94.7, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3817, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.3303, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a43_75.id, cols: 17.7, nule: -13.4,zlin: 0.4, temp: -3.1, humidity: 94.6, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3817, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.3303, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a41_25.id, cols: 17.7, nule: -13.4,zlin: 0.4, temp: -3.1, humidity: 94.6, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3817, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.3303, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a41_0.id, cols: 17.7, nule: -13.4,zlin: 0.4, temp: -3.1, humidity: 94.6, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3818, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.3344, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a43_75.id, cols: 16.8, nule: -13.2,zlin: 0.4, temp: -3.1, humidity: 94.6, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3818, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.3344, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a41_25.id, cols: 16.8, nule: -13.2,zlin: 0.4, temp: -3.1, humidity: 94.6, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3818, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.3344, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a41_0.id, cols: 16.8, nule: -13.2,zlin: 0.4, temp: -3.0, humidity: 94.6, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3819, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.3419, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a19_25.id, cols: 16.6, nule: -12.9,zlin: -1.4, temp: -2.8, humidity: 94.6, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3819, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.3419, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a21_15.id, cols: 16.6, nule: -12.9,zlin: -1.4, temp: -3.0, humidity: 94.6, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3819, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.3419, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a22_85.id, cols: 16.6, nule: -12.9,zlin: -1.4, temp: -2.9, humidity: 94.7, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3819, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.3419, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a24_75.id, cols: 16.6, nule: -12.9,zlin: -1.4, temp: -3.0, humidity: 94.6, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3820, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.3439, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a19_25.id, cols: 16.6, nule: -12.9,zlin: -1.4, temp: -2.8, humidity: 94.7, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3820, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.3439, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a21_15.id, cols: 16.6, nule: -12.9,zlin: -1.4, temp: -2.8, humidity: 94.7, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3820, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.3439, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a22_85.id, cols: 16.6, nule: -12.9,zlin: -1.4, temp: -2.8, humidity: 94.7, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3820, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.3439, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a24_75.id, cols: 16.6, nule: -12.9,zlin: -1.4, temp: -2.9, humidity: 94.7, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3821, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.3479, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a19_25.id, cols: 18.6, nule: 14.5,zlin: -1.4, temp: -2.8, humidity: 94.7, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3821, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.3479, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a21_15.id, cols: 18.6, nule: 14.5,zlin: -1.4, temp: -2.8, humidity: 94.7, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3821, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.3479, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a22_85.id, cols: 18.6, nule: 14.5,zlin: -1.4, temp: -2.8, humidity: 94.7, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3821, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.3479, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a24_75.id, cols: 18.6, nule: 14.5,zlin: -1.4, temp: -2.6, humidity: 94.7, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3822, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.3536, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a38_75.id, cols: 19.5, nule: 13.9,zlin: 0.4, temp: -2.3, humidity: 94.8, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3822, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.3536, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a36_25.id, cols: 19.5, nule: 13.9,zlin: 0.4, temp: -2.1, humidity: 94.9, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3822, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.3536, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a36_0.id, cols: 19.5, nule: 13.9,zlin: 0.4, temp: -2.1, humidity: 94.8, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3823, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.3578, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a38_75.id, cols: 14.6, nule: 8.8,zlin: 0.4, temp: -1.9, humidity: 94.8, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3823, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.3578, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a36_25.id, cols: 14.6, nule: 8.8,zlin: 0.4, temp: -1.7, humidity: 94.8, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3823, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.3578, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a36_0.id, cols: 14.6, nule: 8.8,zlin: 0.4, temp: -1.8, humidity: 94.8, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3824, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.3629, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a43_75.id, cols: 17.3, nule: 9.4,zlin: 0.4, temp: -1.7, humidity: 94.7, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3824, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.3629, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a41_25.id, cols: 17.3, nule: 9.4,zlin: 0.4, temp: -1.6, humidity: 94.5, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3824, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.3629, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a41_0.id, cols: 17.3, nule: 9.4,zlin: 0.4, temp: -1.6, humidity: 94.6, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3825, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.3666, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a43_75.id, cols: 17.2, nule: 4.1,zlin: 0.4, temp: -1.6, humidity: 94.4, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3825, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.3666, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a41_25.id, cols: 17.2, nule: 4.1,zlin: 0.4, temp: -1.6, humidity: 94.4, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11043812=Source.where(j2000_name: '1104+3812').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3825, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.3666, source_id: @a11043812.id, longitude: '11:04:27', latitude: '+38:12:31', frequency_id: @a41_0.id, cols: 17.2, nule: 4.1,zlin: 0.4, temp: -1.6, humidity: 94.4, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11451936=Source.where(j2000_name: '1145+1936').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3826, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.372, source_id: @a11451936.id, longitude: '11:45:05', latitude: '+19:36:22', frequency_id: @a16_75.id, cols: 17.2, nule: 4.1,zlin: 2.6, temp: -1.7, humidity: 94.3, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11451936=Source.where(j2000_name: '1145+1936').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3826, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.372, source_id: @a11451936.id, longitude: '11:45:05', latitude: '+19:36:22', frequency_id: @a14_25.id, cols: 17.2, nule: 4.1,zlin: 2.6, temp: -1.8, humidity: 94.2, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11451936=Source.where(j2000_name: '1145+1936').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3826, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61372.372, source_id: @a11451936.id, longitude: '11:45:05', latitude: '+19:36:22', frequency_id: @a14_0.id, cols: 17.2, nule: 4.1,zlin: 2.6, temp: -1.8, humidity: 94.3, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11451936=Source.where(j2000_name: '1145+1936').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3827, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.374, source_id: @a11451936.id, longitude: '11:45:05', latitude: '+19:36:22', frequency_id: @a16_75.id, cols: 17.2, nule: 4.1,zlin: 2.6, temp: -1.9, humidity: 94.1, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11451936=Source.where(j2000_name: '1145+1936').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3827, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.374, source_id: @a11451936.id, longitude: '11:45:05', latitude: '+19:36:22', frequency_id: @a14_25.id, cols: 17.2, nule: 4.1,zlin: 2.6, temp: -1.8, humidity: 94.2, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11451936=Source.where(j2000_name: '1145+1936').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3827, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61372.374, source_id: @a11451936.id, longitude: '11:45:05', latitude: '+19:36:22', frequency_id: @a14_0.id, cols: 17.2, nule: 4.1,zlin: 2.6, temp: -1.9, humidity: 94.2, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11451936=Source.where(j2000_name: '1145+1936').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3828, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.378, source_id: @a11451936.id, longitude: '11:45:05', latitude: '+19:36:22', frequency_id: @a16_75.id, cols: 26.8, nule: 8.8,zlin: 2.6, temp: -2.0, humidity: 94.1, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11451936=Source.where(j2000_name: '1145+1936').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3828, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.378, source_id: @a11451936.id, longitude: '11:45:05', latitude: '+19:36:22', frequency_id: @a14_25.id, cols: 26.8, nule: 8.8,zlin: 2.6, temp: -2.0, humidity: 94.0, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11451936=Source.where(j2000_name: '1145+1936').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3828, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61372.378, source_id: @a11451936.id, longitude: '11:45:05', latitude: '+19:36:22', frequency_id: @a14_0.id, cols: 26.8, nule: 8.8,zlin: 2.6, temp: -2.0, humidity: 94.0, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11451936=Source.where(j2000_name: '1145+1936').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3829, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.3831, source_id: @a11451936.id, longitude: '11:45:05', latitude: '+19:36:22', frequency_id: @a19_25.id, cols: 25.8, nule: 8.5,zlin: -1.4, temp: -2.0, humidity: 94.0, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11451936=Source.where(j2000_name: '1145+1936').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3829, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.3831, source_id: @a11451936.id, longitude: '11:45:05', latitude: '+19:36:22', frequency_id: @a21_15.id, cols: 25.8, nule: 8.5,zlin: -1.4, temp: -2.0, humidity: 94.0, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11451936=Source.where(j2000_name: '1145+1936').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3829, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.3831, source_id: @a11451936.id, longitude: '11:45:05', latitude: '+19:36:22', frequency_id: @a22_85.id, cols: 25.8, nule: 8.5,zlin: -1.4, temp: -2.0, humidity: 94.0, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11451936=Source.where(j2000_name: '1145+1936').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3829, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.3831, source_id: @a11451936.id, longitude: '11:45:05', latitude: '+19:36:22', frequency_id: @a24_75.id, cols: 25.8, nule: 8.5,zlin: -1.4, temp: -1.9, humidity: 94.0, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11451936=Source.where(j2000_name: '1145+1936').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3830, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.385, source_id: @a11451936.id, longitude: '11:45:05', latitude: '+19:36:22', frequency_id: @a19_25.id, cols: 25.8, nule: 8.5,zlin: -1.4, temp: -2.1, humidity: 94.0, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11451936=Source.where(j2000_name: '1145+1936').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3830, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.385, source_id: @a11451936.id, longitude: '11:45:05', latitude: '+19:36:22', frequency_id: @a21_15.id, cols: 25.8, nule: 8.5,zlin: -1.4, temp: -2.1, humidity: 94.0, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11451936=Source.where(j2000_name: '1145+1936').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3830, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.385, source_id: @a11451936.id, longitude: '11:45:05', latitude: '+19:36:22', frequency_id: @a22_85.id, cols: 25.8, nule: 8.5,zlin: -1.4, temp: -2.0, humidity: 94.0, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11451936=Source.where(j2000_name: '1145+1936').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3830, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.385, source_id: @a11451936.id, longitude: '11:45:05', latitude: '+19:36:22', frequency_id: @a24_75.id, cols: 25.8, nule: 8.5,zlin: -1.4, temp: -2.0, humidity: 94.0, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11451936=Source.where(j2000_name: '1145+1936').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3831, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.389, source_id: @a11451936.id, longitude: '11:45:05', latitude: '+19:36:22', frequency_id: @a19_25.id, cols: 24.6, nule: 2.0,zlin: -1.4, temp: -1.9, humidity: 93.9, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11451936=Source.where(j2000_name: '1145+1936').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3831, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.389, source_id: @a11451936.id, longitude: '11:45:05', latitude: '+19:36:22', frequency_id: @a21_15.id, cols: 24.6, nule: 2.0,zlin: -1.4, temp: -1.9, humidity: 94.0, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11451936=Source.where(j2000_name: '1145+1936').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3831, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.389, source_id: @a11451936.id, longitude: '11:45:05', latitude: '+19:36:22', frequency_id: @a22_85.id, cols: 24.6, nule: 2.0,zlin: -1.4, temp: -2.0, humidity: 93.9, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a11451936=Source.where(j2000_name: '1145+1936').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3831, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.389, source_id: @a11451936.id, longitude: '11:45:05', latitude: '+19:36:22', frequency_id: @a24_75.id, cols: 24.6, nule: 2.0,zlin: -1.4, temp: -2.0, humidity: 94.0, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a12213010=Source.where(j2000_name: '1221+3010').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3832, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.3947, source_id: @a12213010.id, longitude: '12:21:21', latitude: '+30:10:37', frequency_id: @a16_75.id, cols: 29.7, nule: 3.6,zlin: 2.6, temp: -1.9, humidity: 93.7, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a12213010=Source.where(j2000_name: '1221+3010').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3832, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.3947, source_id: @a12213010.id, longitude: '12:21:21', latitude: '+30:10:37', frequency_id: @a14_25.id, cols: 29.7, nule: 3.6,zlin: 2.6, temp: -2.0, humidity: 93.8, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a12213010=Source.where(j2000_name: '1221+3010').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3832, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61372.3947, source_id: @a12213010.id, longitude: '12:21:21', latitude: '+30:10:37', frequency_id: @a14_0.id, cols: 29.7, nule: 3.6,zlin: 2.6, temp: -2.0, humidity: 93.8, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a12213010=Source.where(j2000_name: '1221+3010').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3833, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.3967, source_id: @a12213010.id, longitude: '12:21:21', latitude: '+30:10:37', frequency_id: @a16_75.id, cols: 29.7, nule: 3.6,zlin: 2.6, temp: -1.9, humidity: 93.7, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a12213010=Source.where(j2000_name: '1221+3010').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3833, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.3967, source_id: @a12213010.id, longitude: '12:21:21', latitude: '+30:10:37', frequency_id: @a14_25.id, cols: 29.7, nule: 3.6,zlin: 2.6, temp: -1.8, humidity: 93.7, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a12213010=Source.where(j2000_name: '1221+3010').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3833, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61372.3967, source_id: @a12213010.id, longitude: '12:21:21', latitude: '+30:10:37', frequency_id: @a14_0.id, cols: 29.7, nule: 3.6,zlin: 2.6, temp: -1.8, humidity: 93.6, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a12242436=Source.where(j2000_name: '1224+2436').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3834, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.4023, source_id: @a12242436.id, longitude: '12:24:24', latitude: '+24:36:23', frequency_id: @a16_75.id, cols: 29.7, nule: 3.6,zlin: 2.6, temp: -1.6, humidity: 93.6, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a12242436=Source.where(j2000_name: '1224+2436').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3834, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.4023, source_id: @a12242436.id, longitude: '12:24:24', latitude: '+24:36:23', frequency_id: @a14_25.id, cols: 29.7, nule: 3.6,zlin: 2.6, temp: -1.7, humidity: 93.6, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a12242436=Source.where(j2000_name: '1224+2436').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3834, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61372.4023, source_id: @a12242436.id, longitude: '12:24:24', latitude: '+24:36:23', frequency_id: @a14_0.id, cols: 29.7, nule: 3.6,zlin: 2.6, temp: -1.7, humidity: 93.6, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a12242436=Source.where(j2000_name: '1224+2436').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3835, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.4043, source_id: @a12242436.id, longitude: '12:24:24', latitude: '+24:36:23', frequency_id: @a16_75.id, cols: 29.7, nule: 3.6,zlin: 2.6, temp: -1.6, humidity: 93.5, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a12242436=Source.where(j2000_name: '1224+2436').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3835, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.4043, source_id: @a12242436.id, longitude: '12:24:24', latitude: '+24:36:23', frequency_id: @a14_25.id, cols: 29.7, nule: 3.6,zlin: 2.6, temp: -1.7, humidity: 93.5, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a12242436=Source.where(j2000_name: '1224+2436').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3835, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61372.4043, source_id: @a12242436.id, longitude: '12:24:24', latitude: '+24:36:23', frequency_id: @a14_0.id, cols: 29.7, nule: 3.6,zlin: 2.6, temp: -1.6, humidity: 93.5, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a12242436=Source.where(j2000_name: '1224+2436').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3836, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.4084, source_id: @a12242436.id, longitude: '12:24:24', latitude: '+24:36:23', frequency_id: @a16_75.id, cols: 29.7, nule: 3.6,zlin: 2.6, temp: -1.6, humidity: 93.5, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a12242436=Source.where(j2000_name: '1224+2436').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3836, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.4084, source_id: @a12242436.id, longitude: '12:24:24', latitude: '+24:36:23', frequency_id: @a14_25.id, cols: 29.7, nule: 3.6,zlin: 2.6, temp: -1.6, humidity: 93.5, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a12242436=Source.where(j2000_name: '1224+2436').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3836, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61372.4084, source_id: @a12242436.id, longitude: '12:24:24', latitude: '+24:36:23', frequency_id: @a14_0.id, cols: 29.7, nule: 3.6,zlin: 2.6, temp: -1.6, humidity: 93.5, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3837, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.4141, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a19_25.id, cols: 29.7, nule: 3.6,zlin: -1.4, temp: -1.4, humidity: 93.4, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3837, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.4141, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a21_15.id, cols: 29.7, nule: 3.6,zlin: -1.4, temp: -1.4, humidity: 93.4, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3837, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.4141, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a22_85.id, cols: 29.7, nule: 3.6,zlin: -1.4, temp: -1.4, humidity: 93.4, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3837, febe: 'S14mm-OPTOCBE', n_scans: 4, mjd: 61372.4141, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a24_75.id, cols: 29.7, nule: 3.6,zlin: -1.4, temp: -1.4, humidity: 93.4, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3838, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.416, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a19_25.id, cols: 29.7, nule: 3.6,zlin: -1.4, temp: -1.3, humidity: 93.4, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3838, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.416, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a21_15.id, cols: 29.7, nule: 3.6,zlin: -1.4, temp: -1.4, humidity: 93.3, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3838, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.416, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a22_85.id, cols: 29.7, nule: 3.6,zlin: -1.4, temp: -1.3, humidity: 93.4, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3838, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.416, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a24_75.id, cols: 29.7, nule: 3.6,zlin: -1.4, temp: -1.4, humidity: 93.3, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a19_25=Frequency.where(freq_ghz: 19.25).first_or_create
+Observation.create(scan_nr: 3839, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.4199, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a19_25.id, cols: 23.0, nule: -1.8,zlin: -1.4, temp: -1.2, humidity: 93.0, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a21_15=Frequency.where(freq_ghz: 21.15).first_or_create
+Observation.create(scan_nr: 3839, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.4199, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a21_15.id, cols: 23.0, nule: -1.8,zlin: -1.4, temp: -1.2, humidity: 93.0, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a22_85=Frequency.where(freq_ghz: 22.85).first_or_create
+Observation.create(scan_nr: 3839, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.4199, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a22_85.id, cols: 23.0, nule: -1.8,zlin: -1.4, temp: -1.3, humidity: 93.0, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a24_75=Frequency.where(freq_ghz: 24.75).first_or_create
+Observation.create(scan_nr: 3839, febe: 'S14mm-OPTOCBE', n_scans: 8, mjd: 61372.4199, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a24_75.id, cols: 23.0, nule: -1.8,zlin: -1.4, temp: -1.2, humidity: 93.0, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3840, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.4249, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a38_75.id, cols: 23.0, nule: -1.5,zlin: 0.4, temp: -1.1, humidity: 92.6, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3840, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.4249, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a36_25.id, cols: 23.0, nule: -1.5,zlin: 0.4, temp: -1.1, humidity: 92.4, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3840, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.4249, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a36_0.id, cols: 23.0, nule: -1.5,zlin: 0.4, temp: -1.1, humidity: 92.1, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a38_75=Frequency.where(freq_ghz: 38.75).first_or_create
+Observation.create(scan_nr: 3841, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.4288, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a38_75.id, cols: 24.7, nule: 1.9,zlin: 0.4, temp: -1.0, humidity: 91.7, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a36_25=Frequency.where(freq_ghz: 36.25).first_or_create
+Observation.create(scan_nr: 3841, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.4288, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a36_25.id, cols: 24.7, nule: 1.9,zlin: 0.4, temp: -1.0, humidity: 91.6, pressure: 989.9, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a36_0=Frequency.where(freq_ghz: 36.0).first_or_create
+Observation.create(scan_nr: 3841, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.4288, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a36_0.id, cols: 24.7, nule: 1.9,zlin: 0.4, temp: -1.0, humidity: 91.4, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3842, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.4338, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a43_75.id, cols: 27.0, nule: -1.0,zlin: 0.4, temp: -0.6, humidity: 90.7, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3842, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.4338, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a41_25.id, cols: 27.0, nule: -1.0,zlin: 0.4, temp: -0.7, humidity: 90.7, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3842, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.4338, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a41_0.id, cols: 27.0, nule: -1.0,zlin: 0.4, temp: -0.7, humidity: 90.8, pressure: 990.0, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a43_75=Frequency.where(freq_ghz: 43.75).first_or_create
+Observation.create(scan_nr: 3843, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.4377, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a43_75.id, cols: 21.5, nule: -1.3,zlin: 0.4, temp: -0.3, humidity: 89.7, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a41_25=Frequency.where(freq_ghz: 41.25).first_or_create
+Observation.create(scan_nr: 3843, febe: 'S7mm-OPTOCBE', n_scans: 8, mjd: 61372.4377, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a41_25.id, cols: 21.5, nule: -1.3,zlin: 0.4, temp: -0.3, humidity: 90.1, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a12242122=Source.where(j2000_name: '1224+2122').first_or_create
+@a41_0=Frequency.where(freq_ghz: 41.0).first_or_create
+Observation.create(scan_nr: 3843, febe: 'S7mm-EDDPOL', n_scans: 8, mjd: 61372.4377, source_id: @a12242122.id, longitude: '12:24:54', latitude: '+21:22:46', frequency_id: @a41_0.id, cols: 21.5, nule: -1.3,zlin: 0.4, temp: -0.3, humidity: 89.7, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a14431200=Source.where(j2000_name: '1443+1200').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3844, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.4434, source_id: @a14431200.id, longitude: '14:42:48', latitude: '+12:00:40', frequency_id: @a16_75.id, cols: 21.5, nule: -1.3,zlin: 2.6, temp: -0.3, humidity: 87.8, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a14431200=Source.where(j2000_name: '1443+1200').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3844, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.4434, source_id: @a14431200.id, longitude: '14:42:48', latitude: '+12:00:40', frequency_id: @a14_25.id, cols: 21.5, nule: -1.3,zlin: 2.6, temp: -0.3, humidity: 87.8, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a14431200=Source.where(j2000_name: '1443+1200').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3844, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61372.4434, source_id: @a14431200.id, longitude: '14:42:48', latitude: '+12:00:40', frequency_id: @a14_0.id, cols: 21.5, nule: -1.3,zlin: 2.6, temp: -0.5, humidity: 87.6, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a14431200=Source.where(j2000_name: '1443+1200').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3845, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.4454, source_id: @a14431200.id, longitude: '14:42:48', latitude: '+12:00:40', frequency_id: @a16_75.id, cols: 21.5, nule: -1.3,zlin: 2.6, temp: -0.5, humidity: 87.4, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a14431200=Source.where(j2000_name: '1443+1200').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3845, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.4454, source_id: @a14431200.id, longitude: '14:42:48', latitude: '+12:00:40', frequency_id: @a14_25.id, cols: 21.5, nule: -1.3,zlin: 2.6, temp: -0.4, humidity: 87.2, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a14431200=Source.where(j2000_name: '1443+1200').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3845, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61372.4454, source_id: @a14431200.id, longitude: '14:42:48', latitude: '+12:00:40', frequency_id: @a14_0.id, cols: 21.5, nule: -1.3,zlin: 2.6, temp: -0.5, humidity: 86.6, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a14431200=Source.where(j2000_name: '1443+1200').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3846, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.4498, source_id: @a14431200.id, longitude: '14:42:48', latitude: '+12:00:40', frequency_id: @a16_75.id, cols: 21.5, nule: -1.3,zlin: 2.6, temp: -0.4, humidity: 84.6, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a14431200=Source.where(j2000_name: '1443+1200').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3846, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.4498, source_id: @a14431200.id, longitude: '14:42:48', latitude: '+12:00:40', frequency_id: @a14_25.id, cols: 21.5, nule: -1.3,zlin: 2.6, temp: -0.4, humidity: 85.2, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a14431200=Source.where(j2000_name: '1443+1200').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3846, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61372.4498, source_id: @a14431200.id, longitude: '14:42:48', latitude: '+12:00:40', frequency_id: @a14_0.id, cols: 21.5, nule: -1.3,zlin: 2.6, temp: -0.4, humidity: 85.3, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a19432118=Source.where(j2000_name: '1943+2118').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3847, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.4575, source_id: @a19432118.id, longitude: '19:43:56', latitude: '+21:18:07', frequency_id: @a16_75.id, cols: 21.5, nule: -1.3,zlin: 2.6, temp: -0.5, humidity: 83.2, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a19432118=Source.where(j2000_name: '1943+2118').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3847, febe: 'S20mm-OPTOCBE', n_scans: 4, mjd: 61372.4575, source_id: @a19432118.id, longitude: '19:43:56', latitude: '+21:18:07', frequency_id: @a14_25.id, cols: 21.5, nule: -1.3,zlin: 2.6, temp: -0.4, humidity: 83.2, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a19432118=Source.where(j2000_name: '1943+2118').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3847, febe: 'S20mm-EDDPOL', n_scans: 4, mjd: 61372.4575, source_id: @a19432118.id, longitude: '19:43:56', latitude: '+21:18:07', frequency_id: @a14_0.id, cols: 21.5, nule: -1.3,zlin: 2.6, temp: -0.5, humidity: 83.2, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a19432118=Source.where(j2000_name: '1943+2118').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3848, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.4594, source_id: @a19432118.id, longitude: '19:43:56', latitude: '+21:18:07', frequency_id: @a16_75.id, cols: 21.5, nule: -1.3,zlin: 2.6, temp: -0.6, humidity: 83.1, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a19432118=Source.where(j2000_name: '1943+2118').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3848, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.4594, source_id: @a19432118.id, longitude: '19:43:56', latitude: '+21:18:07', frequency_id: @a14_25.id, cols: 21.5, nule: -1.3,zlin: 2.6, temp: -0.5, humidity: 83.1, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a19432118=Source.where(j2000_name: '1943+2118').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3848, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61372.4594, source_id: @a19432118.id, longitude: '19:43:56', latitude: '+21:18:07', frequency_id: @a14_0.id, cols: 21.5, nule: -1.3,zlin: 2.6, temp: -0.5, humidity: 83.0, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a19432118=Source.where(j2000_name: '1943+2118').first_or_create
+@a16_75=Frequency.where(freq_ghz: 16.75).first_or_create
+Observation.create(scan_nr: 3849, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.4632, source_id: @a19432118.id, longitude: '19:43:56', latitude: '+21:18:07', frequency_id: @a16_75.id, cols: -5.9, nule: -1.7,zlin: 2.6, temp: -0.4, humidity: 81.8, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a19432118=Source.where(j2000_name: '1943+2118').first_or_create
+@a14_25=Frequency.where(freq_ghz: 14.25).first_or_create
+Observation.create(scan_nr: 3849, febe: 'S20mm-OPTOCBE', n_scans: 8, mjd: 61372.4632, source_id: @a19432118.id, longitude: '19:43:56', latitude: '+21:18:07', frequency_id: @a14_25.id, cols: -5.9, nule: -1.7,zlin: 2.6, temp: -0.4, humidity: 82.4, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a19432118=Source.where(j2000_name: '1943+2118').first_or_create
+@a14_0=Frequency.where(freq_ghz: 14.0).first_or_create
+Observation.create(scan_nr: 3849, febe: 'S20mm-EDDPOL', n_scans: 8, mjd: 61372.4632, source_id: @a19432118.id, longitude: '19:43:56', latitude: '+21:18:07', frequency_id: @a14_0.id, cols: -5.9, nule: -1.7,zlin: 2.6, temp: -0.5, humidity: 82.5, pressure: 989.5, epoch_id: @a2026_11_27.id)
+@a3C286=Source.where(j2000_name: '3C286').first_or_create
 @a17_0=Frequency.where(freq_ghz: 17.0).first_or_create
 Observation.create(scan_nr: 6749, febe: 'S20mm-SPECPOL', n_scans: 4, mjd: 60230.6037, source_id: @a3C286.id, longitude: '13:31:08', latitude: '+30:30:32', frequency_id: @a17_0.id, cols: 2.8, nule: 1.2,zlin: 4.1, temp: 19.6, humidity: 61.8, pressure: 972.1, epoch_id: @a2023_10_13.id)
 @a3C286=Source.where(j2000_name: '3C286').first_or_create
@@ -368794,136 +371393,6 @@ Result.create(observation_id: @obs.id, elevation: 55.2,source_id: @aW3OH.id ,sca
 Result.create(observation_id: @obs.id, elevation: 54.5,source_id: @aW3OH.id ,scan_nr: 8533, epoch_id: @a2026_04_05.id ,frequency_id: @a6_3.id,value_jy: 0.7874,error_jy: 0.0070,mjd: 61135.7228,pol_flux: 0.0091,pol_flux_err: 0.0082, pol_frac: 1.152, pol_frac_err: 1.041,evpa: 19.90, evpa_err: 29.11)
 @obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a6_3.id, scan_nr: 8534).first_or_create
 Result.create(observation_id: @obs.id, elevation: 54.1,source_id: @aW3OH.id ,scan_nr: 8534, epoch_id: @a2026_04_05.id ,frequency_id: @a6_3.id,value_jy: 0.8392,error_jy: 0.0075,mjd: 61135.7251,pol_flux: 0.0035,pol_flux_err: 0.0089, pol_frac: 0.416, pol_frac_err: 1.066,evpa: 72.53, evpa_err: 94.54)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8770).first_or_create
-Result.create(observation_id: @obs.id, elevation: 39.0,source_id: @a02170144.id ,scan_nr: 8770, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 1.8813,error_jy: 0.0354,mjd: 61136.5869,pol_flux: 0.0836,pol_flux_err: 0.0031, pol_frac: 4.446, pol_frac_err: 0.184,evpa: 29.67, evpa_err: 0.94)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8771).first_or_create
-Result.create(observation_id: @obs.id, elevation: 38.7,source_id: @a02170144.id ,scan_nr: 8771, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 1.9070,error_jy: 0.0359,mjd: 61136.5909,pol_flux: 0.0755,pol_flux_err: 0.0034, pol_frac: 3.960, pol_frac_err: 0.192,evpa: 28.89, evpa_err: 1.13)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8792).first_or_create
-Result.create(observation_id: @obs.id, elevation: 32.7,source_id: @a03130228.id ,scan_nr: 8792, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.1524,error_jy: 0.0029,mjd: 61136.6786,pol_flux: 0.0037,pol_flux_err: 0.0029, pol_frac: 2.444, pol_frac_err: 1.903,evpa: -31.83, evpa_err: 19.50)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8793).first_or_create
-Result.create(observation_id: @obs.id, elevation: 32.1,source_id: @a03130228.id ,scan_nr: 8793, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.1679,error_jy: 0.0032,mjd: 61136.6823,pol_flux: 0.0025,pol_flux_err: 0.0052, pol_frac: 1.502, pol_frac_err: 3.082,evpa: 77.45, evpa_err: 74.35)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8560).first_or_create
-Result.create(observation_id: @obs.id, elevation: 27.2,source_id: @a04491121.id ,scan_nr: 8560, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 1.2952,error_jy: 0.0247,mjd: 61135.8129,pol_flux: 0.0167,pol_flux_err: 0.0044, pol_frac: 1.286, pol_frac_err: 0.341,evpa: -37.20, evpa_err: 6.16)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8561).first_or_create
-Result.create(observation_id: @obs.id, elevation: 26.7,source_id: @a04491121.id ,scan_nr: 8561, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 1.2770,error_jy: 0.0243,mjd: 61135.8153,pol_flux: 0.0241,pol_flux_err: 0.0031, pol_frac: 1.885, pol_frac_err: 0.246,evpa: -32.68, evpa_err: 3.17)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8562).first_or_create
-Result.create(observation_id: @obs.id, elevation: 25.9,source_id: @a04491121.id ,scan_nr: 8562, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 1.3001,error_jy: 0.0248,mjd: 61135.8192,pol_flux: 0.0291,pol_flux_err: 0.0034, pol_frac: 2.240, pol_frac_err: 0.262,evpa: -26.18, evpa_err: 3.10)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8578).first_or_create
-Result.create(observation_id: @obs.id, elevation: 40.5,source_id: @a06502502.id ,scan_nr: 8578, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.0827,error_jy: 0.0016,mjd: 61135.8842,pol_flux: 0.0027,pol_flux_err: 0.0024, pol_frac: 3.303, pol_frac_err: 2.926,evpa: 74.46, evpa_err: 28.57)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8817).first_or_create
-Result.create(observation_id: @obs.id, elevation: 56.2,source_id: @a07381742.id ,scan_nr: 8817, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 1.2134,error_jy: 0.0229,mjd: 61136.7858,pol_flux: 0.0520,pol_flux_err: 0.0043, pol_frac: 4.286, pol_frac_err: 0.360,evpa: 134.29, evpa_err: 1.76)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8818).first_or_create
-Result.create(observation_id: @obs.id, elevation: 56.1,source_id: @a07381742.id ,scan_nr: 8818, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 1.2059,error_jy: 0.0228,mjd: 61136.7884,pol_flux: 0.0463,pol_flux_err: 0.0032, pol_frac: 3.842, pol_frac_err: 0.272,evpa: 135.44, evpa_err: 1.48)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8819).first_or_create
-Result.create(observation_id: @obs.id, elevation: 55.7,source_id: @a07381742.id ,scan_nr: 8819, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 1.2325,error_jy: 0.0233,mjd: 61136.7926,pol_flux: 0.0505,pol_flux_err: 0.0033, pol_frac: 4.095, pol_frac_err: 0.277,evpa: 136.41, evpa_err: 1.37)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8875).first_or_create
-Result.create(observation_id: @obs.id, elevation: 40.9,source_id: @a08095219.id ,scan_nr: 8875, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.1367,error_jy: 0.0026,mjd: 61137.0128,pol_flux: 0.0060,pol_flux_err: 0.0034, pol_frac: 4.397, pol_frac_err: 2.490,evpa: -27.34, evpa_err: 14.93)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8813).first_or_create
-Result.create(observation_id: @obs.id, elevation: 41.9,source_id: @a08120237.id ,scan_nr: 8813, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.0387,error_jy: 0.0008,mjd: 61136.7703,pol_flux: 0.0164,pol_flux_err: 0.0050, pol_frac: 42.427, pol_frac_err: 12.917,evpa: 27.35, evpa_err: 7.85)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8815).first_or_create
-Result.create(observation_id: @obs.id, elevation: 42.0,source_id: @a08120237.id ,scan_nr: 8815, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.0381,error_jy: 0.0007,mjd: 61136.777,pol_flux: 0.0158,pol_flux_err: 0.0031, pol_frac: 41.379, pol_frac_err: 8.136,evpa: 116.31, evpa_err: 5.21)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8816).first_or_create
-Result.create(observation_id: @obs.id, elevation: 42.0,source_id: @a08120237.id ,scan_nr: 8816, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.0351,error_jy: 0.0007,mjd: 61136.7811,pol_flux: 0.0034,pol_flux_err: 0.0034, pol_frac: 9.608, pol_frac_err: 9.713,evpa: 115.61, evpa_err: 27.12)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8883).first_or_create
-Result.create(observation_id: @obs.id, elevation: 53.7,source_id: @a10315053.id ,scan_nr: 8883, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.0321,error_jy: 0.0006,mjd: 61137.0422,pol_flux: 0.0052,pol_flux_err: 0.0034, pol_frac: 16.237, pol_frac_err: 10.623,evpa: 101.15, evpa_err: 23.63)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8617).first_or_create
-Result.create(observation_id: @obs.id, elevation: 48.7,source_id: @a10582817.id ,scan_nr: 8617, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.0944,error_jy: 0.0018,mjd: 61136.0285,pol_flux: 0.0039,pol_flux_err: 0.0036, pol_frac: 4.164, pol_frac_err: 3.815,evpa: 20.70, evpa_err: 27.10)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8618).first_or_create
-Result.create(observation_id: @obs.id, elevation: 48.3,source_id: @a10582817.id ,scan_nr: 8618, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.1059,error_jy: 0.0020,mjd: 61136.031,pol_flux: 0.0035,pol_flux_err: 0.0027, pol_frac: 3.290, pol_frac_err: 2.576,evpa: 27.53, evpa_err: 20.59)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8619).first_or_create
-Result.create(observation_id: @obs.id, elevation: 47.4,source_id: @a10582817.id ,scan_nr: 8619, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.1039,error_jy: 0.0020,mjd: 61136.0349,pol_flux: 0.0035,pol_flux_err: 0.0032, pol_frac: 3.408, pol_frac_err: 3.072,evpa: 21.90, evpa_err: 26.11)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8626).first_or_create
-Result.create(observation_id: @obs.id, elevation: 48.4,source_id: @a11043812.id ,scan_nr: 8626, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.3493,error_jy: 0.0065,mjd: 61136.0626,pol_flux: 0.0039,pol_flux_err: 0.0035, pol_frac: 1.111, pol_frac_err: 1.011,evpa: 88.25, evpa_err: 33.56)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8627).first_or_create
-Result.create(observation_id: @obs.id, elevation: 47.9,source_id: @a11043812.id ,scan_nr: 8627, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.3466,error_jy: 0.0065,mjd: 61136.0651,pol_flux: 0.0124,pol_flux_err: 0.0025, pol_frac: 3.588, pol_frac_err: 0.738,evpa: 81.53, evpa_err: 7.43)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8628).first_or_create
-Result.create(observation_id: @obs.id, elevation: 47.0,source_id: @a11043812.id ,scan_nr: 8628, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.3567,error_jy: 0.0067,mjd: 61136.069,pol_flux: 0.0024,pol_flux_err: 0.0027, pol_frac: 0.678, pol_frac_err: 0.759,evpa: -13.46, evpa_err: 38.03)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8889).first_or_create
-Result.create(observation_id: @obs.id, elevation: 59.1,source_id: @a11366737.id ,scan_nr: 8889, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.0379,error_jy: 0.0007,mjd: 61137.0718,pol_flux: 0.0039,pol_flux_err: 0.0029, pol_frac: 10.398, pol_frac_err: 7.734,evpa: 127.28, evpa_err: 17.67)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8890).first_or_create
-Result.create(observation_id: @obs.id, elevation: 58.6,source_id: @a11366737.id ,scan_nr: 8890, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.0322,error_jy: 0.0006,mjd: 61137.0756,pol_flux: 0.0040,pol_flux_err: 0.0030, pol_frac: 12.416, pol_frac_err: 9.242,evpa: 28.40, evpa_err: 19.32)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8891).first_or_create
-Result.create(observation_id: @obs.id, elevation: 57.6,source_id: @a11367009.id ,scan_nr: 8891, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.1593,error_jy: 0.0030,mjd: 61137.081,pol_flux: 0.0060,pol_flux_err: 0.0029, pol_frac: 3.754, pol_frac_err: 1.799,evpa: -7.08, evpa_err: 16.57)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8892).first_or_create
-Result.create(observation_id: @obs.id, elevation: 57.4,source_id: @a11367009.id ,scan_nr: 8892, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.1553,error_jy: 0.0030,mjd: 61137.0833,pol_flux: 0.0073,pol_flux_err: 0.0020, pol_frac: 4.701, pol_frac_err: 1.304,evpa: 6.26, evpa_err: 9.65)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8893).first_or_create
-Result.create(observation_id: @obs.id, elevation: 56.9,source_id: @a11367009.id ,scan_nr: 8893, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.1608,error_jy: 0.0031,mjd: 61137.0873,pol_flux: 0.0061,pol_flux_err: 0.0024, pol_frac: 3.817, pol_frac_err: 1.491,evpa: -15.67, evpa_err: 12.54)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8641).first_or_create
-Result.create(observation_id: @obs.id, elevation: 15.2,source_id: @a12070106.id ,scan_nr: 8641, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.4938,error_jy: 0.0092,mjd: 61136.1255,pol_flux: 0.0075,pol_flux_err: 0.0039, pol_frac: 1.512, pol_frac_err: 0.788,evpa: 48.46, evpa_err: 11.76)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8642).first_or_create
-Result.create(observation_id: @obs.id, elevation: 14.4,source_id: @a12070106.id ,scan_nr: 8642, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.4902,error_jy: 0.0091,mjd: 61136.1294,pol_flux: 0.0069,pol_flux_err: 0.0039, pol_frac: 1.403, pol_frac_err: 0.787,evpa: 42.73, evpa_err: 12.74)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8659).first_or_create
-Result.create(observation_id: @obs.id, elevation: 24.1,source_id: @a12213010.id ,scan_nr: 8659, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.0501,error_jy: 0.0009,mjd: 61136.2006,pol_flux: 0.0025,pol_flux_err: 0.0029, pol_frac: 4.891, pol_frac_err: 5.791,evpa: 74.02, evpa_err: 37.09)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8660).first_or_create
-Result.create(observation_id: @obs.id, elevation: 23.3,source_id: @a12213010.id ,scan_nr: 8660, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.0460,error_jy: 0.0009,mjd: 61136.2047,pol_flux: 0.0061,pol_flux_err: 0.0027, pol_frac: 13.266, pol_frac_err: 5.928,evpa: 73.11, evpa_err: 13.77)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8669).first_or_create
-Result.create(observation_id: @obs.id, elevation: 23.3,source_id: @a14431200.id ,scan_nr: 8669, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.0461,error_jy: 0.0012,mjd: 61136.243,pol_flux: 0.0021,pol_flux_err: 0.0039, pol_frac: 4.664, pol_frac_err: 8.407,evpa: -29.92, evpa_err: 46.29)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8918).first_or_create
-Result.create(observation_id: @obs.id, elevation: 74.5,source_id: @a16533945.id ,scan_nr: 8918, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 1.3264,error_jy: 0.0253,mjd: 61137.1871,pol_flux: 0.0158,pol_flux_err: 0.0034, pol_frac: 1.194, pol_frac_err: 0.255,evpa: 0.39, evpa_err: 7.36)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8920).first_or_create
-Result.create(observation_id: @obs.id, elevation: 72.5,source_id: @a16533945.id ,scan_nr: 8920, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 1.3052,error_jy: 0.0249,mjd: 61137.1982,pol_flux: 0.0318,pol_flux_err: 0.0028, pol_frac: 2.436, pol_frac_err: 0.217,evpa: -12.01, evpa_err: 2.88)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8671).first_or_create
-Result.create(observation_id: @obs.id, elevation: 44.5,source_id: @a17281215.id ,scan_nr: 8671, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.6543,error_jy: 0.0121,mjd: 61136.2533,pol_flux: 0.0216,pol_flux_err: 0.0033, pol_frac: 3.301, pol_frac_err: 0.500,evpa: -18.98, evpa_err: 4.53)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8673).first_or_create
-Result.create(observation_id: @obs.id, elevation: 43.5,source_id: @a17281215.id ,scan_nr: 8673, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.7090,error_jy: 0.0131,mjd: 61136.2598,pol_flux: 0.0408,pol_flux_err: 0.0036, pol_frac: 5.753, pol_frac_err: 0.514,evpa: -26.28, evpa_err: 2.30)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8674).first_or_create
-Result.create(observation_id: @obs.id, elevation: 42.9,source_id: @a17281215.id ,scan_nr: 8674, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.7069,error_jy: 0.0130,mjd: 61136.2638,pol_flux: 0.0356,pol_flux_err: 0.0026, pol_frac: 5.029, pol_frac_err: 0.385,evpa: -24.83, evpa_err: 2.05)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8731).first_or_create
-Result.create(observation_id: @obs.id, elevation: 30.4,source_id: @a20491003.id ,scan_nr: 8731, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.5828,error_jy: 0.0109,mjd: 61136.4583,pol_flux: 0.0073,pol_flux_err: 0.0045, pol_frac: 1.247, pol_frac_err: 0.764,evpa: -37.38, evpa_err: 14.28)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8732).first_or_create
-Result.create(observation_id: @obs.id, elevation: 30.0,source_id: @a20491003.id ,scan_nr: 8732, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.7123,error_jy: 0.0134,mjd: 61136.4607,pol_flux: 0.0199,pol_flux_err: 0.0033, pol_frac: 2.789, pol_frac_err: 0.472,evpa: -27.97, evpa_err: 4.39)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8733).first_or_create
-Result.create(observation_id: @obs.id, elevation: 29.2,source_id: @a20491003.id ,scan_nr: 8733, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.6693,error_jy: 0.0126,mjd: 61136.4646,pol_flux: 0.0059,pol_flux_err: 0.0123, pol_frac: 0.883, pol_frac_err: 1.834,evpa: -26.46, evpa_err: 53.29)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8712).first_or_create
-Result.create(observation_id: @obs.id, elevation: 63.9,source_id: @a21262904.id ,scan_nr: 8712, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.1000,error_jy: 0.0019,mjd: 61136.3901,pol_flux: 0.0067,pol_flux_err: 0.0039, pol_frac: 6.659, pol_frac_err: 3.859,evpa: 47.22, evpa_err: 13.25)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8713).first_or_create
-Result.create(observation_id: @obs.id, elevation: 63.6,source_id: @a21262904.id ,scan_nr: 8713, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.1232,error_jy: 0.0023,mjd: 61136.3925,pol_flux: 0.0078,pol_flux_err: 0.0036, pol_frac: 6.300, pol_frac_err: 2.946,evpa: -22.27, evpa_err: 13.43)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8714).first_or_create
-Result.create(observation_id: @obs.id, elevation: 62.9,source_id: @a21262904.id ,scan_nr: 8714, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.1070,error_jy: 0.0020,mjd: 61136.3969,pol_flux: 0.0056,pol_flux_err: 0.0046, pol_frac: 5.200, pol_frac_err: 4.272,evpa: 26.13, evpa_err: 21.96)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8603).first_or_create
-Result.create(observation_id: @obs.id, elevation: 68.6,source_id: @a3C286.id ,scan_nr: 8603, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 3.5307,error_jy: 0.0665,mjd: 61135.979,pol_flux: 0.4386,pol_flux_err: 0.0110, pol_frac: 12.422, pol_frac_err: 0.389,evpa: 33.42, evpa_err: 0.64)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8605).first_or_create
-Result.create(observation_id: @obs.id, elevation: 69.0,source_id: @a3C286.id ,scan_nr: 8605, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 3.5578,error_jy: 0.0670,mjd: 61135.9833,pol_flux: 0.4132,pol_flux_err: 0.0046, pol_frac: 11.613, pol_frac_err: 0.254,evpa: 33.63, evpa_err: 0.28)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8606).first_or_create
-Result.create(observation_id: @obs.id, elevation: 69.2,source_id: @a3C286.id ,scan_nr: 8606, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 3.6823,error_jy: 0.0693,mjd: 61135.9856,pol_flux: 0.4280,pol_flux_err: 0.0045, pol_frac: 11.622, pol_frac_err: 0.251,evpa: 34.52, evpa_err: 0.26)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8836).first_or_create
-Result.create(observation_id: @obs.id, elevation: 44.6,source_id: @a3C286.id ,scan_nr: 8836, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 3.4974,error_jy: 0.0663,mjd: 61136.8491,pol_flux: 0.4778,pol_flux_err: 0.0119, pol_frac: 13.662, pol_frac_err: 0.429,evpa: 43.28, evpa_err: 0.50)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8837).first_or_create
-Result.create(observation_id: @obs.id, elevation: 45.0,source_id: @a3C286.id ,scan_nr: 8837, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 3.5642,error_jy: 0.0675,mjd: 61136.8511,pol_flux: 0.5163,pol_flux_err: 0.0146, pol_frac: 14.485, pol_frac_err: 0.493,evpa: 44.48, evpa_err: 0.56)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8899).first_or_create
-Result.create(observation_id: @obs.id, elevation: 54.5,source_id: @a3C286.id ,scan_nr: 8899, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 3.5461,error_jy: 0.0675,mjd: 61137.1121,pol_flux: 0.4096,pol_flux_err: 0.0045, pol_frac: 11.550, pol_frac_err: 0.254,evpa: 30.73, evpa_err: 0.31)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8900).first_or_create
-Result.create(observation_id: @obs.id, elevation: 54.1,source_id: @a3C286.id ,scan_nr: 8900, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 3.5902,error_jy: 0.0684,mjd: 61137.1142,pol_flux: 0.4376,pol_flux_err: 0.0051, pol_frac: 12.190, pol_frac_err: 0.272,evpa: 34.17, evpa_err: 0.32)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8688).first_or_create
-Result.create(observation_id: @obs.id, elevation: 81.8,source_id: @aNGC7027.id ,scan_nr: 8688, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.5478,error_jy: 0.1021,mjd: 61136.3186,pol_flux: 0.0735,pol_flux_err: 0.0045, pol_frac: 1.325, pol_frac_err: 0.084,evpa: 23.56, evpa_err: 1.71)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8691).first_or_create
-Result.create(observation_id: @obs.id, elevation: 81.8,source_id: @aNGC7027.id ,scan_nr: 8691, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.3936,error_jy: 0.0992,mjd: 61136.3254,pol_flux: 0.0254,pol_flux_err: 0.0045, pol_frac: 0.470, pol_frac_err: 0.083,evpa: 21.41, evpa_err: 5.14)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8707).first_or_create
-Result.create(observation_id: @obs.id, elevation: 73.7,source_id: @aNGC7027.id ,scan_nr: 8707, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.6549,error_jy: 0.1044,mjd: 61136.3782,pol_flux: 0.0249,pol_flux_err: 0.0232, pol_frac: 0.440, pol_frac_err: 0.411,evpa: 6.35, evpa_err: 34.80)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8708).first_or_create
-Result.create(observation_id: @obs.id, elevation: 73.3,source_id: @aNGC7027.id ,scan_nr: 8708, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.6188,error_jy: 0.1038,mjd: 61136.3804,pol_flux: 0.0436,pol_flux_err: 0.0031, pol_frac: 0.776, pol_frac_err: 0.056,evpa: -4.69, evpa_err: 2.47)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8710).first_or_create
-Result.create(observation_id: @obs.id, elevation: 72.4,source_id: @aNGC7027.id ,scan_nr: 8710, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.6293,error_jy: 0.1041,mjd: 61136.3846,pol_flux: 0.0779,pol_flux_err: 0.0035, pol_frac: 1.384, pol_frac_err: 0.067,evpa: -8.57, evpa_err: 1.56)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8711).first_or_create
-Result.create(observation_id: @obs.id, elevation: 71.9,source_id: @aNGC7027.id ,scan_nr: 8711, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.7950,error_jy: 0.1072,mjd: 61136.3868,pol_flux: 0.0794,pol_flux_err: 0.0035, pol_frac: 1.370, pol_frac_err: 0.065,evpa: -5.51, evpa_err: 1.56)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8751).first_or_create
-Result.create(observation_id: @obs.id, elevation: 40.1,source_id: @aNGC7027.id ,scan_nr: 8751, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.6137,error_jy: 0.1055,mjd: 61136.5281,pol_flux: 0.0097,pol_flux_err: 0.0040, pol_frac: 0.174, pol_frac_err: 0.071,evpa: 88.27, evpa_err: 15.85)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8753).first_or_create
-Result.create(observation_id: @obs.id, elevation: 39.3,source_id: @aNGC7027.id ,scan_nr: 8753, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.5301,error_jy: 0.1039,mjd: 61136.5321,pol_flux: 0.0381,pol_flux_err: 0.0047, pol_frac: 0.689, pol_frac_err: 0.086,evpa: -25.01, evpa_err: 3.48)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8754).first_or_create
-Result.create(observation_id: @obs.id, elevation: 38.8,source_id: @aNGC7027.id ,scan_nr: 8754, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.6143,error_jy: 0.1055,mjd: 61136.5341,pol_flux: 0.0409,pol_flux_err: 0.0145, pol_frac: 0.728, pol_frac_err: 0.259,evpa: -14.48, evpa_err: 12.22)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8928).first_or_create
-Result.create(observation_id: @obs.id, elevation: 68.9,source_id: @aNGC7027.id ,scan_nr: 8928, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.3905,error_jy: 0.1027,mjd: 61137.2392,pol_flux: 0.0765,pol_flux_err: 0.0034, pol_frac: 1.420, pol_frac_err: 0.069,evpa: -26.53, evpa_err: 1.20)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8930).first_or_create
-Result.create(observation_id: @obs.id, elevation: 69.8,source_id: @aNGC7027.id ,scan_nr: 8930, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.5583,error_jy: 0.1059,mjd: 61137.2433,pol_flux: 0.0855,pol_flux_err: 0.0037, pol_frac: 1.538, pol_frac_err: 0.072,evpa: -29.43, evpa_err: 1.11)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8931).first_or_create
-Result.create(observation_id: @obs.id, elevation: 70.3,source_id: @aNGC7027.id ,scan_nr: 8931, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.7059,error_jy: 0.1087,mjd: 61137.2455,pol_flux: 0.0992,pol_flux_err: 0.0090, pol_frac: 1.738, pol_frac_err: 0.161,evpa: -27.22, evpa_err: 2.49)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8535).first_or_create
-Result.create(observation_id: @obs.id, elevation: 53.6,source_id: @aW3OH.id ,scan_nr: 8535, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 2.5727,error_jy: 0.0490,mjd: 61135.7283,pol_flux: 0.0329,pol_flux_err: 0.0038, pol_frac: 1.279, pol_frac_err: 0.150,evpa: 106.75, evpa_err: 3.69)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8537).first_or_create
-Result.create(observation_id: @obs.id, elevation: 52.9,source_id: @aW3OH.id ,scan_nr: 8537, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 2.3264,error_jy: 0.0443,mjd: 61135.7322,pol_flux: 0.0307,pol_flux_err: 0.0048, pol_frac: 1.320, pol_frac_err: 0.209,evpa: 16.26, evpa_err: 5.18)
-@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8538).first_or_create
-Result.create(observation_id: @obs.id, elevation: 52.6,source_id: @aW3OH.id ,scan_nr: 8538, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 2.3923,error_jy: 0.0456,mjd: 61135.7342,pol_flux: 0.0551,pol_flux_err: 0.0104, pol_frac: 2.305, pol_frac_err: 0.437,evpa: 15.95, evpa_err: 6.03)
 @obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a36_0.id, scan_nr: 8780).first_or_create
 Result.create(observation_id: @obs.id, elevation: 43.0,source_id: @a01122244.id ,scan_nr: 8780, epoch_id: @a2026_04_05.id ,frequency_id: @a36_0.id,value_jy: 3.6983,error_jy: 0.2755,mjd: 61136.6284,pol_flux: 1.1264,pol_flux_err: 0.5844, pol_frac: 30.457, pol_frac_err: 15.963,evpa: 72.38, evpa_err: 16.48)
 @obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a36_0.id, scan_nr: 8781).first_or_create
@@ -369054,6 +371523,136 @@ Result.create(observation_id: @obs.id, elevation: 75.3,source_id: @aNGC7027.id ,
 Result.create(observation_id: @obs.id, elevation: 31.9,source_id: @aNGC7027.id ,scan_nr: 8765, epoch_id: @a2026_04_05.id ,frequency_id: @a41_0.id,value_jy: 5.0413,error_jy: 0.7137,mjd: 61136.5677,pol_flux: 0.4297,pol_flux_err: 0.2333, pol_frac: 8.524, pol_frac_err: 4.783,evpa: 34.24, evpa_err: 24.05)
 @obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a41_0.id, scan_nr: 8766).first_or_create
 Result.create(observation_id: @obs.id, elevation: 31.2,source_id: @aNGC7027.id ,scan_nr: 8766, epoch_id: @a2026_04_05.id ,frequency_id: @a41_0.id,value_jy: 5.0678,error_jy: 0.7195,mjd: 61136.5716,pol_flux: 0.1113,pol_flux_err: 0.1963, pol_frac: 2.195, pol_frac_err: 3.886,evpa: 123.79, evpa_err: 76.97)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8770).first_or_create
+Result.create(observation_id: @obs.id, elevation: 39.0,source_id: @a02170144.id ,scan_nr: 8770, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 1.8813,error_jy: 0.0354,mjd: 61136.5869,pol_flux: 0.0512,pol_flux_err: 0.0012, pol_frac: 2.720, pol_frac_err: 0.080,evpa: 20.13, evpa_err: 0.65)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8771).first_or_create
+Result.create(observation_id: @obs.id, elevation: 38.7,source_id: @a02170144.id ,scan_nr: 8771, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 1.9070,error_jy: 0.0359,mjd: 61136.5909,pol_flux: 0.0503,pol_flux_err: 0.0011, pol_frac: 2.635, pol_frac_err: 0.078,evpa: 19.28, evpa_err: 0.66)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8792).first_or_create
+Result.create(observation_id: @obs.id, elevation: 32.7,source_id: @a03130228.id ,scan_nr: 8792, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.1524,error_jy: 0.0029,mjd: 61136.6786,pol_flux: 0.0025,pol_flux_err: 0.0013, pol_frac: 1.642, pol_frac_err: 0.852,evpa: -27.43, evpa_err: 14.51)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8793).first_or_create
+Result.create(observation_id: @obs.id, elevation: 32.1,source_id: @a03130228.id ,scan_nr: 8793, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.1679,error_jy: 0.0032,mjd: 61136.6823,pol_flux: 0.0017,pol_flux_err: 0.0013, pol_frac: 1.018, pol_frac_err: 0.767,evpa: 132.74, evpa_err: 21.33)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8560).first_or_create
+Result.create(observation_id: @obs.id, elevation: 27.2,source_id: @a04491121.id ,scan_nr: 8560, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 1.2952,error_jy: 0.0247,mjd: 61135.8129,pol_flux: 0.0135,pol_flux_err: 0.0017, pol_frac: 1.042, pol_frac_err: 0.131,evpa: 133.03, evpa_err: 3.50)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8561).first_or_create
+Result.create(observation_id: @obs.id, elevation: 26.7,source_id: @a04491121.id ,scan_nr: 8561, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 1.2770,error_jy: 0.0243,mjd: 61135.8153,pol_flux: 0.0128,pol_flux_err: 0.0012, pol_frac: 1.001, pol_frac_err: 0.096,evpa: 132.35, evpa_err: 2.56)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8562).first_or_create
+Result.create(observation_id: @obs.id, elevation: 25.9,source_id: @a04491121.id ,scan_nr: 8562, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 1.3001,error_jy: 0.0248,mjd: 61135.8192,pol_flux: 0.0083,pol_flux_err: 0.0013, pol_frac: 0.638, pol_frac_err: 0.102,evpa: 138.39, evpa_err: 4.61)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8578).first_or_create
+Result.create(observation_id: @obs.id, elevation: 40.5,source_id: @a06502502.id ,scan_nr: 8578, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.0827,error_jy: 0.0016,mjd: 61135.8842,pol_flux: 0.0005,pol_flux_err: 0.0010, pol_frac: 0.652, pol_frac_err: 1.244,evpa: -25.58, evpa_err: 54.18)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8817).first_or_create
+Result.create(observation_id: @obs.id, elevation: 56.2,source_id: @a07381742.id ,scan_nr: 8817, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 1.2134,error_jy: 0.0229,mjd: 61136.7858,pol_flux: 0.0121,pol_flux_err: 0.0014, pol_frac: 0.993, pol_frac_err: 0.119,evpa: -25.95, evpa_err: 3.32)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8818).first_or_create
+Result.create(observation_id: @obs.id, elevation: 56.1,source_id: @a07381742.id ,scan_nr: 8818, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 1.2059,error_jy: 0.0228,mjd: 61136.7884,pol_flux: 0.0109,pol_flux_err: 0.0011, pol_frac: 0.907, pol_frac_err: 0.090,evpa: -28.41, evpa_err: 2.79)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8819).first_or_create
+Result.create(observation_id: @obs.id, elevation: 55.7,source_id: @a07381742.id ,scan_nr: 8819, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 1.2325,error_jy: 0.0233,mjd: 61136.7926,pol_flux: 0.0111,pol_flux_err: 0.0011, pol_frac: 0.903, pol_frac_err: 0.090,evpa: -31.04, evpa_err: 2.81)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8875).first_or_create
+Result.create(observation_id: @obs.id, elevation: 40.9,source_id: @a08095219.id ,scan_nr: 8875, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.1367,error_jy: 0.0026,mjd: 61137.0128,pol_flux: 0.0044,pol_flux_err: 0.0012, pol_frac: 3.231, pol_frac_err: 0.862,evpa: 137.92, evpa_err: 7.32)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8813).first_or_create
+Result.create(observation_id: @obs.id, elevation: 41.9,source_id: @a08120237.id ,scan_nr: 8813, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.0387,error_jy: 0.0008,mjd: 61136.7703,pol_flux: 0.0004,pol_flux_err: 0.0015, pol_frac: 0.912, pol_frac_err: 3.799,evpa: 57.32, evpa_err: 99.99)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8815).first_or_create
+Result.create(observation_id: @obs.id, elevation: 42.0,source_id: @a08120237.id ,scan_nr: 8815, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.0381,error_jy: 0.0007,mjd: 61136.777,pol_flux: 0.0009,pol_flux_err: 0.0010, pol_frac: 2.330, pol_frac_err: 2.695,evpa: 65.92, evpa_err: 32.98)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8816).first_or_create
+Result.create(observation_id: @obs.id, elevation: 42.0,source_id: @a08120237.id ,scan_nr: 8816, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.0351,error_jy: 0.0007,mjd: 61136.7811,pol_flux: 0.0004,pol_flux_err: 0.0011, pol_frac: 1.167, pol_frac_err: 3.182,evpa: 89.54, evpa_err: 80.06)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8883).first_or_create
+Result.create(observation_id: @obs.id, elevation: 53.7,source_id: @a10315053.id ,scan_nr: 8883, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.0321,error_jy: 0.0006,mjd: 61137.0422,pol_flux: 0.0008,pol_flux_err: 0.0010, pol_frac: 2.440, pol_frac_err: 3.181,evpa: -8.85, evpa_err: 39.18)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8617).first_or_create
+Result.create(observation_id: @obs.id, elevation: 48.7,source_id: @a10582817.id ,scan_nr: 8617, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.0944,error_jy: 0.0018,mjd: 61136.0285,pol_flux: 0.0036,pol_flux_err: 0.0014, pol_frac: 3.847, pol_frac_err: 1.498,evpa: 27.87, evpa_err: 11.08)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8618).first_or_create
+Result.create(observation_id: @obs.id, elevation: 48.3,source_id: @a10582817.id ,scan_nr: 8618, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.1059,error_jy: 0.0020,mjd: 61136.031,pol_flux: 0.0032,pol_flux_err: 0.0010, pol_frac: 3.066, pol_frac_err: 0.930,evpa: 29.49, evpa_err: 8.66)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8619).first_or_create
+Result.create(observation_id: @obs.id, elevation: 47.4,source_id: @a10582817.id ,scan_nr: 8619, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.1039,error_jy: 0.0020,mjd: 61136.0349,pol_flux: 0.0034,pol_flux_err: 0.0012, pol_frac: 3.238, pol_frac_err: 1.125,evpa: 32.37, evpa_err: 9.68)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8626).first_or_create
+Result.create(observation_id: @obs.id, elevation: 48.4,source_id: @a11043812.id ,scan_nr: 8626, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.3493,error_jy: 0.0065,mjd: 61136.0626,pol_flux: 0.0023,pol_flux_err: 0.0015, pol_frac: 0.663, pol_frac_err: 0.438,evpa: 102.66, evpa_err: 19.09)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8627).first_or_create
+Result.create(observation_id: @obs.id, elevation: 47.9,source_id: @a11043812.id ,scan_nr: 8627, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.3466,error_jy: 0.0065,mjd: 61136.0651,pol_flux: 0.0016,pol_flux_err: 0.0010, pol_frac: 0.448, pol_frac_err: 0.275,evpa: 80.45, evpa_err: 17.86)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8628).first_or_create
+Result.create(observation_id: @obs.id, elevation: 47.0,source_id: @a11043812.id ,scan_nr: 8628, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.3567,error_jy: 0.0067,mjd: 61136.069,pol_flux: 0.0023,pol_flux_err: 0.0011, pol_frac: 0.653, pol_frac_err: 0.307,evpa: 87.81, evpa_err: 13.33)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8889).first_or_create
+Result.create(observation_id: @obs.id, elevation: 59.1,source_id: @a11366737.id ,scan_nr: 8889, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.0379,error_jy: 0.0007,mjd: 61137.0718,pol_flux: 0.0007,pol_flux_err: 0.0011, pol_frac: 1.868, pol_frac_err: 3.029,evpa: 7.67, evpa_err: 46.79)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8890).first_or_create
+Result.create(observation_id: @obs.id, elevation: 58.6,source_id: @a11366737.id ,scan_nr: 8890, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.0322,error_jy: 0.0006,mjd: 61137.0756,pol_flux: 0.0004,pol_flux_err: 0.0011, pol_frac: 1.116, pol_frac_err: 3.303,evpa: 20.20, evpa_err: 85.36)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8891).first_or_create
+Result.create(observation_id: @obs.id, elevation: 57.6,source_id: @a11367009.id ,scan_nr: 8891, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.1593,error_jy: 0.0030,mjd: 61137.081,pol_flux: 0.0057,pol_flux_err: 0.0013, pol_frac: 3.551, pol_frac_err: 0.807,evpa: -13.86, evpa_err: 6.70)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8892).first_or_create
+Result.create(observation_id: @obs.id, elevation: 57.4,source_id: @a11367009.id ,scan_nr: 8892, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.1553,error_jy: 0.0030,mjd: 61137.0833,pol_flux: 0.0059,pol_flux_err: 0.0009, pol_frac: 3.819, pol_frac_err: 0.600,evpa: -11.26, evpa_err: 4.60)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8893).first_or_create
+Result.create(observation_id: @obs.id, elevation: 56.9,source_id: @a11367009.id ,scan_nr: 8893, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.1608,error_jy: 0.0031,mjd: 61137.0873,pol_flux: 0.0063,pol_flux_err: 0.0009, pol_frac: 3.913, pol_frac_err: 0.580,evpa: -10.43, evpa_err: 4.34)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8641).first_or_create
+Result.create(observation_id: @obs.id, elevation: 15.2,source_id: @a12070106.id ,scan_nr: 8641, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.4938,error_jy: 0.0092,mjd: 61136.1255,pol_flux: 0.0056,pol_flux_err: 0.0014, pol_frac: 1.125, pol_frac_err: 0.280,evpa: 1.76, evpa_err: 7.41)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8642).first_or_create
+Result.create(observation_id: @obs.id, elevation: 14.4,source_id: @a12070106.id ,scan_nr: 8642, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.4902,error_jy: 0.0091,mjd: 61136.1294,pol_flux: 0.0055,pol_flux_err: 0.0014, pol_frac: 1.117, pol_frac_err: 0.280,evpa: 0.85, evpa_err: 7.36)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8659).first_or_create
+Result.create(observation_id: @obs.id, elevation: 24.1,source_id: @a12213010.id ,scan_nr: 8659, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.0501,error_jy: 0.0009,mjd: 61136.2006,pol_flux: 0.0006,pol_flux_err: 0.0013, pol_frac: 1.100, pol_frac_err: 2.602,evpa: -38.40, evpa_err: 65.34)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8660).first_or_create
+Result.create(observation_id: @obs.id, elevation: 23.3,source_id: @a12213010.id ,scan_nr: 8660, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.0460,error_jy: 0.0009,mjd: 61136.2047,pol_flux: 0.0001,pol_flux_err: 0.0012, pol_frac: 0.301, pol_frac_err: 2.648,evpa: 130.43, evpa_err: 99.99)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8669).first_or_create
+Result.create(observation_id: @obs.id, elevation: 23.3,source_id: @a14431200.id ,scan_nr: 8669, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.0461,error_jy: 0.0012,mjd: 61136.243,pol_flux: 0.0007,pol_flux_err: 0.0016, pol_frac: 1.558, pol_frac_err: 3.396,evpa: 129.91, evpa_err: 60.08)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8918).first_or_create
+Result.create(observation_id: @obs.id, elevation: 74.5,source_id: @a16533945.id ,scan_nr: 8918, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 1.3264,error_jy: 0.0253,mjd: 61137.1871,pol_flux: 0.0302,pol_flux_err: 0.0015, pol_frac: 2.279, pol_frac_err: 0.123,evpa: -8.18, evpa_err: 1.51)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8920).first_or_create
+Result.create(observation_id: @obs.id, elevation: 72.5,source_id: @a16533945.id ,scan_nr: 8920, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 1.3052,error_jy: 0.0249,mjd: 61137.1982,pol_flux: 0.0308,pol_flux_err: 0.0013, pol_frac: 2.360, pol_frac_err: 0.111,evpa: -7.20, evpa_err: 1.27)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8671).first_or_create
+Result.create(observation_id: @obs.id, elevation: 44.5,source_id: @a17281215.id ,scan_nr: 8671, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.6543,error_jy: 0.0121,mjd: 61136.2533,pol_flux: 0.0258,pol_flux_err: 0.0014, pol_frac: 3.941, pol_frac_err: 0.233,evpa: -19.94, evpa_err: 1.62)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8673).first_or_create
+Result.create(observation_id: @obs.id, elevation: 43.5,source_id: @a17281215.id ,scan_nr: 8673, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.7090,error_jy: 0.0131,mjd: 61136.2598,pol_flux: 0.0263,pol_flux_err: 0.0010, pol_frac: 3.713, pol_frac_err: 0.162,evpa: -19.01, evpa_err: 1.14)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8674).first_or_create
+Result.create(observation_id: @obs.id, elevation: 42.9,source_id: @a17281215.id ,scan_nr: 8674, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.7069,error_jy: 0.0130,mjd: 61136.2638,pol_flux: 0.0266,pol_flux_err: 0.0010, pol_frac: 3.769, pol_frac_err: 0.160,evpa: -20.35, evpa_err: 1.10)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8731).first_or_create
+Result.create(observation_id: @obs.id, elevation: 30.4,source_id: @a20491003.id ,scan_nr: 8731, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.5828,error_jy: 0.0109,mjd: 61136.4583,pol_flux: 0.0045,pol_flux_err: 0.0016, pol_frac: 0.773, pol_frac_err: 0.272,evpa: 115.95, evpa_err: 10.02)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8732).first_or_create
+Result.create(observation_id: @obs.id, elevation: 30.0,source_id: @a20491003.id ,scan_nr: 8732, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.7123,error_jy: 0.0134,mjd: 61136.4607,pol_flux: 0.0039,pol_flux_err: 0.0012, pol_frac: 0.543, pol_frac_err: 0.169,evpa: 118.13, evpa_err: 8.78)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8733).first_or_create
+Result.create(observation_id: @obs.id, elevation: 29.2,source_id: @a20491003.id ,scan_nr: 8733, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.6693,error_jy: 0.0126,mjd: 61136.4646,pol_flux: 0.0025,pol_flux_err: 0.0014, pol_frac: 0.369, pol_frac_err: 0.207,evpa: 101.40, evpa_err: 18.00)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8712).first_or_create
+Result.create(observation_id: @obs.id, elevation: 63.9,source_id: @a21262904.id ,scan_nr: 8712, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.1000,error_jy: 0.0019,mjd: 61136.3901,pol_flux: 0.0051,pol_flux_err: 0.0016, pol_frac: 5.134, pol_frac_err: 1.601,evpa: 41.68, evpa_err: 8.47)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8713).first_or_create
+Result.create(observation_id: @obs.id, elevation: 63.6,source_id: @a21262904.id ,scan_nr: 8713, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.1232,error_jy: 0.0023,mjd: 61136.3925,pol_flux: 0.0030,pol_flux_err: 0.0017, pol_frac: 2.473, pol_frac_err: 1.405,evpa: -11.90, evpa_err: 17.07)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8714).first_or_create
+Result.create(observation_id: @obs.id, elevation: 62.9,source_id: @a21262904.id ,scan_nr: 8714, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 0.1070,error_jy: 0.0020,mjd: 61136.3969,pol_flux: 0.0062,pol_flux_err: 0.0020, pol_frac: 5.748, pol_frac_err: 1.839,evpa: 28.16, evpa_err: 9.14)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8603).first_or_create
+Result.create(observation_id: @obs.id, elevation: 68.6,source_id: @a3C286.id ,scan_nr: 8603, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 3.5307,error_jy: 0.0665,mjd: 61135.979,pol_flux: 0.4217,pol_flux_err: 0.0055, pol_frac: 11.943, pol_frac_err: 0.273,evpa: 34.20, evpa_err: 0.33)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8605).first_or_create
+Result.create(observation_id: @obs.id, elevation: 69.0,source_id: @a3C286.id ,scan_nr: 8605, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 3.5578,error_jy: 0.0670,mjd: 61135.9833,pol_flux: 0.4096,pol_flux_err: 0.0027, pol_frac: 11.513, pol_frac_err: 0.230,evpa: 33.79, evpa_err: 0.16)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8606).first_or_create
+Result.create(observation_id: @obs.id, elevation: 69.2,source_id: @a3C286.id ,scan_nr: 8606, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 3.6823,error_jy: 0.0693,mjd: 61135.9856,pol_flux: 0.4369,pol_flux_err: 0.0026, pol_frac: 11.866, pol_frac_err: 0.234,evpa: 34.20, evpa_err: 0.15)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8836).first_or_create
+Result.create(observation_id: @obs.id, elevation: 44.6,source_id: @a3C286.id ,scan_nr: 8836, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 3.4974,error_jy: 0.0663,mjd: 61136.8491,pol_flux: 0.4212,pol_flux_err: 0.0026, pol_frac: 12.043, pol_frac_err: 0.240,evpa: 34.08, evpa_err: 0.17)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8837).first_or_create
+Result.create(observation_id: @obs.id, elevation: 45.0,source_id: @a3C286.id ,scan_nr: 8837, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 3.5642,error_jy: 0.0675,mjd: 61136.8511,pol_flux: 0.4399,pol_flux_err: 0.0028, pol_frac: 12.342, pol_frac_err: 0.247,evpa: 34.07, evpa_err: 0.17)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8899).first_or_create
+Result.create(observation_id: @obs.id, elevation: 54.5,source_id: @a3C286.id ,scan_nr: 8899, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 3.5461,error_jy: 0.0675,mjd: 61137.1121,pol_flux: 0.4108,pol_flux_err: 0.0026, pol_frac: 11.585, pol_frac_err: 0.232,evpa: 33.80, evpa_err: 0.17)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8900).first_or_create
+Result.create(observation_id: @obs.id, elevation: 54.1,source_id: @a3C286.id ,scan_nr: 8900, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 3.5902,error_jy: 0.0684,mjd: 61137.1142,pol_flux: 0.4259,pol_flux_err: 0.0027, pol_frac: 11.862, pol_frac_err: 0.238,evpa: 33.80, evpa_err: 0.18)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8688).first_or_create
+Result.create(observation_id: @obs.id, elevation: 81.8,source_id: @aNGC7027.id ,scan_nr: 8688, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.5478,error_jy: 0.1021,mjd: 61136.3186,pol_flux: 0.0177,pol_flux_err: 0.0018, pol_frac: 0.319, pol_frac_err: 0.033,evpa: 127.46, evpa_err: 2.87)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8691).first_or_create
+Result.create(observation_id: @obs.id, elevation: 81.8,source_id: @aNGC7027.id ,scan_nr: 8691, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.3936,error_jy: 0.0992,mjd: 61136.3254,pol_flux: 0.0180,pol_flux_err: 0.0019, pol_frac: 0.334, pol_frac_err: 0.035,evpa: 158.37, evpa_err: 2.99)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8707).first_or_create
+Result.create(observation_id: @obs.id, elevation: 73.7,source_id: @aNGC7027.id ,scan_nr: 8707, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.6549,error_jy: 0.1044,mjd: 61136.3782,pol_flux: 0.0251,pol_flux_err: 0.0117, pol_frac: 0.444, pol_frac_err: 0.208,evpa: 63.60, evpa_err: 13.40)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8708).first_or_create
+Result.create(observation_id: @obs.id, elevation: 73.3,source_id: @aNGC7027.id ,scan_nr: 8708, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.6188,error_jy: 0.1038,mjd: 61136.3804,pol_flux: 0.0209,pol_flux_err: 0.0015, pol_frac: 0.373, pol_frac_err: 0.027,evpa: 63.47, evpa_err: 2.01)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8710).first_or_create
+Result.create(observation_id: @obs.id, elevation: 72.4,source_id: @aNGC7027.id ,scan_nr: 8710, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.6293,error_jy: 0.1041,mjd: 61136.3846,pol_flux: 0.0154,pol_flux_err: 0.0017, pol_frac: 0.274, pol_frac_err: 0.030,evpa: 79.41, evpa_err: 3.14)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8711).first_or_create
+Result.create(observation_id: @obs.id, elevation: 71.9,source_id: @aNGC7027.id ,scan_nr: 8711, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.7950,error_jy: 0.1072,mjd: 61136.3868,pol_flux: 0.0206,pol_flux_err: 0.0016, pol_frac: 0.355, pol_frac_err: 0.029,evpa: 74.68, evpa_err: 2.32)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8751).first_or_create
+Result.create(observation_id: @obs.id, elevation: 40.1,source_id: @aNGC7027.id ,scan_nr: 8751, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.6137,error_jy: 0.1055,mjd: 61136.5281,pol_flux: 0.0141,pol_flux_err: 0.0015, pol_frac: 0.251, pol_frac_err: 0.028,evpa: 115.76, evpa_err: 3.13)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8753).first_or_create
+Result.create(observation_id: @obs.id, elevation: 39.3,source_id: @aNGC7027.id ,scan_nr: 8753, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.5301,error_jy: 0.1039,mjd: 61136.5321,pol_flux: 0.0262,pol_flux_err: 0.0023, pol_frac: 0.474, pol_frac_err: 0.043,evpa: 126.67, evpa_err: 2.27)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8754).first_or_create
+Result.create(observation_id: @obs.id, elevation: 38.8,source_id: @aNGC7027.id ,scan_nr: 8754, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.6143,error_jy: 0.1055,mjd: 61136.5341,pol_flux: 0.0217,pol_flux_err: 0.0041, pol_frac: 0.387, pol_frac_err: 0.073,evpa: 111.42, evpa_err: 5.50)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8928).first_or_create
+Result.create(observation_id: @obs.id, elevation: 68.9,source_id: @aNGC7027.id ,scan_nr: 8928, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.3905,error_jy: 0.1027,mjd: 61137.2392,pol_flux: 0.0049,pol_flux_err: 0.0014, pol_frac: 0.091, pol_frac_err: 0.026,evpa: 51.61, evpa_err: 8.13)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8930).first_or_create
+Result.create(observation_id: @obs.id, elevation: 69.8,source_id: @aNGC7027.id ,scan_nr: 8930, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.5583,error_jy: 0.1059,mjd: 61137.2433,pol_flux: 0.0129,pol_flux_err: 0.0015, pol_frac: 0.233, pol_frac_err: 0.028,evpa: 60.89, evpa_err: 3.35)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8931).first_or_create
+Result.create(observation_id: @obs.id, elevation: 70.3,source_id: @aNGC7027.id ,scan_nr: 8931, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 5.7059,error_jy: 0.1087,mjd: 61137.2455,pol_flux: 0.0198,pol_flux_err: 0.0054, pol_frac: 0.347, pol_frac_err: 0.095,evpa: 46.89, evpa_err: 7.36)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8535).first_or_create
+Result.create(observation_id: @obs.id, elevation: 53.6,source_id: @aW3OH.id ,scan_nr: 8535, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 2.5727,error_jy: 0.0490,mjd: 61135.7283,pol_flux: 0.0073,pol_flux_err: 0.0015, pol_frac: 0.284, pol_frac_err: 0.058,evpa: 4.65, evpa_err: 6.01)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8537).first_or_create
+Result.create(observation_id: @obs.id, elevation: 52.9,source_id: @aW3OH.id ,scan_nr: 8537, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 2.3264,error_jy: 0.0443,mjd: 61135.7322,pol_flux: 0.0061,pol_flux_err: 0.0016, pol_frac: 0.261, pol_frac_err: 0.068,evpa: 13.19, evpa_err: 7.31)
+@obs=Observation.where(epoch_id: @a2026_04_05.id, frequency_id: @a14_0.id, scan_nr: 8538).first_or_create
+Result.create(observation_id: @obs.id, elevation: 52.6,source_id: @aW3OH.id ,scan_nr: 8538, epoch_id: @a2026_04_05.id ,frequency_id: @a14_0.id,value_jy: 2.3923,error_jy: 0.0456,mjd: 61135.7342,pol_flux: 0.0120,pol_flux_err: 0.0048, pol_frac: 0.502, pol_frac_err: 0.202,evpa: 18.34, evpa_err: 12.02)
 @obs=Observation.where(epoch_id: @a2026_05_08.id, frequency_id: @a6_55.id, scan_nr: 2416).first
 Result.create(observation_id: @obs.id, epoch_id: @a2026_05_08.id, frequency_id: @a6_55.id, source_id: @a05076737.id, scan_nr: 2416, value_jy: 0.0194, error_jy: 0.0035, elevation: 50.9, mjd: 61168.7765)
 @obs=Observation.where(epoch_id: @a2026_05_08.id, frequency_id: @a6_55.id, scan_nr: 2418).first
@@ -373394,6 +375993,1414 @@ Result.create(observation_id: @obs.id, elevation: 59.0,source_id: @aNGC7027.id ,
 Result.create(observation_id: @obs.id, elevation: 58.2,source_id: @aNGC7027.id ,scan_nr: 9210, epoch_id: @a2026_09_29.id ,frequency_id: @a41_0.id,value_jy: 5.4082,error_jy: 0.3503,mjd: 61312.9642,pol_flux: 0.7853,pol_flux_err: 0.3304, pol_frac: 14.520, pol_frac_err: 6.181,evpa: 138.61, evpa_err: 29.59)
 @obs=Observation.where(epoch_id: @a2026_09_29.id, frequency_id: @a41_0.id, scan_nr: 9272).first_or_create
 Result.create(observation_id: @obs.id, elevation: 55.7,source_id: @aW3OH.id ,scan_nr: 9272, epoch_id: @a2026_09_29.id ,frequency_id: @a41_0.id,value_jy: 3.6609,error_jy: 0.2456,mjd: 61313.23,pol_flux: 0.3344,pol_flux_err: 0.6793, pol_frac: 9.135, pol_frac_err: 18.566,evpa: -19.87, evpa_err: 50.81)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3758).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a02574338.id, scan_nr: 3758, value_jy: 0.2497, error_jy: 0.0064, elevation: 42.9, mjd: 61372.1183)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3759).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a02574338.id, scan_nr: 3759, value_jy: 0.2313, error_jy: 0.0036, elevation: 42.5, mjd: 61372.1207)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3760).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a02574338.id, scan_nr: 3760, value_jy: 0.2299, error_jy: 0.0037, elevation: 41.7, mjd: 61372.1245)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3699).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a03242918.id, scan_nr: 3699, value_jy: 0.3421, error_jy: 0.0051, elevation: 9.6, mjd: 61371.9058)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3700).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a03242918.id, scan_nr: 3700, value_jy: 0.3078, error_jy: 0.0047, elevation: 9.7, mjd: 61371.9081)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3701).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a03242918.id, scan_nr: 3701, value_jy: 0.3148, error_jy: 0.0046, elevation: 9.8, mjd: 61371.9121)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3767).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a05021338.id, scan_nr: 3767, value_jy: 0.5312, error_jy: 0.0078, elevation: 34.2, mjd: 61372.151)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3768).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a05021338.id, scan_nr: 3768, value_jy: 0.5479, error_jy: 0.0079, elevation: 33.8, mjd: 61372.1534)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3769).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a05021338.id, scan_nr: 3769, value_jy: 0.5045, error_jy: 0.0072, elevation: 33.0, mjd: 61372.1572)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3796).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a08542006.id, scan_nr: 3796, value_jy: 3.9873, error_jy: 0.0568, elevation: 48.5, mjd: 61372.2665)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3797).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a08542006.id, scan_nr: 3797, value_jy: 4.0951, error_jy: 0.0583, elevation: 48.1, mjd: 61372.2689)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3677).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a21192402.id, scan_nr: 3677, value_jy: 0.0362, error_jy: 0.0017, elevation: 46.3, mjd: 61371.8123)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3678).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a21192402.id, scan_nr: 3678, value_jy: 0.0524, error_jy: 0.0018, elevation: 45.2, mjd: 61371.8168)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3679).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a21252442.id, scan_nr: 3679, value_jy: 0.1607, error_jy: 0.0025, elevation: 45.5, mjd: 61371.8223)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3680).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a21252442.id, scan_nr: 3680, value_jy: 0.1483, error_jy: 0.0025, elevation: 44.6, mjd: 61371.8263)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3777).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a3C138.id, scan_nr: 3777, value_jy: 4.0851, error_jy: 0.0581, elevation: 30.8, mjd: 61372.19)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3778).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a3C138.id, scan_nr: 3778, value_jy: 4.0494, error_jy: 0.0576, elevation: 30.3, mjd: 61372.1924)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3573).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a3C286.id, scan_nr: 3573, value_jy: 6.0376, error_jy: 0.0869, elevation: 61.6, mjd: 61371.4358)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3574).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a3C286.id, scan_nr: 3574, value_jy: 6.0140, error_jy: 0.0864, elevation: 61.2, mjd: 61371.4378)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3575).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a3C286.id, scan_nr: 3575, value_jy: 6.2554, error_jy: 0.0901, elevation: 60.8, mjd: 61371.44)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3577).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a3C286.id, scan_nr: 3577, value_jy: 6.3581, error_jy: 0.0913, elevation: 60.0, mjd: 61371.4442)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3578).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a3C286.id, scan_nr: 3578, value_jy: 6.0045, error_jy: 0.0861, elevation: 59.5, mjd: 61371.4465)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3800).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a3C286.id, scan_nr: 3800, value_jy: 6.0411, error_jy: 0.0859, elevation: 61.5, mjd: 61372.2835)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3801).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a3C286.id, scan_nr: 3801, value_jy: 6.0175, error_jy: 0.0856, elevation: 61.9, mjd: 61372.2855)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3802).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @a3C286.id, scan_nr: 3802, value_jy: 6.1974, error_jy: 0.0882, elevation: 62.3, mjd: 61372.2876)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3658).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @aNGC7027.id, scan_nr: 3658, value_jy: 5.4937, error_jy: 0.0788, elevation: 68.4, mjd: 61371.7582)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3659).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @aNGC7027.id, scan_nr: 3659, value_jy: 5.4705, error_jy: 0.0785, elevation: 67.9, mjd: 61371.76)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3661).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @aNGC7027.id, scan_nr: 3661, value_jy: 5.6846, error_jy: 0.0816, elevation: 67.0, mjd: 61371.7643)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3662).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @aNGC7027.id, scan_nr: 3662, value_jy: 5.5517, error_jy: 0.0794, elevation: 66.5, mjd: 61371.7664)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3728).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @aW3OH.id, scan_nr: 3728, value_jy: 0.9315, error_jy: 0.0142, elevation: 62.3, mjd: 61372.0294)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3729).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @aW3OH.id, scan_nr: 3729, value_jy: 0.9563, error_jy: 0.0159, elevation: 62.0, mjd: 61372.0313)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3731).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @aW3OH.id, scan_nr: 3731, value_jy: 0.9324, error_jy: 0.0159, elevation: 61.3, mjd: 61372.0353)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, scan_nr: 3732).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a6_55.id, source_id: @aW3OH.id, scan_nr: 3732, value_jy: 0.9395, error_jy: 0.0143, elevation: 61.0, mjd: 61372.0373)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, scan_nr: 3758).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, source_id: @a02574338.id, scan_nr: 3758, value_jy: 0.2322, error_jy: 0.0130, elevation: 42.9, mjd: 61372.1183)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, scan_nr: 3759).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, source_id: @a02574338.id, scan_nr: 3759, value_jy: 0.2226, error_jy: 0.0115, elevation: 42.5, mjd: 61372.1207)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, scan_nr: 3760).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, source_id: @a02574338.id, scan_nr: 3760, value_jy: 0.2323, error_jy: 0.0235, elevation: 41.7, mjd: 61372.1243)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, scan_nr: 3701).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, source_id: @a03242918.id, scan_nr: 3701, value_jy: 0.3795, error_jy: 0.0211, elevation: 9.8, mjd: 61371.9121)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, scan_nr: 3768).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, source_id: @a05021338.id, scan_nr: 3768, value_jy: 0.5321, error_jy: 0.0259, elevation: 33.8, mjd: 61372.1534)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, scan_nr: 3769).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, source_id: @a05021338.id, scan_nr: 3769, value_jy: 0.5179, error_jy: 0.0251, elevation: 33.0, mjd: 61372.1572)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, scan_nr: 3796).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, source_id: @a08542006.id, scan_nr: 3796, value_jy: 4.7418, error_jy: 0.2319, elevation: 48.5, mjd: 61372.2665)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, scan_nr: 3797).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, source_id: @a08542006.id, scan_nr: 3797, value_jy: 5.0833, error_jy: 0.3227, elevation: 48.1, mjd: 61372.2689)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, scan_nr: 3777).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, source_id: @a3C138.id, scan_nr: 3777, value_jy: 4.0708, error_jy: 0.1954, elevation: 30.8, mjd: 61372.19)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, scan_nr: 3778).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, source_id: @a3C138.id, scan_nr: 3778, value_jy: 4.2153, error_jy: 0.2033, elevation: 30.3, mjd: 61372.1924)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, scan_nr: 3573).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, source_id: @a3C286.id, scan_nr: 3573, value_jy: 5.3985, error_jy: 0.3622, elevation: 61.6, mjd: 61371.4355)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, scan_nr: 3574).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, source_id: @a3C286.id, scan_nr: 3574, value_jy: 6.2895, error_jy: 0.5527, elevation: 61.2, mjd: 61371.4378)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, scan_nr: 3575).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, source_id: @a3C286.id, scan_nr: 3575, value_jy: 4.8903, error_jy: 0.4074, elevation: 60.8, mjd: 61371.4397)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, scan_nr: 3578).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, source_id: @a3C286.id, scan_nr: 3578, value_jy: 5.5907, error_jy: 0.3062, elevation: 59.5, mjd: 61371.4465)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, scan_nr: 3801).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, source_id: @a3C286.id, scan_nr: 3801, value_jy: 4.4682, error_jy: 0.4222, elevation: 61.9, mjd: 61372.2855)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, scan_nr: 3802).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, source_id: @a3C286.id, scan_nr: 3802, value_jy: 5.6634, error_jy: 0.2815, elevation: 62.3, mjd: 61372.2876)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, scan_nr: 3731).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, source_id: @aW3OH.id, scan_nr: 3731, value_jy: 1.3731, error_jy: 0.0669, elevation: 61.3, mjd: 61372.0353)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, scan_nr: 3732).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a8_05.id, source_id: @aW3OH.id, scan_nr: 3732, value_jy: 1.3767, error_jy: 0.0678, elevation: 61.0, mjd: 61372.0373)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3751).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a02145144.id, scan_nr: 3751, value_jy: 0.1753, error_jy: 0.0057, elevation: 46.5, mjd: 61372.0917)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3752).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a02145144.id, scan_nr: 3752, value_jy: 0.1853, error_jy: 0.0064, elevation: 45.7, mjd: 61372.0955)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3753).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a02145144.id, scan_nr: 3753, value_jy: 0.1696, error_jy: 0.0063, elevation: 45.0, mjd: 61372.0992)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3754).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a02145144.id, scan_nr: 3754, value_jy: 0.1797, error_jy: 0.0061, elevation: 44.2, mjd: 61372.103)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3693).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a02170144.id, scan_nr: 3693, value_jy: 1.7226, error_jy: 0.0553, elevation: 41.2, mjd: 61371.8798)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3761).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a02574338.id, scan_nr: 3761, value_jy: 0.1878, error_jy: 0.0062, elevation: 40.6, mjd: 61372.1289)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3762).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a02574338.id, scan_nr: 3762, value_jy: 0.1783, error_jy: 0.0058, elevation: 40.2, mjd: 61372.1314)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3763).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a02574338.id, scan_nr: 3763, value_jy: 0.1751, error_jy: 0.0057, elevation: 39.4, mjd: 61372.1352)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3715).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a03164119.id, scan_nr: 3715, value_jy: 0.1466, error_jy: 0.0048, elevation: 77.0, mjd: 61371.971)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3716).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a03164119.id, scan_nr: 3716, value_jy: 0.1341, error_jy: 0.0044, elevation: 76.6, mjd: 61371.9737)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3702).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a03242918.id, scan_nr: 3702, value_jy: 0.4749, error_jy: 0.0153, elevation: 10.0, mjd: 61371.9166)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3703).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a03242918.id, scan_nr: 3703, value_jy: 0.4374, error_jy: 0.0140, elevation: 10.0, mjd: 61371.9189)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3704).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a03242918.id, scan_nr: 3704, value_jy: 0.4730, error_jy: 0.0152, elevation: 10.1, mjd: 61371.9228)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3826).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a11451936.id, scan_nr: 3826, value_jy: 0.5614, error_jy: 0.0182, elevation: 50.2, mjd: 61372.3727)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3827).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a11451936.id, scan_nr: 3827, value_jy: 0.5447, error_jy: 0.0177, elevation: 49.8, mjd: 61372.3751)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3828).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a11451936.id, scan_nr: 3828, value_jy: 0.5314, error_jy: 0.0173, elevation: 49.1, mjd: 61372.379)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3603).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a13103220.id, scan_nr: 3603, value_jy: 3.6212, error_jy: 0.1197, elevation: 39.8, mjd: 61371.5267)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3604).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a13103220.id, scan_nr: 3604, value_jy: 3.6054, error_jy: 0.1192, elevation: 39.4, mjd: 61371.529)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3605).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a13103220.id, scan_nr: 3605, value_jy: 3.6954, error_jy: 0.1222, elevation: 38.4, mjd: 61371.5333)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3613).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a14223223.id, scan_nr: 3613, value_jy: 0.4519, error_jy: 0.0151, elevation: 42.1, mjd: 61371.5666)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3614).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a14223223.id, scan_nr: 3614, value_jy: 0.4526, error_jy: 0.0150, elevation: 41.7, mjd: 61371.5689)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3615).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a14223223.id, scan_nr: 3615, value_jy: 0.4513, error_jy: 0.0149, elevation: 40.8, mjd: 61371.5727)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3844).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a14431200.id, scan_nr: 3844, value_jy: 0.0426, error_jy: 0.0020, elevation: 50.0, mjd: 61372.4438)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3845).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a14431200.id, scan_nr: 3845, value_jy: 0.0318, error_jy: 0.0023, elevation: 49.8, mjd: 61372.4465)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3846).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a14431200.id, scan_nr: 3846, value_jy: 0.0375, error_jy: 0.0013, elevation: 49.4, mjd: 61372.4509)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3623).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a17251152.id, scan_nr: 3623, value_jy: 0.0690, error_jy: 0.0025, elevation: 43.9, mjd: 61371.6082)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3624).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a17251152.id, scan_nr: 3624, value_jy: 0.0698, error_jy: 0.0024, elevation: 43.6, mjd: 61371.6107)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3625).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a17251152.id, scan_nr: 3625, value_jy: 0.0810, error_jy: 0.0028, elevation: 43.0, mjd: 61371.6146)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3626).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a17281215.id, scan_nr: 3626, value_jy: 0.8259, error_jy: 0.0273, elevation: 42.8, mjd: 61371.6196)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3627).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a17281215.id, scan_nr: 3627, value_jy: 0.8310, error_jy: 0.0275, elevation: 42.4, mjd: 61371.622)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3628).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a17281215.id, scan_nr: 3628, value_jy: 0.8351, error_jy: 0.0276, elevation: 41.8, mjd: 61371.6258)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3655).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a17285013.id, scan_nr: 3655, value_jy: 0.1392, error_jy: 0.0046, elevation: 42.2, mjd: 61371.7442)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3643).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a17431935.id, scan_nr: 3643, value_jy: 0.2103, error_jy: 0.0070, elevation: 36.0, mjd: 61371.6934)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3644).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a17431935.id, scan_nr: 3644, value_jy: 0.1890, error_jy: 0.0062, elevation: 35.6, mjd: 61371.6957)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3645).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a17431935.id, scan_nr: 3645, value_jy: 0.1942, error_jy: 0.0068, elevation: 34.7, mjd: 61371.6995)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3649).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a18133144.id, scan_nr: 3649, value_jy: 0.0623, error_jy: 0.0023, elevation: 43.8, mjd: 61371.7175)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3650).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a18133144.id, scan_nr: 3650, value_jy: 0.0972, error_jy: 0.0034, elevation: 43.0, mjd: 61371.7217)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3651).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a18133144.id, scan_nr: 3651, value_jy: 0.0982, error_jy: 0.0033, elevation: 42.0, mjd: 61371.7257)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3579).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a3C286.id, scan_nr: 3579, value_jy: 3.3806, error_jy: 0.1118, elevation: 58.8, mjd: 61371.4499)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3580).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a3C286.id, scan_nr: 3580, value_jy: 3.4108, error_jy: 0.1128, elevation: 58.4, mjd: 61371.4519)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3582).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a3C286.id, scan_nr: 3582, value_jy: 3.6053, error_jy: 0.1192, elevation: 57.6, mjd: 61371.4557)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3583).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a3C286.id, scan_nr: 3583, value_jy: 3.6413, error_jy: 0.1204, elevation: 57.2, mjd: 61371.4577)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3803).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a3C286.id, scan_nr: 3803, value_jy: 3.6586, error_jy: 0.1188, elevation: 62.9, mjd: 61372.2908)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3805).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a3C286.id, scan_nr: 3805, value_jy: 3.6675, error_jy: 0.1191, elevation: 63.6, mjd: 61372.2947)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3806).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @a3C286.id, scan_nr: 3806, value_jy: 3.6453, error_jy: 0.1184, elevation: 63.9, mjd: 61372.2969)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3663).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @aNGC7027.id, scan_nr: 3663, value_jy: 5.4671, error_jy: 0.1777, elevation: 65.8, mjd: 61371.7696)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3665).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @aNGC7027.id, scan_nr: 3665, value_jy: 5.7808, error_jy: 0.1878, elevation: 64.9, mjd: 61371.7736)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3666).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @aNGC7027.id, scan_nr: 3666, value_jy: 5.7518, error_jy: 0.1868, elevation: 64.4, mjd: 61371.7756)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3733).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @aW3OH.id, scan_nr: 3733, value_jy: 2.3825, error_jy: 0.0768, elevation: 60.4, mjd: 61372.0404)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3734).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @aW3OH.id, scan_nr: 3734, value_jy: 2.3633, error_jy: 0.0762, elevation: 60.1, mjd: 61372.0423)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3736).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @aW3OH.id, scan_nr: 3736, value_jy: 2.3712, error_jy: 0.0765, elevation: 59.5, mjd: 61372.046)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, scan_nr: 3737).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a14_25.id, source_id: @aW3OH.id, scan_nr: 3737, value_jy: 2.3971, error_jy: 0.0773, elevation: 59.1, mjd: 61372.0479)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3751).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a02145144.id, scan_nr: 3751, value_jy: 0.1553, error_jy: 0.0040, elevation: 46.5, mjd: 61372.0917)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3752).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a02145144.id, scan_nr: 3752, value_jy: 0.1530, error_jy: 0.0040, elevation: 45.7, mjd: 61372.0955)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3753).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a02145144.id, scan_nr: 3753, value_jy: 0.1620, error_jy: 0.0042, elevation: 45.0, mjd: 61372.0995)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3693).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a02170144.id, scan_nr: 3693, value_jy: 1.7924, error_jy: 0.0434, elevation: 41.2, mjd: 61371.8798)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3761).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a02574338.id, scan_nr: 3761, value_jy: 0.1712, error_jy: 0.0045, elevation: 40.6, mjd: 61372.1291)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3762).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a02574338.id, scan_nr: 3762, value_jy: 0.1733, error_jy: 0.0044, elevation: 40.2, mjd: 61372.1314)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3763).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a02574338.id, scan_nr: 3763, value_jy: 0.1618, error_jy: 0.0042, elevation: 39.4, mjd: 61372.135)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3717).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a03164119.id, scan_nr: 3717, value_jy: 0.1334, error_jy: 0.0035, elevation: 75.8, mjd: 61371.9781)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3702).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a03242918.id, scan_nr: 3702, value_jy: 0.4336, error_jy: 0.0108, elevation: 10.0, mjd: 61371.9166)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3703).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a03242918.id, scan_nr: 3703, value_jy: 0.4249, error_jy: 0.0104, elevation: 10.0, mjd: 61371.9189)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3704).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a03242918.id, scan_nr: 3704, value_jy: 0.4471, error_jy: 0.0109, elevation: 10.1, mjd: 61371.9228)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3826).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a11451936.id, scan_nr: 3826, value_jy: 0.4651, error_jy: 0.0116, elevation: 50.2, mjd: 61372.3727)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3827).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a11451936.id, scan_nr: 3827, value_jy: 0.4334, error_jy: 0.0107, elevation: 49.8, mjd: 61372.3751)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3828).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a11451936.id, scan_nr: 3828, value_jy: 0.4454, error_jy: 0.0110, elevation: 49.1, mjd: 61372.3788)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3603).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a13103220.id, scan_nr: 3603, value_jy: 3.7298, error_jy: 0.0922, elevation: 39.8, mjd: 61371.5267)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3604).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a13103220.id, scan_nr: 3604, value_jy: 3.6487, error_jy: 0.0902, elevation: 39.4, mjd: 61371.5288)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3605).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a13103220.id, scan_nr: 3605, value_jy: 3.7982, error_jy: 0.0945, elevation: 38.4, mjd: 61371.5333)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3613).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a14223223.id, scan_nr: 3613, value_jy: 0.4403, error_jy: 0.0143, elevation: 42.1, mjd: 61371.5663)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3614).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a14223223.id, scan_nr: 3614, value_jy: 0.4382, error_jy: 0.0109, elevation: 41.7, mjd: 61371.5685)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3615).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a14223223.id, scan_nr: 3615, value_jy: 0.4384, error_jy: 0.0110, elevation: 40.8, mjd: 61371.5727)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3623).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a17251152.id, scan_nr: 3623, value_jy: 0.0663, error_jy: 0.0023, elevation: 43.9, mjd: 61371.6082)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3626).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a17281215.id, scan_nr: 3626, value_jy: 0.8354, error_jy: 0.0207, elevation: 42.8, mjd: 61371.6196)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3627).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a17281215.id, scan_nr: 3627, value_jy: 0.8781, error_jy: 0.0220, elevation: 42.4, mjd: 61371.622)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3628).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a17281215.id, scan_nr: 3628, value_jy: 0.8608, error_jy: 0.0213, elevation: 41.8, mjd: 61371.6258)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3655).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a17285013.id, scan_nr: 3655, value_jy: 0.1279, error_jy: 0.0034, elevation: 42.2, mjd: 61371.7442)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3643).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a17431935.id, scan_nr: 3643, value_jy: 0.1842, error_jy: 0.0077, elevation: 36.0, mjd: 61371.6932)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3644).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a17431935.id, scan_nr: 3644, value_jy: 0.1639, error_jy: 0.0043, elevation: 35.6, mjd: 61371.6953)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3645).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a17431935.id, scan_nr: 3645, value_jy: 0.1707, error_jy: 0.0043, elevation: 34.7, mjd: 61371.6993)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3650).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a18133144.id, scan_nr: 3650, value_jy: 0.1203, error_jy: 0.0045, elevation: 43.0, mjd: 61371.7215)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3849).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a19432118.id, scan_nr: 3849, value_jy: 0.0280, error_jy: 0.0015, elevation: 38.4, mjd: 61372.464)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3579).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a3C286.id, scan_nr: 3579, value_jy: 3.2521, error_jy: 0.0994, elevation: 58.8, mjd: 61371.4499)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3580).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a3C286.id, scan_nr: 3580, value_jy: 3.1983, error_jy: 0.0795, elevation: 58.4, mjd: 61371.4519)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3582).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a3C286.id, scan_nr: 3582, value_jy: 3.1953, error_jy: 0.0790, elevation: 57.6, mjd: 61371.4557)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3583).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a3C286.id, scan_nr: 3583, value_jy: 3.2071, error_jy: 0.0793, elevation: 57.2, mjd: 61371.4577)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3803).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a3C286.id, scan_nr: 3803, value_jy: 3.1252, error_jy: 0.0771, elevation: 62.9, mjd: 61372.2908)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3805).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a3C286.id, scan_nr: 3805, value_jy: 3.2216, error_jy: 0.0795, elevation: 63.6, mjd: 61372.2947)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3806).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @a3C286.id, scan_nr: 3806, value_jy: 3.0985, error_jy: 0.0764, elevation: 63.9, mjd: 61372.2969)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3663).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @aNGC7027.id, scan_nr: 3663, value_jy: 4.9451, error_jy: 0.1208, elevation: 65.8, mjd: 61371.7696)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3665).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @aNGC7027.id, scan_nr: 3665, value_jy: 5.6897, error_jy: 0.1388, elevation: 64.9, mjd: 61371.7736)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3666).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @aNGC7027.id, scan_nr: 3666, value_jy: 5.6754, error_jy: 0.1384, elevation: 64.4, mjd: 61371.7756)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3734).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @aW3OH.id, scan_nr: 3734, value_jy: 2.8978, error_jy: 0.0717, elevation: 60.1, mjd: 61372.0421)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3736).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @aW3OH.id, scan_nr: 3736, value_jy: 2.6023, error_jy: 0.0639, elevation: 59.5, mjd: 61372.046)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, scan_nr: 3737).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a16_75.id, source_id: @aW3OH.id, scan_nr: 3737, value_jy: 2.8014, error_jy: 0.0685, elevation: 59.1, mjd: 61372.0479)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3684).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a02111051.id, scan_nr: 3684, value_jy: 2.0698, error_jy: 0.0602, elevation: 48.1, mjd: 61371.8411)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3694).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a02170144.id, scan_nr: 3694, value_jy: 1.5839, error_jy: 0.0458, elevation: 41.3, mjd: 61371.8847)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3695).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a02170144.id, scan_nr: 3695, value_jy: 1.7076, error_jy: 0.0495, elevation: 41.3, mjd: 61371.8871)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3696).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a02170144.id, scan_nr: 3696, value_jy: 1.5898, error_jy: 0.0471, elevation: 41.3, mjd: 61371.8913)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3710).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a02213556.id, scan_nr: 3710, value_jy: 0.8267, error_jy: 0.0243, elevation: 70.3, mjd: 61371.947)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3765).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a02574338.id, scan_nr: 3765, value_jy: 0.2156, error_jy: 0.0071, elevation: 38.0, mjd: 61372.1421)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3720).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a03164119.id, scan_nr: 3720, value_jy: 0.1348, error_jy: 0.0047, elevation: 73.3, mjd: 61371.99)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3705).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a03242918.id, scan_nr: 3705, value_jy: 0.3730, error_jy: 0.0112, elevation: 10.2, mjd: 61371.9274)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3706).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a03242918.id, scan_nr: 3706, value_jy: 0.3975, error_jy: 0.0116, elevation: 10.2, mjd: 61371.9296)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3707).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a03242918.id, scan_nr: 3707, value_jy: 0.4017, error_jy: 0.0117, elevation: 10.2, mjd: 61371.9334)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3770).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a05021338.id, scan_nr: 3770, value_jy: 0.4029, error_jy: 0.0121, elevation: 31.8, mjd: 61372.1619)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3771).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a05021338.id, scan_nr: 3771, value_jy: 0.4052, error_jy: 0.0121, elevation: 31.4, mjd: 61372.1642)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3721).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a05090541.id, scan_nr: 3721, value_jy: 1.2429, error_jy: 0.0369, elevation: 45.0, mjd: 61371.9969)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3722).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a05090541.id, scan_nr: 3722, value_jy: 1.2103, error_jy: 0.0348, elevation: 45.1, mjd: 61371.9991)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3723).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a05090541.id, scan_nr: 3723, value_jy: 1.1443, error_jy: 0.0329, elevation: 45.1, mjd: 61372.0033)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3781).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a08250309.id, scan_nr: 3781, value_jy: 1.2713, error_jy: 0.0382, elevation: 39.4, mjd: 61372.2051)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3782).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a08250309.id, scan_nr: 3782, value_jy: 1.3329, error_jy: 0.0450, elevation: 39.2, mjd: 61372.2075)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3783).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a08250309.id, scan_nr: 3783, value_jy: 1.3339, error_jy: 0.0416, elevation: 38.8, mjd: 61372.2114)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3784).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a08250309.id, scan_nr: 3784, value_jy: 1.2217, error_jy: 0.0366, elevation: 38.3, mjd: 61372.2152)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3790).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a08310429.id, scan_nr: 3790, value_jy: 1.3346, error_jy: 0.0384, elevation: 36.7, mjd: 61372.2401)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3791).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a08310429.id, scan_nr: 3791, value_jy: 1.3077, error_jy: 0.0380, elevation: 36.1, mjd: 61372.2441)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3798).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a08542006.id, scan_nr: 3798, value_jy: 4.8300, error_jy: 0.1387, elevation: 47.1, mjd: 61372.2737)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3799).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a08542006.id, scan_nr: 3799, value_jy: 4.6174, error_jy: 0.1331, elevation: 46.7, mjd: 61372.276)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3821).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a11043812.id, scan_nr: 3821, value_jy: 0.3391, error_jy: 0.0116, elevation: 63.6, mjd: 61372.349)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3830).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a11451936.id, scan_nr: 3830, value_jy: 0.4277, error_jy: 0.0162, elevation: 47.8, mjd: 61372.3859)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3831).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a11451936.id, scan_nr: 3831, value_jy: 0.3678, error_jy: 0.0113, elevation: 47.0, mjd: 61372.39)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3596).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a11592914.id, scan_nr: 3596, value_jy: 2.7057, error_jy: 0.0784, elevation: 32.9, mjd: 61371.4985)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3597).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a11592914.id, scan_nr: 3597, value_jy: 2.5695, error_jy: 0.0733, elevation: 32.5, mjd: 61371.5008)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3598).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a11592914.id, scan_nr: 3598, value_jy: 2.7005, error_jy: 0.0770, elevation: 31.7, mjd: 61371.5041)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3837).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a12242122.id, scan_nr: 3837, value_jy: 0.6544, error_jy: 0.0192, elevation: 49.0, mjd: 61372.4145)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3838).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a12242122.id, scan_nr: 3838, value_jy: 0.7181, error_jy: 0.0207, elevation: 48.6, mjd: 61372.4171)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3839).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a12242122.id, scan_nr: 3839, value_jy: 0.7058, error_jy: 0.0203, elevation: 47.8, mjd: 61372.4209)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3606).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a13103220.id, scan_nr: 3606, value_jy: 3.8395, error_jy: 0.1094, elevation: 37.2, mjd: 61371.5382)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3607).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a13103220.id, scan_nr: 3607, value_jy: 3.6371, error_jy: 0.1040, elevation: 36.7, mjd: 61371.5405)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3608).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a13103220.id, scan_nr: 3608, value_jy: 3.7577, error_jy: 0.1074, elevation: 35.9, mjd: 61371.5442)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3616).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a14223223.id, scan_nr: 3616, value_jy: 0.4677, error_jy: 0.0159, elevation: 39.7, mjd: 61371.577)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3629).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a17281215.id, scan_nr: 3629, value_jy: 0.9440, error_jy: 0.0271, elevation: 40.6, mjd: 61371.6318)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3630).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a17281215.id, scan_nr: 3630, value_jy: 0.9604, error_jy: 0.0275, elevation: 40.2, mjd: 61371.6342)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3631).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a17281215.id, scan_nr: 3631, value_jy: 0.9650, error_jy: 0.0278, elevation: 39.5, mjd: 61371.6381)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3657).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a17285013.id, scan_nr: 3657, value_jy: 0.1533, error_jy: 0.0064, elevation: 40.5, mjd: 61371.7528)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3646).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a17431935.id, scan_nr: 3646, value_jy: 0.1685, error_jy: 0.0062, elevation: 33.6, mjd: 61371.7045)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3647).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a17431935.id, scan_nr: 3647, value_jy: 0.1843, error_jy: 0.0058, elevation: 32.8, mjd: 61371.7082)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3636).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a17510938.id, scan_nr: 3636, value_jy: 3.5147, error_jy: 0.1002, elevation: 35.3, mjd: 61371.6644)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3637).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a17510938.id, scan_nr: 3637, value_jy: 3.3999, error_jy: 0.0972, elevation: 35.0, mjd: 61371.6667)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3638).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a17510938.id, scan_nr: 3638, value_jy: 3.4368, error_jy: 0.0983, elevation: 34.1, mjd: 61371.671)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3779).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a3C138.id, scan_nr: 3779, value_jy: 4.7103, error_jy: 0.1354, elevation: 29.2, mjd: 61372.1972)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3780).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a3C138.id, scan_nr: 3780, value_jy: 4.5896, error_jy: 0.1318, elevation: 28.7, mjd: 61372.1995)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3584).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a3C286.id, scan_nr: 3584, value_jy: 2.5393, error_jy: 0.0723, elevation: 56.5, mjd: 61371.461)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3585).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a3C286.id, scan_nr: 3585, value_jy: 2.5232, error_jy: 0.0719, elevation: 56.1, mjd: 61371.4629)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3587).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a3C286.id, scan_nr: 3587, value_jy: 2.9019, error_jy: 0.0827, elevation: 55.3, mjd: 61371.4669)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3588).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a3C286.id, scan_nr: 3588, value_jy: 2.9585, error_jy: 0.0845, elevation: 54.9, mjd: 61371.4693)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3807).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a3C286.id, scan_nr: 3807, value_jy: 2.6815, error_jy: 0.0784, elevation: 64.5, mjd: 61372.3002)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3808).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a3C286.id, scan_nr: 3808, value_jy: 2.7258, error_jy: 0.0793, elevation: 64.8, mjd: 61372.3023)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3810).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a3C286.id, scan_nr: 3810, value_jy: 2.7273, error_jy: 0.0806, elevation: 65.5, mjd: 61372.3062)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3811).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @a3C286.id, scan_nr: 3811, value_jy: 2.8199, error_jy: 0.0813, elevation: 65.9, mjd: 61372.309)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3667).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @aNGC7027.id, scan_nr: 3667, value_jy: 5.6958, error_jy: 0.1628, elevation: 63.7, mjd: 61371.7788)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3669).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @aNGC7027.id, scan_nr: 3669, value_jy: 5.8008, error_jy: 0.1803, elevation: 62.8, mjd: 61371.7829)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3670).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @aNGC7027.id, scan_nr: 3670, value_jy: 5.4113, error_jy: 0.1546, elevation: 62.3, mjd: 61371.7852)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3738).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @aW3OH.id, scan_nr: 3738, value_jy: 2.7647, error_jy: 0.0800, elevation: 58.6, mjd: 61372.0511)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3740).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @aW3OH.id, scan_nr: 3740, value_jy: 3.5589, error_jy: 0.1232, elevation: 58.0, mjd: 61372.0549)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, scan_nr: 3741).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a19_25.id, source_id: @aW3OH.id, scan_nr: 3741, value_jy: 2.8718, error_jy: 0.0827, elevation: 57.7, mjd: 61372.0571)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3684).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a02111051.id, scan_nr: 3684, value_jy: 2.0430, error_jy: 0.0317, elevation: 48.1, mjd: 61371.8411)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3755).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a02145144.id, scan_nr: 3755, value_jy: 0.1498, error_jy: 0.0037, elevation: 43.3, mjd: 61372.1078)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3757).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a02145144.id, scan_nr: 3757, value_jy: 0.1464, error_jy: 0.0028, elevation: 42.2, mjd: 61372.1138)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3694).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a02170144.id, scan_nr: 3694, value_jy: 1.6315, error_jy: 0.0257, elevation: 41.3, mjd: 61371.8847)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3695).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a02170144.id, scan_nr: 3695, value_jy: 1.6904, error_jy: 0.0264, elevation: 41.3, mjd: 61371.8871)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3696).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a02170144.id, scan_nr: 3696, value_jy: 1.7071, error_jy: 0.0266, elevation: 41.3, mjd: 61371.8913)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3710).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a02213556.id, scan_nr: 3710, value_jy: 0.7711, error_jy: 0.0121, elevation: 70.3, mjd: 61371.947)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3764).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a02574338.id, scan_nr: 3764, value_jy: 0.1484, error_jy: 0.0037, elevation: 38.3, mjd: 61372.1398)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3766).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a02574338.id, scan_nr: 3766, value_jy: 0.1243, error_jy: 0.0036, elevation: 37.2, mjd: 61372.1458)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3718).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a03164119.id, scan_nr: 3718, value_jy: 0.1294, error_jy: 0.0031, elevation: 74.6, mjd: 61371.9834)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3719).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a03164119.id, scan_nr: 3719, value_jy: 0.1167, error_jy: 0.0027, elevation: 74.2, mjd: 61371.986)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3720).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a03164119.id, scan_nr: 3720, value_jy: 0.1118, error_jy: 0.0026, elevation: 73.3, mjd: 61371.9902)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3705).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a03242918.id, scan_nr: 3705, value_jy: 0.3456, error_jy: 0.0067, elevation: 10.2, mjd: 61371.9274)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3706).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a03242918.id, scan_nr: 3706, value_jy: 0.3714, error_jy: 0.0065, elevation: 10.2, mjd: 61371.9296)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3707).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a03242918.id, scan_nr: 3707, value_jy: 0.3744, error_jy: 0.0066, elevation: 10.2, mjd: 61371.9334)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3770).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a05021338.id, scan_nr: 3770, value_jy: 0.4007, error_jy: 0.0071, elevation: 31.8, mjd: 61372.1619)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3771).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a05021338.id, scan_nr: 3771, value_jy: 0.3989, error_jy: 0.0066, elevation: 31.4, mjd: 61372.1642)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3772).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a05021338.id, scan_nr: 3772, value_jy: 0.4289, error_jy: 0.0078, elevation: 30.6, mjd: 61372.1682)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3721).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a05090541.id, scan_nr: 3721, value_jy: 1.2234, error_jy: 0.0195, elevation: 45.0, mjd: 61371.9969)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3722).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a05090541.id, scan_nr: 3722, value_jy: 1.2017, error_jy: 0.0189, elevation: 45.1, mjd: 61371.9993)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3723).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a05090541.id, scan_nr: 3723, value_jy: 1.1580, error_jy: 0.0181, elevation: 45.1, mjd: 61372.0033)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3781).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a08250309.id, scan_nr: 3781, value_jy: 1.2468, error_jy: 0.0199, elevation: 39.4, mjd: 61372.2051)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3782).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a08250309.id, scan_nr: 3782, value_jy: 1.3271, error_jy: 0.0211, elevation: 39.2, mjd: 61372.2073)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3783).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a08250309.id, scan_nr: 3783, value_jy: 1.4094, error_jy: 0.0221, elevation: 38.8, mjd: 61372.2114)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3784).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a08250309.id, scan_nr: 3784, value_jy: 1.2960, error_jy: 0.0204, elevation: 38.3, mjd: 61372.2152)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3790).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a08310429.id, scan_nr: 3790, value_jy: 1.3652, error_jy: 0.0214, elevation: 36.7, mjd: 61372.2401)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3791).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a08310429.id, scan_nr: 3791, value_jy: 1.3851, error_jy: 0.0217, elevation: 36.1, mjd: 61372.2441)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3798).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a08542006.id, scan_nr: 3798, value_jy: 4.7594, error_jy: 0.0744, elevation: 47.1, mjd: 61372.2737)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3799).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a08542006.id, scan_nr: 3799, value_jy: 4.5878, error_jy: 0.0714, elevation: 46.7, mjd: 61372.276)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3821).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a11043812.id, scan_nr: 3821, value_jy: 0.3532, error_jy: 0.0058, elevation: 63.6, mjd: 61372.349)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3829).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a11451936.id, scan_nr: 3829, value_jy: 0.3329, error_jy: 0.0057, elevation: 48.2, mjd: 61372.3837)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3830).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a11451936.id, scan_nr: 3830, value_jy: 0.3315, error_jy: 0.0055, elevation: 47.8, mjd: 61372.3861)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3831).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a11451936.id, scan_nr: 3831, value_jy: 0.3231, error_jy: 0.0053, elevation: 47.0, mjd: 61372.39)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3596).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a11592914.id, scan_nr: 3596, value_jy: 2.6106, error_jy: 0.0406, elevation: 32.9, mjd: 61371.4983)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3597).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a11592914.id, scan_nr: 3597, value_jy: 2.6024, error_jy: 0.0403, elevation: 32.5, mjd: 61371.5008)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3598).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a11592914.id, scan_nr: 3598, value_jy: 2.6630, error_jy: 0.0412, elevation: 31.7, mjd: 61371.5043)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3837).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a12242122.id, scan_nr: 3837, value_jy: 0.6154, error_jy: 0.0100, elevation: 49.0, mjd: 61372.4147)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3838).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a12242122.id, scan_nr: 3838, value_jy: 0.6851, error_jy: 0.0108, elevation: 48.6, mjd: 61372.4171)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3839).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a12242122.id, scan_nr: 3839, value_jy: 0.6724, error_jy: 0.0106, elevation: 47.8, mjd: 61372.4209)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3606).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a13103220.id, scan_nr: 3606, value_jy: 3.8677, error_jy: 0.0598, elevation: 37.2, mjd: 61371.5382)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3607).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a13103220.id, scan_nr: 3607, value_jy: 3.7600, error_jy: 0.0581, elevation: 36.7, mjd: 61371.5405)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3608).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a13103220.id, scan_nr: 3608, value_jy: 3.8007, error_jy: 0.0587, elevation: 35.9, mjd: 61371.5442)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3616).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a14223223.id, scan_nr: 3616, value_jy: 0.4760, error_jy: 0.0077, elevation: 39.7, mjd: 61371.5772)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3617).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a14223223.id, scan_nr: 3617, value_jy: 0.4711, error_jy: 0.0075, elevation: 39.2, mjd: 61371.5795)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3618).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a14223223.id, scan_nr: 3618, value_jy: 0.4695, error_jy: 0.0075, elevation: 38.4, mjd: 61371.5833)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3629).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a17281215.id, scan_nr: 3629, value_jy: 0.9689, error_jy: 0.0152, elevation: 40.6, mjd: 61371.6318)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3630).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a17281215.id, scan_nr: 3630, value_jy: 0.9814, error_jy: 0.0153, elevation: 40.2, mjd: 61371.6342)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3631).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a17281215.id, scan_nr: 3631, value_jy: 0.9701, error_jy: 0.0151, elevation: 39.5, mjd: 61371.6381)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3656).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a17285013.id, scan_nr: 3656, value_jy: 0.1354, error_jy: 0.0028, elevation: 41.2, mjd: 61371.7492)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3657).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a17285013.id, scan_nr: 3657, value_jy: 0.1235, error_jy: 0.0026, elevation: 40.5, mjd: 61371.753)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3646).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a17431935.id, scan_nr: 3646, value_jy: 0.1831, error_jy: 0.0034, elevation: 33.6, mjd: 61371.7045)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3647).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a17431935.id, scan_nr: 3647, value_jy: 0.1781, error_jy: 0.0033, elevation: 32.8, mjd: 61371.7082)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3636).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a17510938.id, scan_nr: 3636, value_jy: 3.5373, error_jy: 0.0548, elevation: 35.3, mjd: 61371.6644)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3637).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a17510938.id, scan_nr: 3637, value_jy: 3.5720, error_jy: 0.0553, elevation: 35.0, mjd: 61371.6667)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3638).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a17510938.id, scan_nr: 3638, value_jy: 3.5743, error_jy: 0.0554, elevation: 34.1, mjd: 61371.671)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3652).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a18133144.id, scan_nr: 3652, value_jy: 0.0857, error_jy: 0.0024, elevation: 40.8, mjd: 61371.731)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3653).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a18133144.id, scan_nr: 3653, value_jy: 0.0808, error_jy: 0.0021, elevation: 39.9, mjd: 61371.7349)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3779).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a3C138.id, scan_nr: 3779, value_jy: 4.6188, error_jy: 0.0720, elevation: 29.2, mjd: 61372.1972)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3780).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a3C138.id, scan_nr: 3780, value_jy: 4.5545, error_jy: 0.0709, elevation: 28.7, mjd: 61372.1995)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3584).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a3C286.id, scan_nr: 3584, value_jy: 2.4364, error_jy: 0.0378, elevation: 56.5, mjd: 61371.461)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3585).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a3C286.id, scan_nr: 3585, value_jy: 2.3968, error_jy: 0.0372, elevation: 56.1, mjd: 61371.4629)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3587).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a3C286.id, scan_nr: 3587, value_jy: 2.7425, error_jy: 0.0426, elevation: 55.3, mjd: 61371.4669)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3588).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a3C286.id, scan_nr: 3588, value_jy: 2.7478, error_jy: 0.0425, elevation: 54.9, mjd: 61371.4693)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3807).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a3C286.id, scan_nr: 3807, value_jy: 2.5862, error_jy: 0.0406, elevation: 64.5, mjd: 61372.3002)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3808).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a3C286.id, scan_nr: 3808, value_jy: 2.6073, error_jy: 0.0408, elevation: 64.8, mjd: 61372.3023)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3810).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a3C286.id, scan_nr: 3810, value_jy: 2.5628, error_jy: 0.0406, elevation: 65.5, mjd: 61372.3065)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3811).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @a3C286.id, scan_nr: 3811, value_jy: 2.6085, error_jy: 0.0407, elevation: 65.9, mjd: 61372.309)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3667).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @aNGC7027.id, scan_nr: 3667, value_jy: 5.4421, error_jy: 0.0844, elevation: 63.7, mjd: 61371.7788)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3669).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @aNGC7027.id, scan_nr: 3669, value_jy: 5.5338, error_jy: 0.0857, elevation: 62.8, mjd: 61371.7829)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3670).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @aNGC7027.id, scan_nr: 3670, value_jy: 5.5144, error_jy: 0.0855, elevation: 62.3, mjd: 61371.7852)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3738).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @aW3OH.id, scan_nr: 3738, value_jy: 3.0742, error_jy: 0.0480, elevation: 58.6, mjd: 61372.0511)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3740).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @aW3OH.id, scan_nr: 3740, value_jy: 3.1681, error_jy: 0.0494, elevation: 58.0, mjd: 61372.0549)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, scan_nr: 3741).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a21_15.id, source_id: @aW3OH.id, scan_nr: 3741, value_jy: 3.2124, error_jy: 0.0500, elevation: 57.7, mjd: 61372.0571)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3684).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a02111051.id, scan_nr: 3684, value_jy: 2.0124, error_jy: 0.0056, elevation: 48.1, mjd: 61371.8411)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3757).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a02145144.id, scan_nr: 3757, value_jy: 0.1433, error_jy: 0.0030, elevation: 42.2, mjd: 61372.1138)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3694).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a02170144.id, scan_nr: 3694, value_jy: 1.6636, error_jy: 0.0056, elevation: 41.3, mjd: 61371.8847)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3695).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a02170144.id, scan_nr: 3695, value_jy: 1.6617, error_jy: 0.0051, elevation: 41.3, mjd: 61371.8871)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3696).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a02170144.id, scan_nr: 3696, value_jy: 1.6701, error_jy: 0.0046, elevation: 41.3, mjd: 61371.8913)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3710).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a02213556.id, scan_nr: 3710, value_jy: 0.7418, error_jy: 0.0035, elevation: 70.3, mjd: 61371.947)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3764).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a02574338.id, scan_nr: 3764, value_jy: 0.1633, error_jy: 0.0060, elevation: 38.3, mjd: 61372.1398)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3765).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a02574338.id, scan_nr: 3765, value_jy: 0.1318, error_jy: 0.0032, elevation: 38.0, mjd: 61372.1421)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3766).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a02574338.id, scan_nr: 3766, value_jy: 0.1501, error_jy: 0.0050, elevation: 37.2, mjd: 61372.1456)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3718).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a03164119.id, scan_nr: 3718, value_jy: 0.1559, error_jy: 0.0059, elevation: 74.6, mjd: 61371.9832)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3719).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a03164119.id, scan_nr: 3719, value_jy: 0.1007, error_jy: 0.0032, elevation: 74.2, mjd: 61371.986)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3720).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a03164119.id, scan_nr: 3720, value_jy: 0.1294, error_jy: 0.0045, elevation: 73.3, mjd: 61371.9902)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3705).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a03242918.id, scan_nr: 3705, value_jy: 0.3206, error_jy: 0.0077, elevation: 10.2, mjd: 61371.9272)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3706).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a03242918.id, scan_nr: 3706, value_jy: 0.3383, error_jy: 0.0041, elevation: 10.2, mjd: 61371.9296)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3707).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a03242918.id, scan_nr: 3707, value_jy: 0.3607, error_jy: 0.0050, elevation: 10.2, mjd: 61371.9334)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3770).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a05021338.id, scan_nr: 3770, value_jy: 0.4033, error_jy: 0.0053, elevation: 31.8, mjd: 61372.1619)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3771).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a05021338.id, scan_nr: 3771, value_jy: 0.3989, error_jy: 0.0038, elevation: 31.4, mjd: 61372.1642)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3772).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a05021338.id, scan_nr: 3772, value_jy: 0.4276, error_jy: 0.0033, elevation: 30.6, mjd: 61372.1682)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3721).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a05090541.id, scan_nr: 3721, value_jy: 1.2302, error_jy: 0.0061, elevation: 45.0, mjd: 61371.9969)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3722).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a05090541.id, scan_nr: 3722, value_jy: 1.2129, error_jy: 0.0054, elevation: 45.1, mjd: 61371.9991)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3723).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a05090541.id, scan_nr: 3723, value_jy: 1.1395, error_jy: 0.0040, elevation: 45.1, mjd: 61372.0033)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3783).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a08250309.id, scan_nr: 3783, value_jy: 1.4094, error_jy: 0.0049, elevation: 38.8, mjd: 61372.2114)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3784).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a08250309.id, scan_nr: 3784, value_jy: 1.3133, error_jy: 0.0049, elevation: 38.3, mjd: 61372.2152)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3790).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a08310429.id, scan_nr: 3790, value_jy: 1.3643, error_jy: 0.0048, elevation: 36.7, mjd: 61372.2401)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3791).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a08310429.id, scan_nr: 3791, value_jy: 1.3950, error_jy: 0.0047, elevation: 36.1, mjd: 61372.2441)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3798).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a08542006.id, scan_nr: 3798, value_jy: 4.6847, error_jy: 0.0129, elevation: 47.1, mjd: 61372.2737)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3799).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a08542006.id, scan_nr: 3799, value_jy: 4.5043, error_jy: 0.0106, elevation: 46.7, mjd: 61372.276)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3821).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a11043812.id, scan_nr: 3821, value_jy: 0.3438, error_jy: 0.0035, elevation: 63.6, mjd: 61372.349)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3829).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a11451936.id, scan_nr: 3829, value_jy: 0.3269, error_jy: 0.0041, elevation: 48.2, mjd: 61372.3837)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3830).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a11451936.id, scan_nr: 3830, value_jy: 0.3334, error_jy: 0.0034, elevation: 47.8, mjd: 61372.3861)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3831).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a11451936.id, scan_nr: 3831, value_jy: 0.3200, error_jy: 0.0032, elevation: 47.0, mjd: 61372.39)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3597).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a11592914.id, scan_nr: 3597, value_jy: 2.5713, error_jy: 0.0073, elevation: 32.5, mjd: 61371.5008)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3598).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a11592914.id, scan_nr: 3598, value_jy: 2.6067, error_jy: 0.0303, elevation: 31.7, mjd: 61371.5046)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3837).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a12242122.id, scan_nr: 3837, value_jy: 0.5882, error_jy: 0.0051, elevation: 49.0, mjd: 61372.4147)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3838).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a12242122.id, scan_nr: 3838, value_jy: 0.6773, error_jy: 0.0041, elevation: 48.6, mjd: 61372.4171)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3839).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a12242122.id, scan_nr: 3839, value_jy: 0.6463, error_jy: 0.0033, elevation: 47.8, mjd: 61372.4209)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3606).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a13103220.id, scan_nr: 3606, value_jy: 3.8150, error_jy: 0.0099, elevation: 37.2, mjd: 61371.5382)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3607).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a13103220.id, scan_nr: 3607, value_jy: 3.7023, error_jy: 0.0090, elevation: 36.7, mjd: 61371.5405)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3608).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a13103220.id, scan_nr: 3608, value_jy: 3.7165, error_jy: 0.0090, elevation: 35.9, mjd: 61371.5442)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3616).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a14223223.id, scan_nr: 3616, value_jy: 0.4703, error_jy: 0.0042, elevation: 39.7, mjd: 61371.5772)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3617).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a14223223.id, scan_nr: 3617, value_jy: 0.4695, error_jy: 0.0034, elevation: 39.2, mjd: 61371.5795)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3618).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a14223223.id, scan_nr: 3618, value_jy: 0.4626, error_jy: 0.0032, elevation: 38.4, mjd: 61371.5833)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3629).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a17281215.id, scan_nr: 3629, value_jy: 0.9731, error_jy: 0.0049, elevation: 40.6, mjd: 61371.6318)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3630).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a17281215.id, scan_nr: 3630, value_jy: 0.9585, error_jy: 0.0036, elevation: 40.2, mjd: 61371.6342)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3631).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a17281215.id, scan_nr: 3631, value_jy: 0.9519, error_jy: 0.0038, elevation: 39.5, mjd: 61371.6381)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3656).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a17285013.id, scan_nr: 3656, value_jy: 0.1414, error_jy: 0.0042, elevation: 41.2, mjd: 61371.7492)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3657).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a17285013.id, scan_nr: 3657, value_jy: 0.1309, error_jy: 0.0036, elevation: 40.5, mjd: 61371.7528)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3646).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a17431935.id, scan_nr: 3646, value_jy: 0.1789, error_jy: 0.0037, elevation: 33.6, mjd: 61371.7045)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3647).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a17431935.id, scan_nr: 3647, value_jy: 0.1668, error_jy: 0.0033, elevation: 32.8, mjd: 61371.7082)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3636).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a17510938.id, scan_nr: 3636, value_jy: 3.4820, error_jy: 0.0096, elevation: 35.3, mjd: 61371.6644)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3637).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a17510938.id, scan_nr: 3637, value_jy: 3.5156, error_jy: 0.0089, elevation: 35.0, mjd: 61371.6667)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3638).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a17510938.id, scan_nr: 3638, value_jy: 3.4992, error_jy: 0.0093, elevation: 34.1, mjd: 61371.671)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3652).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a18133144.id, scan_nr: 3652, value_jy: 0.0738, error_jy: 0.0031, elevation: 40.8, mjd: 61371.731)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3653).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a18133144.id, scan_nr: 3653, value_jy: 0.0796, error_jy: 0.0029, elevation: 39.9, mjd: 61371.7347)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3779).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a3C138.id, scan_nr: 3779, value_jy: 4.5946, error_jy: 0.0116, elevation: 29.2, mjd: 61372.1972)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3780).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a3C138.id, scan_nr: 3780, value_jy: 4.5296, error_jy: 0.0108, elevation: 28.7, mjd: 61372.1995)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3584).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a3C286.id, scan_nr: 3584, value_jy: 2.3705, error_jy: 0.0077, elevation: 56.5, mjd: 61371.461)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3585).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a3C286.id, scan_nr: 3585, value_jy: 2.3186, error_jy: 0.0073, elevation: 56.1, mjd: 61371.4629)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3587).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a3C286.id, scan_nr: 3587, value_jy: 2.6278, error_jy: 0.0080, elevation: 55.3, mjd: 61371.4669)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3588).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a3C286.id, scan_nr: 3588, value_jy: 2.6298, error_jy: 0.0064, elevation: 54.9, mjd: 61371.4693)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3807).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a3C286.id, scan_nr: 3807, value_jy: 2.4730, error_jy: 0.0085, elevation: 64.5, mjd: 61372.3002)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3808).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a3C286.id, scan_nr: 3808, value_jy: 2.4960, error_jy: 0.0075, elevation: 64.8, mjd: 61372.3023)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3810).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a3C286.id, scan_nr: 3810, value_jy: 2.4519, error_jy: 0.0104, elevation: 65.5, mjd: 61372.3065)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3811).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @a3C286.id, scan_nr: 3811, value_jy: 2.4813, error_jy: 0.0066, elevation: 65.9, mjd: 61372.309)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3667).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @aNGC7027.id, scan_nr: 3667, value_jy: 5.2815, error_jy: 0.0130, elevation: 63.7, mjd: 61371.7788)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3669).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @aNGC7027.id, scan_nr: 3669, value_jy: 5.4300, error_jy: 0.0126, elevation: 62.8, mjd: 61371.7829)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3670).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @aNGC7027.id, scan_nr: 3670, value_jy: 5.4028, error_jy: 0.0127, elevation: 62.3, mjd: 61371.7852)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3738).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @aW3OH.id, scan_nr: 3738, value_jy: 3.2767, error_jy: 0.0087, elevation: 58.6, mjd: 61372.0511)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3740).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @aW3OH.id, scan_nr: 3740, value_jy: 3.3195, error_jy: 0.0087, elevation: 58.0, mjd: 61372.0549)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, scan_nr: 3741).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a22_85.id, source_id: @aW3OH.id, scan_nr: 3741, value_jy: 3.3689, error_jy: 0.0081, elevation: 57.7, mjd: 61372.0571)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3684).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a02111051.id, scan_nr: 3684, value_jy: 2.1126, error_jy: 0.0437, elevation: 48.1, mjd: 61371.8411)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3755).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a02145144.id, scan_nr: 3755, value_jy: 0.1443, error_jy: 0.0063, elevation: 43.3, mjd: 61372.1078)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3757).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a02145144.id, scan_nr: 3757, value_jy: 0.1566, error_jy: 0.0039, elevation: 42.2, mjd: 61372.1138)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3694).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a02170144.id, scan_nr: 3694, value_jy: 1.7699, error_jy: 0.0367, elevation: 41.3, mjd: 61371.8847)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3695).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a02170144.id, scan_nr: 3695, value_jy: 1.7646, error_jy: 0.0365, elevation: 41.3, mjd: 61371.8871)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3696).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a02170144.id, scan_nr: 3696, value_jy: 1.7728, error_jy: 0.0366, elevation: 41.3, mjd: 61371.8913)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3710).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a02213556.id, scan_nr: 3710, value_jy: 0.7361, error_jy: 0.0153, elevation: 70.3, mjd: 61371.947)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3764).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a02574338.id, scan_nr: 3764, value_jy: 0.1379, error_jy: 0.0057, elevation: 38.3, mjd: 61372.1396)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3720).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a03164119.id, scan_nr: 3720, value_jy: 0.1093, error_jy: 0.0035, elevation: 73.3, mjd: 61371.9902)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3705).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a03242918.id, scan_nr: 3705, value_jy: 0.3584, error_jy: 0.0088, elevation: 10.2, mjd: 61371.9274)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3706).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a03242918.id, scan_nr: 3706, value_jy: 0.3642, error_jy: 0.0083, elevation: 10.2, mjd: 61371.9296)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3707).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a03242918.id, scan_nr: 3707, value_jy: 0.3911, error_jy: 0.0088, elevation: 10.2, mjd: 61371.9334)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3770).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a05021338.id, scan_nr: 3770, value_jy: 0.4534, error_jy: 0.0105, elevation: 31.8, mjd: 61372.1619)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3772).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a05021338.id, scan_nr: 3772, value_jy: 0.4618, error_jy: 0.0099, elevation: 30.6, mjd: 61372.1682)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3721).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a05090541.id, scan_nr: 3721, value_jy: 1.2814, error_jy: 0.0266, elevation: 45.0, mjd: 61371.9969)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3723).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a05090541.id, scan_nr: 3723, value_jy: 1.2294, error_jy: 0.0254, elevation: 45.1, mjd: 61372.0033)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3783).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a08250309.id, scan_nr: 3783, value_jy: 1.5329, error_jy: 0.0315, elevation: 38.8, mjd: 61372.2114)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3784).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a08250309.id, scan_nr: 3784, value_jy: 1.4456, error_jy: 0.0298, elevation: 38.3, mjd: 61372.2152)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3790).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a08310429.id, scan_nr: 3790, value_jy: 1.4795, error_jy: 0.0305, elevation: 36.7, mjd: 61372.2401)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3791).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a08310429.id, scan_nr: 3791, value_jy: 1.5073, error_jy: 0.0310, elevation: 36.1, mjd: 61372.2441)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3798).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a08542006.id, scan_nr: 3798, value_jy: 4.8817, error_jy: 0.1002, elevation: 47.1, mjd: 61372.2737)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3799).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a08542006.id, scan_nr: 3799, value_jy: 4.6474, error_jy: 0.0953, elevation: 46.7, mjd: 61372.276)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3821).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a11043812.id, scan_nr: 3821, value_jy: 0.3446, error_jy: 0.0075, elevation: 63.6, mjd: 61372.349)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3829).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a11451936.id, scan_nr: 3829, value_jy: 0.3038, error_jy: 0.0070, elevation: 48.2, mjd: 61372.3837)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3830).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a11451936.id, scan_nr: 3830, value_jy: 0.3052, error_jy: 0.0069, elevation: 47.8, mjd: 61372.3861)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3831).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a11451936.id, scan_nr: 3831, value_jy: 0.3123, error_jy: 0.0068, elevation: 47.0, mjd: 61372.39)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3597).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a11592914.id, scan_nr: 3597, value_jy: 2.6041, error_jy: 0.0544, elevation: 32.5, mjd: 61371.5008)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3598).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a11592914.id, scan_nr: 3598, value_jy: 2.6853, error_jy: 0.0560, elevation: 31.7, mjd: 61371.5043)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3837).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a12242122.id, scan_nr: 3837, value_jy: 0.5763, error_jy: 0.0125, elevation: 49.0, mjd: 61372.4147)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3838).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a12242122.id, scan_nr: 3838, value_jy: 0.6873, error_jy: 0.0144, elevation: 48.6, mjd: 61372.4171)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3839).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a12242122.id, scan_nr: 3839, value_jy: 0.6520, error_jy: 0.0135, elevation: 47.8, mjd: 61372.4209)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3606).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a13103220.id, scan_nr: 3606, value_jy: 3.8366, error_jy: 0.0801, elevation: 37.2, mjd: 61371.5382)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3607).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a13103220.id, scan_nr: 3607, value_jy: 3.6719, error_jy: 0.0766, elevation: 36.7, mjd: 61371.5405)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3608).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a13103220.id, scan_nr: 3608, value_jy: 3.6716, error_jy: 0.0766, elevation: 35.9, mjd: 61371.5442)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3616).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a14223223.id, scan_nr: 3616, value_jy: 0.4659, error_jy: 0.0102, elevation: 39.7, mjd: 61371.5772)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3617).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a14223223.id, scan_nr: 3617, value_jy: 0.4414, error_jy: 0.0096, elevation: 39.2, mjd: 61371.5795)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3618).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a14223223.id, scan_nr: 3618, value_jy: 0.4532, error_jy: 0.0097, elevation: 38.4, mjd: 61371.5833)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3629).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a17281215.id, scan_nr: 3629, value_jy: 0.9687, error_jy: 0.0205, elevation: 40.6, mjd: 61371.6318)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3630).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a17281215.id, scan_nr: 3630, value_jy: 0.9622, error_jy: 0.0202, elevation: 40.2, mjd: 61371.6342)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3631).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a17281215.id, scan_nr: 3631, value_jy: 0.9505, error_jy: 0.0200, elevation: 39.5, mjd: 61371.6381)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3656).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a17285013.id, scan_nr: 3656, value_jy: 0.0930, error_jy: 0.0044, elevation: 41.2, mjd: 61371.749)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3657).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a17285013.id, scan_nr: 3657, value_jy: 0.1219, error_jy: 0.0034, elevation: 40.5, mjd: 61371.753)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3646).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a17431935.id, scan_nr: 3646, value_jy: 0.1642, error_jy: 0.0044, elevation: 33.6, mjd: 61371.7045)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3647).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a17431935.id, scan_nr: 3647, value_jy: 0.1617, error_jy: 0.0042, elevation: 32.8, mjd: 61371.7082)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3636).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a17510938.id, scan_nr: 3636, value_jy: 3.4664, error_jy: 0.0723, elevation: 35.3, mjd: 61371.6644)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3637).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a17510938.id, scan_nr: 3637, value_jy: 3.5270, error_jy: 0.0735, elevation: 35.0, mjd: 61371.6667)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3638).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a17510938.id, scan_nr: 3638, value_jy: 3.5139, error_jy: 0.0733, elevation: 34.1, mjd: 61371.671)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3652).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a18133144.id, scan_nr: 3652, value_jy: 0.0908, error_jy: 0.0036, elevation: 40.8, mjd: 61371.731)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3653).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a18133144.id, scan_nr: 3653, value_jy: 0.0932, error_jy: 0.0041, elevation: 39.9, mjd: 61371.7349)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3779).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a3C138.id, scan_nr: 3779, value_jy: 5.0062, error_jy: 0.1027, elevation: 29.2, mjd: 61372.1972)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3780).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a3C138.id, scan_nr: 3780, value_jy: 4.9183, error_jy: 0.1008, elevation: 28.7, mjd: 61372.1995)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3584).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a3C286.id, scan_nr: 3584, value_jy: 2.3145, error_jy: 0.0485, elevation: 56.5, mjd: 61371.461)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3585).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a3C286.id, scan_nr: 3585, value_jy: 2.2958, error_jy: 0.0480, elevation: 56.1, mjd: 61371.4629)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3587).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a3C286.id, scan_nr: 3587, value_jy: 2.4813, error_jy: 0.0519, elevation: 55.3, mjd: 61371.4669)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3588).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a3C286.id, scan_nr: 3588, value_jy: 2.4803, error_jy: 0.0518, elevation: 54.9, mjd: 61371.4693)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3807).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a3C286.id, scan_nr: 3807, value_jy: 2.3304, error_jy: 0.0479, elevation: 64.5, mjd: 61372.3002)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3808).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a3C286.id, scan_nr: 3808, value_jy: 2.3975, error_jy: 0.0493, elevation: 64.8, mjd: 61372.3023)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3810).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a3C286.id, scan_nr: 3810, value_jy: 2.3137, error_jy: 0.0482, elevation: 65.5, mjd: 61372.3065)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3811).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @a3C286.id, scan_nr: 3811, value_jy: 2.3489, error_jy: 0.0482, elevation: 65.9, mjd: 61372.309)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3667).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @aNGC7027.id, scan_nr: 3667, value_jy: 4.9986, error_jy: 0.1036, elevation: 63.7, mjd: 61371.7788)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3669).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @aNGC7027.id, scan_nr: 3669, value_jy: 5.3885, error_jy: 0.1116, elevation: 62.8, mjd: 61371.7829)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3670).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @aNGC7027.id, scan_nr: 3670, value_jy: 5.3679, error_jy: 0.1112, elevation: 62.3, mjd: 61371.7852)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3738).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @aW3OH.id, scan_nr: 3738, value_jy: 3.3113, error_jy: 0.0680, elevation: 58.6, mjd: 61372.0511)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3740).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @aW3OH.id, scan_nr: 3740, value_jy: 3.3012, error_jy: 0.0678, elevation: 58.0, mjd: 61372.0549)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, scan_nr: 3741).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a24_75.id, source_id: @aW3OH.id, scan_nr: 3741, value_jy: 3.3633, error_jy: 0.0689, elevation: 57.7, mjd: 61372.0571)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3685).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a02111051.id, scan_nr: 3685, value_jy: 1.9894, error_jy: 0.0595, elevation: 48.6, mjd: 61371.8465)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3686).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a02111051.id, scan_nr: 3686, value_jy: 2.0401, error_jy: 0.0602, elevation: 49.0, mjd: 61371.8507)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3687).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a02111051.id, scan_nr: 3687, value_jy: 2.1448, error_jy: 0.0639, elevation: 49.3, mjd: 61371.8546)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3688).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a02111051.id, scan_nr: 3688, value_jy: 2.0751, error_jy: 0.0610, elevation: 49.6, mjd: 61371.8589)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3697).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a02170144.id, scan_nr: 3697, value_jy: 1.8184, error_jy: 0.0544, elevation: 41.3, mjd: 61371.8965)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3698).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a02170144.id, scan_nr: 3698, value_jy: 1.7872, error_jy: 0.0531, elevation: 41.3, mjd: 61371.9007)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3711).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a02213556.id, scan_nr: 3711, value_jy: 0.7106, error_jy: 0.0267, elevation: 69.3, mjd: 61371.9522)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3712).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a02213556.id, scan_nr: 3712, value_jy: 0.7362, error_jy: 0.0250, elevation: 68.5, mjd: 61371.9566)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3724).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a05090541.id, scan_nr: 3724, value_jy: 1.1086, error_jy: 0.0351, elevation: 45.2, mjd: 61372.0086)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3725).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a05090541.id, scan_nr: 3725, value_jy: 1.1420, error_jy: 0.0352, elevation: 45.2, mjd: 61372.0126)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3785).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a08250309.id, scan_nr: 3785, value_jy: 1.4530, error_jy: 0.0445, elevation: 37.7, mjd: 61372.2203)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3786).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a08250309.id, scan_nr: 3786, value_jy: 1.4423, error_jy: 0.0452, elevation: 37.2, mjd: 61372.2241)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3792).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a08310429.id, scan_nr: 3792, value_jy: 1.5188, error_jy: 0.0469, elevation: 35.3, mjd: 61372.2489)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3793).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a08310429.id, scan_nr: 3793, value_jy: 1.5533, error_jy: 0.0473, elevation: 34.7, mjd: 61372.253)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3823).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a11043812.id, scan_nr: 3823, value_jy: 0.3394, error_jy: 0.0160, elevation: 61.4, mjd: 61372.3589)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3599).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a11592914.id, scan_nr: 3599, value_jy: 2.4705, error_jy: 0.0719, elevation: 30.5, mjd: 61371.5096)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3600).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a11592914.id, scan_nr: 3600, value_jy: 2.4750, error_jy: 0.0718, elevation: 29.7, mjd: 61371.5133)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3840).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a12242122.id, scan_nr: 3840, value_jy: 0.4791, error_jy: 0.0179, elevation: 46.8, mjd: 61372.426)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3841).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a12242122.id, scan_nr: 3841, value_jy: 0.5567, error_jy: 0.0197, elevation: 46.0, mjd: 61372.4298)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3609).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a13103220.id, scan_nr: 3609, value_jy: 3.1288, error_jy: 0.0903, elevation: 34.7, mjd: 61371.5494)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3610).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a13103220.id, scan_nr: 3610, value_jy: 3.3110, error_jy: 0.0959, elevation: 33.9, mjd: 61371.5529)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3619).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a14223223.id, scan_nr: 3619, value_jy: 0.5020, error_jy: 0.0192, elevation: 37.1, mjd: 61371.5884)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3620).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a14223223.id, scan_nr: 3620, value_jy: 0.4722, error_jy: 0.0200, elevation: 36.0, mjd: 61371.5937)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3632).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a17281215.id, scan_nr: 3632, value_jy: 1.0097, error_jy: 0.0310, elevation: 38.0, mjd: 61371.6461)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3633).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a17281215.id, scan_nr: 3633, value_jy: 1.0049, error_jy: 0.0307, elevation: 37.0, mjd: 61371.6509)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3639).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a17510938.id, scan_nr: 3639, value_jy: 3.1084, error_jy: 0.0899, elevation: 33.1, mjd: 61371.676)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3640).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a17510938.id, scan_nr: 3640, value_jy: 3.1644, error_jy: 0.0916, elevation: 32.3, mjd: 61371.6798)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3589).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a3C286.id, scan_nr: 3589, value_jy: 1.5726, error_jy: 0.0489, elevation: 53.8, mjd: 61371.4738)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3590).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a3C286.id, scan_nr: 3590, value_jy: 1.6357, error_jy: 0.0481, elevation: 53.4, mjd: 61371.4761)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3592).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a3C286.id, scan_nr: 3592, value_jy: 2.0189, error_jy: 0.0590, elevation: 52.2, mjd: 61371.4815)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3593).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a3C286.id, scan_nr: 3593, value_jy: 2.0259, error_jy: 0.0591, elevation: 51.4, mjd: 61371.4851)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3812).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a3C286.id, scan_nr: 3812, value_jy: 1.7424, error_jy: 0.0543, elevation: 66.6, mjd: 61372.3138)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3813).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a3C286.id, scan_nr: 3813, value_jy: 1.5651, error_jy: 0.0478, elevation: 66.9, mjd: 61372.3163)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3815).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a3C286.id, scan_nr: 3815, value_jy: 1.7177, error_jy: 0.0516, elevation: 67.6, mjd: 61372.3221)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3816).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @a3C286.id, scan_nr: 3816, value_jy: 1.8074, error_jy: 0.0546, elevation: 68.1, mjd: 61372.3263)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3671).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @aNGC7027.id, scan_nr: 3671, value_jy: 4.3819, error_jy: 0.1270, elevation: 61.2, mjd: 61371.7901)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3673).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @aNGC7027.id, scan_nr: 3673, value_jy: 5.4770, error_jy: 0.1586, elevation: 60.0, mjd: 61371.7953)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3674).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @aNGC7027.id, scan_nr: 3674, value_jy: 5.3051, error_jy: 0.1535, elevation: 59.2, mjd: 61371.7989)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3742).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @aW3OH.id, scan_nr: 3742, value_jy: 3.3638, error_jy: 0.0996, elevation: 56.8, mjd: 61372.0616)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3743).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @aW3OH.id, scan_nr: 3743, value_jy: 3.3637, error_jy: 0.0991, elevation: 56.5, mjd: 61372.0638)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3745).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @aW3OH.id, scan_nr: 3745, value_jy: 3.6507, error_jy: 0.1076, elevation: 55.7, mjd: 61372.069)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, scan_nr: 3746).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a36_25.id, source_id: @aW3OH.id, scan_nr: 3746, value_jy: 3.7495, error_jy: 0.1103, elevation: 55.1, mjd: 61372.0725)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3686).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a02111051.id, scan_nr: 3686, value_jy: 2.0450, error_jy: 0.1054, elevation: 49.0, mjd: 61371.8507)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3687).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a02111051.id, scan_nr: 3687, value_jy: 2.1069, error_jy: 0.1086, elevation: 49.3, mjd: 61371.8548)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3688).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a02111051.id, scan_nr: 3688, value_jy: 2.0663, error_jy: 0.1063, elevation: 49.6, mjd: 61371.8589)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3697).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a02170144.id, scan_nr: 3697, value_jy: 1.8931, error_jy: 0.0985, elevation: 41.3, mjd: 61371.8965)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3698).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a02170144.id, scan_nr: 3698, value_jy: 1.6942, error_jy: 0.0879, elevation: 41.3, mjd: 61371.9007)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3711).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a02213556.id, scan_nr: 3711, value_jy: 0.6517, error_jy: 0.0378, elevation: 69.3, mjd: 61371.9524)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3712).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a02213556.id, scan_nr: 3712, value_jy: 0.7044, error_jy: 0.0391, elevation: 68.5, mjd: 61371.9566)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3773).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a05021338.id, scan_nr: 3773, value_jy: 0.4801, error_jy: 0.0315, elevation: 29.5, mjd: 61372.1731)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3724).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a05090541.id, scan_nr: 3724, value_jy: 1.1555, error_jy: 0.0629, elevation: 45.2, mjd: 61372.0081)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3725).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a05090541.id, scan_nr: 3725, value_jy: 1.1606, error_jy: 0.0617, elevation: 45.2, mjd: 61372.0126)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3785).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a08250309.id, scan_nr: 3785, value_jy: 1.5427, error_jy: 0.0833, elevation: 37.7, mjd: 61372.2203)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3792).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a08310429.id, scan_nr: 3792, value_jy: 1.4312, error_jy: 0.0777, elevation: 35.3, mjd: 61372.2492)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3793).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a08310429.id, scan_nr: 3793, value_jy: 1.5509, error_jy: 0.0835, elevation: 34.7, mjd: 61372.253)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3823).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a11043812.id, scan_nr: 3823, value_jy: 0.3732, error_jy: 0.0310, elevation: 61.4, mjd: 61372.3589)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3599).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a11592914.id, scan_nr: 3599, value_jy: 2.4818, error_jy: 0.1251, elevation: 30.5, mjd: 61371.5096)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3600).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a11592914.id, scan_nr: 3600, value_jy: 2.3985, error_jy: 0.1208, elevation: 29.7, mjd: 61371.5133)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3840).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a12242122.id, scan_nr: 3840, value_jy: 0.4968, error_jy: 0.0303, elevation: 46.8, mjd: 61372.4255)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3841).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a12242122.id, scan_nr: 3841, value_jy: 0.5539, error_jy: 0.0333, elevation: 46.0, mjd: 61372.4296)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3609).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a13103220.id, scan_nr: 3609, value_jy: 2.9876, error_jy: 0.1501, elevation: 34.7, mjd: 61371.5494)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3619).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a14223223.id, scan_nr: 3619, value_jy: 0.5500, error_jy: 0.0309, elevation: 37.1, mjd: 61371.5888)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3632).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a17281215.id, scan_nr: 3632, value_jy: 1.0523, error_jy: 0.0546, elevation: 38.0, mjd: 61371.6461)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3633).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a17281215.id, scan_nr: 3633, value_jy: 0.9387, error_jy: 0.0489, elevation: 37.0, mjd: 61371.6509)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3639).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a17510938.id, scan_nr: 3639, value_jy: 2.9704, error_jy: 0.1497, elevation: 33.1, mjd: 61371.676)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3640).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a17510938.id, scan_nr: 3640, value_jy: 3.0478, error_jy: 0.1538, elevation: 32.3, mjd: 61371.6798)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3589).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a3C286.id, scan_nr: 3589, value_jy: 1.5392, error_jy: 0.0801, elevation: 53.8, mjd: 61371.4738)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3590).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a3C286.id, scan_nr: 3590, value_jy: 1.5558, error_jy: 0.0791, elevation: 53.4, mjd: 61371.4761)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3592).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a3C286.id, scan_nr: 3592, value_jy: 1.9720, error_jy: 0.0997, elevation: 52.2, mjd: 61371.4815)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3593).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a3C286.id, scan_nr: 3593, value_jy: 1.9893, error_jy: 0.1004, elevation: 51.4, mjd: 61371.4851)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3812).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a3C286.id, scan_nr: 3812, value_jy: 1.6772, error_jy: 0.0917, elevation: 66.6, mjd: 61372.3138)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3813).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a3C286.id, scan_nr: 3813, value_jy: 1.4516, error_jy: 0.0788, elevation: 66.9, mjd: 61372.3161)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3815).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a3C286.id, scan_nr: 3815, value_jy: 1.6359, error_jy: 0.0878, elevation: 67.6, mjd: 61372.3221)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3816).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @a3C286.id, scan_nr: 3816, value_jy: 1.6471, error_jy: 0.0886, elevation: 68.1, mjd: 61372.3263)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3671).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @aNGC7027.id, scan_nr: 3671, value_jy: 4.1623, error_jy: 0.2118, elevation: 61.2, mjd: 61371.7901)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3673).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @aNGC7027.id, scan_nr: 3673, value_jy: 5.3078, error_jy: 0.2699, elevation: 60.0, mjd: 61371.7953)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3674).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @aNGC7027.id, scan_nr: 3674, value_jy: 5.2735, error_jy: 0.2682, elevation: 59.2, mjd: 61371.7989)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3742).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @aW3OH.id, scan_nr: 3742, value_jy: 3.4741, error_jy: 0.1824, elevation: 56.8, mjd: 61372.0616)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3743).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @aW3OH.id, scan_nr: 3743, value_jy: 3.4759, error_jy: 0.1821, elevation: 56.5, mjd: 61372.0638)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3745).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @aW3OH.id, scan_nr: 3745, value_jy: 3.6938, error_jy: 0.1937, elevation: 55.7, mjd: 61372.069)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, scan_nr: 3746).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a38_75.id, source_id: @aW3OH.id, scan_nr: 3746, value_jy: 3.8692, error_jy: 0.2028, elevation: 55.1, mjd: 61372.0725)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3689).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a02111051.id, scan_nr: 3689, value_jy: 2.0176, error_jy: 0.0587, elevation: 49.9, mjd: 61371.8642)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3690).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a02111051.id, scan_nr: 3690, value_jy: 1.9999, error_jy: 0.0581, elevation: 50.1, mjd: 61371.8684)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3713).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a02213556.id, scan_nr: 3713, value_jy: 0.6032, error_jy: 0.0199, elevation: 67.5, mjd: 61371.9618)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3714).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a02213556.id, scan_nr: 3714, value_jy: 0.6163, error_jy: 0.0198, elevation: 66.7, mjd: 61371.9659)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3726).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a05090541.id, scan_nr: 3726, value_jy: 1.0632, error_jy: 0.0318, elevation: 45.2, mjd: 61372.0177)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3727).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a05090541.id, scan_nr: 3727, value_jy: 1.0209, error_jy: 0.0306, elevation: 45.1, mjd: 61372.0218)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3787).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a08250309.id, scan_nr: 3787, value_jy: 1.2929, error_jy: 0.0388, elevation: 36.5, mjd: 61372.2291)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3788).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a08250309.id, scan_nr: 3788, value_jy: 1.4382, error_jy: 0.0431, elevation: 35.9, mjd: 61372.2329)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3794).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a08310429.id, scan_nr: 3794, value_jy: 1.3779, error_jy: 0.0411, elevation: 33.8, mjd: 61372.2581)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3795).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a08310429.id, scan_nr: 3795, value_jy: 1.2634, error_jy: 0.0380, elevation: 33.2, mjd: 61372.2619)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3824).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a11043812.id, scan_nr: 3824, value_jy: 0.3177, error_jy: 0.0187, elevation: 60.3, mjd: 61372.3639)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3825).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a11043812.id, scan_nr: 3825, value_jy: 0.2857, error_jy: 0.0118, elevation: 59.4, mjd: 61372.3674)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3601).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a11592914.id, scan_nr: 3601, value_jy: 1.9939, error_jy: 0.0589, elevation: 28.6, mjd: 61371.5182)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3602).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a11592914.id, scan_nr: 3602, value_jy: 1.8474, error_jy: 0.0546, elevation: 27.8, mjd: 61371.5218)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3842).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a12242122.id, scan_nr: 3842, value_jy: 0.3874, error_jy: 0.0141, elevation: 45.0, mjd: 61372.4349)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3843).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a12242122.id, scan_nr: 3843, value_jy: 0.4422, error_jy: 0.0153, elevation: 44.2, mjd: 61372.4387)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3611).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a13103220.id, scan_nr: 3611, value_jy: 2.7457, error_jy: 0.0806, elevation: 32.8, mjd: 61371.558)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3621).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a14223223.id, scan_nr: 3621, value_jy: 0.3623, error_jy: 0.0141, elevation: 34.9, mjd: 61371.5986)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3622).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a14223223.id, scan_nr: 3622, value_jy: 0.4678, error_jy: 0.0190, elevation: 34.0, mjd: 61371.6024)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3634).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a17281215.id, scan_nr: 3634, value_jy: 0.8167, error_jy: 0.0254, elevation: 36.0, mjd: 61371.6559)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3635).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a17281215.id, scan_nr: 3635, value_jy: 0.7174, error_jy: 0.0224, elevation: 35.2, mjd: 61371.6597)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3641).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a17510938.id, scan_nr: 3641, value_jy: 2.5272, error_jy: 0.0741, elevation: 31.3, mjd: 61371.6848)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3642).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a17510938.id, scan_nr: 3642, value_jy: 2.5976, error_jy: 0.0762, elevation: 30.5, mjd: 61371.6886)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3595).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a3C286.id, scan_nr: 3595, value_jy: 1.6575, error_jy: 0.0490, elevation: 49.5, mjd: 61371.4935)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3817).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a3C286.id, scan_nr: 3817, value_jy: 1.5746, error_jy: 0.0467, elevation: 68.6, mjd: 61372.3315)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3818).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @a3C286.id, scan_nr: 3818, value_jy: 1.5896, error_jy: 0.0473, elevation: 68.9, mjd: 61372.3356)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3675).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @aNGC7027.id, scan_nr: 3675, value_jy: 4.8088, error_jy: 0.1393, elevation: 58.1, mjd: 61371.8037)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3676).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @aNGC7027.id, scan_nr: 3676, value_jy: 5.0816, error_jy: 0.1473, elevation: 57.3, mjd: 61371.8073)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3747).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @aW3OH.id, scan_nr: 3747, value_jy: 3.4896, error_jy: 0.1015, elevation: 54.3, mjd: 61372.0773)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, scan_nr: 3748).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a41_25.id, source_id: @aW3OH.id, scan_nr: 3748, value_jy: 3.4507, error_jy: 0.1004, elevation: 53.7, mjd: 61372.0807)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3689).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a02111051.id, scan_nr: 3689, value_jy: 1.9321, error_jy: 0.0918, elevation: 49.9, mjd: 61371.8642)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3690).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a02111051.id, scan_nr: 3690, value_jy: 2.0427, error_jy: 0.0970, elevation: 50.1, mjd: 61371.8684)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3713).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a02213556.id, scan_nr: 3713, value_jy: 0.5939, error_jy: 0.0315, elevation: 67.5, mjd: 61371.9618)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3714).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a02213556.id, scan_nr: 3714, value_jy: 0.5817, error_jy: 0.0293, elevation: 66.7, mjd: 61371.9659)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3776).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a05021338.id, scan_nr: 3776, value_jy: 0.3722, error_jy: 0.0219, elevation: 26.7, mjd: 61372.1857)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3726).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a05090541.id, scan_nr: 3726, value_jy: 0.9894, error_jy: 0.0480, elevation: 45.2, mjd: 61372.0177)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3727).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a05090541.id, scan_nr: 3727, value_jy: 0.9596, error_jy: 0.0466, elevation: 45.1, mjd: 61372.0215)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3787).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a08250309.id, scan_nr: 3787, value_jy: 1.2725, error_jy: 0.0619, elevation: 36.5, mjd: 61372.2291)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3788).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a08250309.id, scan_nr: 3788, value_jy: 1.4523, error_jy: 0.0705, elevation: 35.9, mjd: 61372.2329)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3794).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a08310429.id, scan_nr: 3794, value_jy: 1.3086, error_jy: 0.0635, elevation: 33.8, mjd: 61372.2581)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3795).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a08310429.id, scan_nr: 3795, value_jy: 1.2000, error_jy: 0.0587, elevation: 33.2, mjd: 61372.2617)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3824).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a11043812.id, scan_nr: 3824, value_jy: 0.3076, error_jy: 0.0186, elevation: 60.3, mjd: 61372.3637)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3601).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a11592914.id, scan_nr: 3601, value_jy: 1.7866, error_jy: 0.0874, elevation: 28.6, mjd: 61371.5182)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3602).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a11592914.id, scan_nr: 3602, value_jy: 1.6357, error_jy: 0.0801, elevation: 27.8, mjd: 61371.5218)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3842).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a12242122.id, scan_nr: 3842, value_jy: 0.4606, error_jy: 0.0251, elevation: 45.0, mjd: 61372.4349)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3843).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a12242122.id, scan_nr: 3843, value_jy: 0.3941, error_jy: 0.0224, elevation: 44.2, mjd: 61372.4385)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3611).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a13103220.id, scan_nr: 3611, value_jy: 2.5078, error_jy: 0.1221, elevation: 32.8, mjd: 61371.558)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3621).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a14223223.id, scan_nr: 3621, value_jy: 0.3274, error_jy: 0.0216, elevation: 34.9, mjd: 61371.5986)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3622).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a14223223.id, scan_nr: 3622, value_jy: 0.3775, error_jy: 0.0230, elevation: 34.0, mjd: 61371.6022)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3634).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a17281215.id, scan_nr: 3634, value_jy: 0.7804, error_jy: 0.0397, elevation: 36.0, mjd: 61371.6559)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3635).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a17281215.id, scan_nr: 3635, value_jy: 0.6668, error_jy: 0.0340, elevation: 35.2, mjd: 61371.6597)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3641).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a17510938.id, scan_nr: 3641, value_jy: 2.2116, error_jy: 0.1073, elevation: 31.3, mjd: 61371.6848)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3642).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a17510938.id, scan_nr: 3642, value_jy: 2.3722, error_jy: 0.1151, elevation: 30.5, mjd: 61371.6886)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3595).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a3C286.id, scan_nr: 3595, value_jy: 1.6314, error_jy: 0.0799, elevation: 49.5, mjd: 61371.4935)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3817).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a3C286.id, scan_nr: 3817, value_jy: 1.4693, error_jy: 0.0712, elevation: 68.6, mjd: 61372.3315)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3818).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @a3C286.id, scan_nr: 3818, value_jy: 1.5555, error_jy: 0.0753, elevation: 68.9, mjd: 61372.3356)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3675).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @aNGC7027.id, scan_nr: 3675, value_jy: 4.7006, error_jy: 0.2238, elevation: 58.1, mjd: 61371.8037)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3676).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @aNGC7027.id, scan_nr: 3676, value_jy: 4.9907, error_jy: 0.2377, elevation: 57.3, mjd: 61371.8073)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3747).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @aW3OH.id, scan_nr: 3747, value_jy: 3.4861, error_jy: 0.1653, elevation: 54.3, mjd: 61372.0773)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, scan_nr: 3748).first
+Result.create(observation_id: @obs.id, epoch_id: @a2026_11_27.id, frequency_id: @a43_75.id, source_id: @aW3OH.id, scan_nr: 3748, value_jy: 3.4836, error_jy: 0.1653, elevation: 53.7, mjd: 61372.0807)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3758).first_or_create
+Result.create(observation_id: @obs.id, elevation: 42.9,source_id: @a02574338.id ,scan_nr: 3758, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 0.2366,error_jy: 0.0025,mjd: 61372.1183,pol_flux: 0.0079,pol_flux_err: 0.0041, pol_frac: 3.334, pol_frac_err: 1.733,evpa: 100.03, evpa_err: 20.67)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3759).first_or_create
+Result.create(observation_id: @obs.id, elevation: 42.5,source_id: @a02574338.id ,scan_nr: 3759, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 0.2346,error_jy: 0.0025,mjd: 61372.1207,pol_flux: 0.0114,pol_flux_err: 0.0032, pol_frac: 4.874, pol_frac_err: 1.382,evpa: 107.96, evpa_err: 9.36)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3760).first_or_create
+Result.create(observation_id: @obs.id, elevation: 41.6,source_id: @a02574338.id ,scan_nr: 3760, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 0.2189,error_jy: 0.0023,mjd: 61372.1245,pol_flux: 0.0016,pol_flux_err: 0.0041, pol_frac: 0.719, pol_frac_err: 1.858,evpa: 145.25, evpa_err: 54.21)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3699).first_or_create
+Result.create(observation_id: @obs.id, elevation: 9.6,source_id: @a03242918.id ,scan_nr: 3699, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 0.3501,error_jy: 0.0038,mjd: 61371.9058,pol_flux: 0.0158,pol_flux_err: 0.0098, pol_frac: 4.522, pol_frac_err: 2.792,evpa: 124.24, evpa_err: 13.67)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3700).first_or_create
+Result.create(observation_id: @obs.id, elevation: 9.7,source_id: @a03242918.id ,scan_nr: 3700, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 0.3193,error_jy: 0.0034,mjd: 61371.9081,pol_flux: 0.0134,pol_flux_err: 0.0075, pol_frac: 4.199, pol_frac_err: 2.356,evpa: 46.31, evpa_err: 10.71)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3701).first_or_create
+Result.create(observation_id: @obs.id, elevation: 9.8,source_id: @a03242918.id ,scan_nr: 3701, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 0.3154,error_jy: 0.0034,mjd: 61371.9121,pol_flux: 0.0186,pol_flux_err: 0.0069, pol_frac: 5.905, pol_frac_err: 2.184,evpa: 53.60, evpa_err: 8.02)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3767).first_or_create
+Result.create(observation_id: @obs.id, elevation: 34.2,source_id: @a05021338.id ,scan_nr: 3767, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 0.5447,error_jy: 0.0058,mjd: 61372.151,pol_flux: 0.0069,pol_flux_err: 0.0058, pol_frac: 1.266, pol_frac_err: 1.071,evpa: 57.24, evpa_err: 18.87)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3768).first_or_create
+Result.create(observation_id: @obs.id, elevation: 33.8,source_id: @a05021338.id ,scan_nr: 3768, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 0.5327,error_jy: 0.0057,mjd: 61372.1534,pol_flux: 0.0141,pol_flux_err: 0.0033, pol_frac: 2.656, pol_frac_err: 0.611,evpa: 77.27, evpa_err: 8.41)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3769).first_or_create
+Result.create(observation_id: @obs.id, elevation: 32.9,source_id: @a05021338.id ,scan_nr: 3769, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 0.5371,error_jy: 0.0058,mjd: 61372.1572,pol_flux: 0.0078,pol_flux_err: 0.0042, pol_frac: 1.453, pol_frac_err: 0.774,evpa: 63.65, evpa_err: 13.77)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3796).first_or_create
+Result.create(observation_id: @obs.id, elevation: 48.5,source_id: @a08542006.id ,scan_nr: 3796, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 4.1855,error_jy: 0.0448,mjd: 61372.2665,pol_flux: 0.0241,pol_flux_err: 0.0041, pol_frac: 0.575, pol_frac_err: 0.098,evpa: 84.43, evpa_err: 7.71)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3797).first_or_create
+Result.create(observation_id: @obs.id, elevation: 48.1,source_id: @a08542006.id ,scan_nr: 3797, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 4.1659,error_jy: 0.0446,mjd: 61372.269,pol_flux: 0.0331,pol_flux_err: 0.0030, pol_frac: 0.796, pol_frac_err: 0.072,evpa: 81.59, evpa_err: 3.91)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3679).first_or_create
+Result.create(observation_id: @obs.id, elevation: 45.5,source_id: @a21252442.id ,scan_nr: 3679, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 0.1629,error_jy: 0.0017,mjd: 61371.8224,pol_flux: 0.0005,pol_flux_err: 0.0030, pol_frac: 0.298, pol_frac_err: 1.831,evpa: 79.52, evpa_err: 99.99)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3680).first_or_create
+Result.create(observation_id: @obs.id, elevation: 44.6,source_id: @a21252442.id ,scan_nr: 3680, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 0.1503,error_jy: 0.0016,mjd: 61371.8263,pol_flux: 0.0080,pol_flux_err: 0.0033, pol_frac: 5.337, pol_frac_err: 2.188,evpa: 99.24, evpa_err: 15.99)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3777).first_or_create
+Result.create(observation_id: @obs.id, elevation: 30.8,source_id: @a3C138.id ,scan_nr: 3777, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 4.2503,error_jy: 0.0455,mjd: 61372.1901,pol_flux: 0.1416,pol_flux_err: 0.0060, pol_frac: 3.332, pol_frac_err: 0.145,evpa: -21.41, evpa_err: 1.25)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3778).first_or_create
+Result.create(observation_id: @obs.id, elevation: 30.3,source_id: @a3C138.id ,scan_nr: 3778, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 4.2252,error_jy: 0.0452,mjd: 61372.1924,pol_flux: 0.1421,pol_flux_err: 0.0042, pol_frac: 3.364, pol_frac_err: 0.105,evpa: -20.48, evpa_err: 0.90)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3573).first_or_create
+Result.create(observation_id: @obs.id, elevation: 61.6,source_id: @a3C286.id ,scan_nr: 3573, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 6.0540,error_jy: 0.0642,mjd: 61371.4358,pol_flux: 0.7173,pol_flux_err: 0.0059, pol_frac: 11.849, pol_frac_err: 0.159,evpa: 32.07, evpa_err: 0.23)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3574).first_or_create
+Result.create(observation_id: @obs.id, elevation: 61.2,source_id: @a3C286.id ,scan_nr: 3574, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 6.1022,error_jy: 0.0647,mjd: 61371.4378,pol_flux: 0.7174,pol_flux_err: 0.0060, pol_frac: 11.757, pol_frac_err: 0.159,evpa: 32.82, evpa_err: 0.23)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3575).first_or_create
+Result.create(observation_id: @obs.id, elevation: 60.8,source_id: @a3C286.id ,scan_nr: 3575, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 6.1180,error_jy: 0.0649,mjd: 61371.44,pol_flux: 0.7175,pol_flux_err: 0.0057, pol_frac: 11.728, pol_frac_err: 0.155,evpa: 32.89, evpa_err: 0.22)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3577).first_or_create
+Result.create(observation_id: @obs.id, elevation: 60.0,source_id: @a3C286.id ,scan_nr: 3577, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 6.1308,error_jy: 0.0650,mjd: 61371.4442,pol_flux: 0.7105,pol_flux_err: 0.0062, pol_frac: 11.588, pol_frac_err: 0.160,evpa: 33.74, evpa_err: 0.23)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3578).first_or_create
+Result.create(observation_id: @obs.id, elevation: 59.5,source_id: @a3C286.id ,scan_nr: 3578, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 6.1252,error_jy: 0.0650,mjd: 61371.4465,pol_flux: 0.7123,pol_flux_err: 0.0063, pol_frac: 11.629, pol_frac_err: 0.161,evpa: 33.83, evpa_err: 0.23)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3800).first_or_create
+Result.create(observation_id: @obs.id, elevation: 61.5,source_id: @a3C286.id ,scan_nr: 3800, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 6.1236,error_jy: 0.0656,mjd: 61372.2835,pol_flux: 0.7107,pol_flux_err: 0.0070, pol_frac: 11.606, pol_frac_err: 0.169,evpa: 32.83, evpa_err: 0.23)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3801).first_or_create
+Result.create(observation_id: @obs.id, elevation: 61.9,source_id: @a3C286.id ,scan_nr: 3801, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 6.1828,error_jy: 0.0662,mjd: 61372.2856,pol_flux: 0.7167,pol_flux_err: 0.0074, pol_frac: 11.592, pol_frac_err: 0.172,evpa: 32.76, evpa_err: 0.23)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3802).first_or_create
+Result.create(observation_id: @obs.id, elevation: 62.3,source_id: @a3C286.id ,scan_nr: 3802, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 6.1763,error_jy: 0.0661,mjd: 61372.2876,pol_flux: 0.7235,pol_flux_err: 0.0072, pol_frac: 11.715, pol_frac_err: 0.171,evpa: 33.14, evpa_err: 0.22)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3658).first_or_create
+Result.create(observation_id: @obs.id, elevation: 68.4,source_id: @aNGC7027.id ,scan_nr: 3658, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 5.6080,error_jy: 0.0597,mjd: 61371.7582,pol_flux: 0.0024,pol_flux_err: 0.0057, pol_frac: 0.043, pol_frac_err: 0.101,evpa: 41.90, evpa_err: 45.74)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3659).first_or_create
+Result.create(observation_id: @obs.id, elevation: 67.9,source_id: @aNGC7027.id ,scan_nr: 3659, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 5.6448,error_jy: 0.0601,mjd: 61371.7602,pol_flux: 0.0063,pol_flux_err: 0.0046, pol_frac: 0.111, pol_frac_err: 0.082,evpa: 18.39, evpa_err: 23.93)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3661).first_or_create
+Result.create(observation_id: @obs.id, elevation: 67.0,source_id: @aNGC7027.id ,scan_nr: 3661, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 5.6926,error_jy: 0.0606,mjd: 61371.7643,pol_flux: 0.0281,pol_flux_err: 0.0049, pol_frac: 0.493, pol_frac_err: 0.086,evpa: 109.44, evpa_err: 5.45)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3662).first_or_create
+Result.create(observation_id: @obs.id, elevation: 66.5,source_id: @aNGC7027.id ,scan_nr: 3662, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 5.7035,error_jy: 0.0607,mjd: 61371.7664,pol_flux: 0.0235,pol_flux_err: 0.0048, pol_frac: 0.412, pol_frac_err: 0.083,evpa: 110.43, evpa_err: 6.14)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3728).first_or_create
+Result.create(observation_id: @obs.id, elevation: 62.3,source_id: @aW3OH.id ,scan_nr: 3728, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 0.8521,error_jy: 0.0091,mjd: 61372.0294,pol_flux: 0.0061,pol_flux_err: 0.0052, pol_frac: 0.713, pol_frac_err: 0.613,evpa: 132.25, evpa_err: 16.36)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3729).first_or_create
+Result.create(observation_id: @obs.id, elevation: 62.0,source_id: @aW3OH.id ,scan_nr: 3729, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 0.8251,error_jy: 0.0088,mjd: 61372.0313,pol_flux: 0.0224,pol_flux_err: 0.0054, pol_frac: 2.717, pol_frac_err: 0.657,evpa: 135.80, evpa_err: 3.97)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3731).first_or_create
+Result.create(observation_id: @obs.id, elevation: 61.3,source_id: @aW3OH.id ,scan_nr: 3731, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 0.8286,error_jy: 0.0089,mjd: 61372.0353,pol_flux: 0.0242,pol_flux_err: 0.0054, pol_frac: 2.922, pol_frac_err: 0.652,evpa: 136.64, evpa_err: 4.09)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a6_3.id, scan_nr: 3732).first_or_create
+Result.create(observation_id: @obs.id, elevation: 61.0,source_id: @aW3OH.id ,scan_nr: 3732, epoch_id: @a2026_11_27.id ,frequency_id: @a6_3.id,value_jy: 0.8368,error_jy: 0.0090,mjd: 61372.0373,pol_flux: 0.0273,pol_flux_err: 0.0054, pol_frac: 3.262, pol_frac_err: 0.645,evpa: 135.32, evpa_err: 3.26)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3749).first_or_create
+Result.create(observation_id: @obs.id, elevation: 47.6,source_id: @a02145144.id ,scan_nr: 3749, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.1613,error_jy: 0.0026,mjd: 61372.0853,pol_flux: 0.0022,pol_flux_err: 0.0017, pol_frac: 1.385, pol_frac_err: 1.069,evpa: 3.52, evpa_err: 21.26)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3751).first_or_create
+Result.create(observation_id: @obs.id, elevation: 46.5,source_id: @a02145144.id ,scan_nr: 3751, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.1629,error_jy: 0.0026,mjd: 61372.0917,pol_flux: 0.0016,pol_flux_err: 0.0010, pol_frac: 0.974, pol_frac_err: 0.604,evpa: 4.98, evpa_err: 17.24)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3752).first_or_create
+Result.create(observation_id: @obs.id, elevation: 45.7,source_id: @a02145144.id ,scan_nr: 3752, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.1675,error_jy: 0.0027,mjd: 61372.0955,pol_flux: 0.0029,pol_flux_err: 0.0012, pol_frac: 1.734, pol_frac_err: 0.720,evpa: 45.96, evpa_err: 12.63)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3753).first_or_create
+Result.create(observation_id: @obs.id, elevation: 45.0,source_id: @a02145144.id ,scan_nr: 3753, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.1554,error_jy: 0.0025,mjd: 61372.0995,pol_flux: 0.0015,pol_flux_err: 0.0014, pol_frac: 0.978, pol_frac_err: 0.913,evpa: 4.41, evpa_err: 18.24)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3693).first_or_create
+Result.create(observation_id: @obs.id, elevation: 41.2,source_id: @a02170144.id ,scan_nr: 3693, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 1.7178,error_jy: 0.0272,mjd: 61371.8798,pol_flux: 0.1025,pol_flux_err: 0.0012, pol_frac: 5.965, pol_frac_err: 0.117,evpa: 1.71, evpa_err: 0.29)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3761).first_or_create
+Result.create(observation_id: @obs.id, elevation: 40.6,source_id: @a02574338.id ,scan_nr: 3761, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.1695,error_jy: 0.0027,mjd: 61372.1291,pol_flux: 0.0046,pol_flux_err: 0.0015, pol_frac: 2.717, pol_frac_err: 0.859,evpa: -39.01, evpa_err: 8.90)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3762).first_or_create
+Result.create(observation_id: @obs.id, elevation: 40.2,source_id: @a02574338.id ,scan_nr: 3762, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.1724,error_jy: 0.0028,mjd: 61372.1315,pol_flux: 0.0050,pol_flux_err: 0.0010, pol_frac: 2.882, pol_frac_err: 0.585,evpa: 138.59, evpa_err: 5.96)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3763).first_or_create
+Result.create(observation_id: @obs.id, elevation: 39.4,source_id: @a02574338.id ,scan_nr: 3763, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.1701,error_jy: 0.0027,mjd: 61372.1352,pol_flux: 0.0048,pol_flux_err: 0.0011, pol_frac: 2.850, pol_frac_err: 0.622,evpa: 138.67, evpa_err: 6.40)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3715).first_or_create
+Result.create(observation_id: @obs.id, elevation: 77.0,source_id: @a03164119.id ,scan_nr: 3715, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.1251,error_jy: 0.0020,mjd: 61371.971,pol_flux: 0.0027,pol_flux_err: 0.0013, pol_frac: 2.165, pol_frac_err: 1.008,evpa: 128.95, evpa_err: 14.54)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3716).first_or_create
+Result.create(observation_id: @obs.id, elevation: 76.6,source_id: @a03164119.id ,scan_nr: 3716, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.1347,error_jy: 0.0021,mjd: 61371.9737,pol_flux: 0.0030,pol_flux_err: 0.0010, pol_frac: 2.210, pol_frac_err: 0.709,evpa: 137.06, evpa_err: 9.48)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3717).first_or_create
+Result.create(observation_id: @obs.id, elevation: 75.8,source_id: @a03164119.id ,scan_nr: 3717, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.1382,error_jy: 0.0022,mjd: 61371.9781,pol_flux: 0.0026,pol_flux_err: 0.0009, pol_frac: 1.865, pol_frac_err: 0.655,evpa: 133.82, evpa_err: 10.95)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3702).first_or_create
+Result.create(observation_id: @obs.id, elevation: 10.0,source_id: @a03242918.id ,scan_nr: 3702, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.5145,error_jy: 0.0082,mjd: 61371.9167,pol_flux: 0.0051,pol_flux_err: 0.0034, pol_frac: 0.998, pol_frac_err: 0.664,evpa: 46.67, evpa_err: 18.15)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3703).first_or_create
+Result.create(observation_id: @obs.id, elevation: 10.0,source_id: @a03242918.id ,scan_nr: 3703, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.4228,error_jy: 0.0067,mjd: 61371.9189,pol_flux: 0.0058,pol_flux_err: 0.0019, pol_frac: 1.373, pol_frac_err: 0.451,evpa: 40.70, evpa_err: 9.00)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3704).first_or_create
+Result.create(observation_id: @obs.id, elevation: 10.1,source_id: @a03242918.id ,scan_nr: 3704, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.4811,error_jy: 0.0076,mjd: 61371.9228,pol_flux: 0.0055,pol_flux_err: 0.0018, pol_frac: 1.143, pol_frac_err: 0.376,evpa: 37.78, evpa_err: 9.25)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3826).first_or_create
+Result.create(observation_id: @obs.id, elevation: 50.2,source_id: @a11451936.id ,scan_nr: 3826, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.5409,error_jy: 0.0086,mjd: 61372.3727,pol_flux: 0.0245,pol_flux_err: 0.0014, pol_frac: 4.526, pol_frac_err: 0.270,evpa: 123.52, evpa_err: 1.67)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3827).first_or_create
+Result.create(observation_id: @obs.id, elevation: 49.8,source_id: @a11451936.id ,scan_nr: 3827, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.5242,error_jy: 0.0084,mjd: 61372.3751,pol_flux: 0.0239,pol_flux_err: 0.0010, pol_frac: 4.557, pol_frac_err: 0.206,evpa: 123.47, evpa_err: 1.24)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3828).first_or_create
+Result.create(observation_id: @obs.id, elevation: 49.1,source_id: @a11451936.id ,scan_nr: 3828, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.5231,error_jy: 0.0084,mjd: 61372.3791,pol_flux: 0.0252,pol_flux_err: 0.0010, pol_frac: 4.824, pol_frac_err: 0.207,evpa: 125.68, evpa_err: 1.12)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3603).first_or_create
+Result.create(observation_id: @obs.id, elevation: 39.8,source_id: @a13103220.id ,scan_nr: 3603, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 3.6234,error_jy: 0.0578,mjd: 61371.5267,pol_flux: 0.1099,pol_flux_err: 0.0015, pol_frac: 3.033, pol_frac_err: 0.065,evpa: 113.54, evpa_err: 0.40)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3604).first_or_create
+Result.create(observation_id: @obs.id, elevation: 39.4,source_id: @a13103220.id ,scan_nr: 3604, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 3.6694,error_jy: 0.0585,mjd: 61371.5291,pol_flux: 0.1101,pol_flux_err: 0.0012, pol_frac: 3.002, pol_frac_err: 0.058,evpa: 114.30, evpa_err: 0.31)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3605).first_or_create
+Result.create(observation_id: @obs.id, elevation: 38.4,source_id: @a13103220.id ,scan_nr: 3605, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 3.7071,error_jy: 0.0591,mjd: 61371.5333,pol_flux: 0.1114,pol_flux_err: 0.0038, pol_frac: 3.006, pol_frac_err: 0.113,evpa: 113.38, evpa_err: 0.97)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3613).first_or_create
+Result.create(observation_id: @obs.id, elevation: 42.1,source_id: @a14223223.id ,scan_nr: 3613, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.4471,error_jy: 0.0072,mjd: 61371.5666,pol_flux: 0.0137,pol_flux_err: 0.0015, pol_frac: 3.070, pol_frac_err: 0.340,evpa: 72.04, evpa_err: 3.09)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3614).first_or_create
+Result.create(observation_id: @obs.id, elevation: 41.7,source_id: @a14223223.id ,scan_nr: 3614, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.4568,error_jy: 0.0073,mjd: 61371.569,pol_flux: 0.0139,pol_flux_err: 0.0010, pol_frac: 3.034, pol_frac_err: 0.226,evpa: 72.22, evpa_err: 2.13)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3615).first_or_create
+Result.create(observation_id: @obs.id, elevation: 40.8,source_id: @a14223223.id ,scan_nr: 3615, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.4586,error_jy: 0.0073,mjd: 61371.5727,pol_flux: 0.0131,pol_flux_err: 0.0010, pol_frac: 2.850, pol_frac_err: 0.231,evpa: 72.99, evpa_err: 2.30)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3624).first_or_create
+Result.create(observation_id: @obs.id, elevation: 43.6,source_id: @a17251152.id ,scan_nr: 3624, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.0820,error_jy: 0.0013,mjd: 61371.6107,pol_flux: 0.0021,pol_flux_err: 0.0011, pol_frac: 2.552, pol_frac_err: 1.381,evpa: 95.68, evpa_err: 15.14)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3625).first_or_create
+Result.create(observation_id: @obs.id, elevation: 43.0,source_id: @a17251152.id ,scan_nr: 3625, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.0854,error_jy: 0.0014,mjd: 61371.6146,pol_flux: 0.0014,pol_flux_err: 0.0010, pol_frac: 1.629, pol_frac_err: 1.212,evpa: 90.28, evpa_err: 21.71)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3626).first_or_create
+Result.create(observation_id: @obs.id, elevation: 42.8,source_id: @a17281215.id ,scan_nr: 3626, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.8263,error_jy: 0.0132,mjd: 61371.6196,pol_flux: 0.0295,pol_flux_err: 0.0014, pol_frac: 3.569, pol_frac_err: 0.177,evpa: -5.54, evpa_err: 1.46)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3627).first_or_create
+Result.create(observation_id: @obs.id, elevation: 42.4,source_id: @a17281215.id ,scan_nr: 3627, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.8442,error_jy: 0.0135,mjd: 61371.622,pol_flux: 0.0292,pol_flux_err: 0.0010, pol_frac: 3.461, pol_frac_err: 0.134,evpa: -6.25, evpa_err: 0.94)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3628).first_or_create
+Result.create(observation_id: @obs.id, elevation: 41.8,source_id: @a17281215.id ,scan_nr: 3628, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.8352,error_jy: 0.0133,mjd: 61371.6258,pol_flux: 0.0291,pol_flux_err: 0.0011, pol_frac: 3.487, pol_frac_err: 0.141,evpa: -6.67, evpa_err: 1.04)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3655).first_or_create
+Result.create(observation_id: @obs.id, elevation: 42.2,source_id: @a17285013.id ,scan_nr: 3655, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.1332,error_jy: 0.0021,mjd: 61371.744,pol_flux: 0.0026,pol_flux_err: 0.0011, pol_frac: 1.985, pol_frac_err: 0.823,evpa: 34.48, evpa_err: 11.31)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3643).first_or_create
+Result.create(observation_id: @obs.id, elevation: 36.0,source_id: @a17431935.id ,scan_nr: 3643, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.2071,error_jy: 0.0033,mjd: 61371.6932,pol_flux: 0.0016,pol_flux_err: 0.0021, pol_frac: 0.789, pol_frac_err: 1.013,evpa: 77.17, evpa_err: 35.60)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3644).first_or_create
+Result.create(observation_id: @obs.id, elevation: 35.6,source_id: @a17431935.id ,scan_nr: 3644, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.1936,error_jy: 0.0031,mjd: 61371.6957,pol_flux: 0.0009,pol_flux_err: 0.0010, pol_frac: 0.484, pol_frac_err: 0.542,evpa: 77.05, evpa_err: 33.38)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3645).first_or_create
+Result.create(observation_id: @obs.id, elevation: 34.7,source_id: @a17431935.id ,scan_nr: 3645, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.1846,error_jy: 0.0029,mjd: 61371.6995,pol_flux: 0.0010,pol_flux_err: 0.0011, pol_frac: 0.554, pol_frac_err: 0.608,evpa: 71.47, evpa_err: 31.25)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3648).first_or_create
+Result.create(observation_id: @obs.id, elevation: 44.7,source_id: @a18133144.id ,scan_nr: 3648, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.0839,error_jy: 0.0013,mjd: 61371.7141,pol_flux: 0.0031,pol_flux_err: 0.0010, pol_frac: 3.754, pol_frac_err: 1.196,evpa: 75.36, evpa_err: 9.44)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3649).first_or_create
+Result.create(observation_id: @obs.id, elevation: 43.8,source_id: @a18133144.id ,scan_nr: 3649, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.0911,error_jy: 0.0015,mjd: 61371.7177,pol_flux: 0.0040,pol_flux_err: 0.0011, pol_frac: 4.387, pol_frac_err: 1.187,evpa: 79.04, evpa_err: 7.59)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3650).first_or_create
+Result.create(observation_id: @obs.id, elevation: 43.0,source_id: @a18133144.id ,scan_nr: 3650, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.0829,error_jy: 0.0013,mjd: 61371.7217,pol_flux: 0.0040,pol_flux_err: 0.0011, pol_frac: 4.873, pol_frac_err: 1.372,evpa: 79.89, evpa_err: 8.17)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3651).first_or_create
+Result.create(observation_id: @obs.id, elevation: 42.0,source_id: @a18133144.id ,scan_nr: 3651, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 0.0991,error_jy: 0.0016,mjd: 61371.7257,pol_flux: 0.0029,pol_flux_err: 0.0011, pol_frac: 2.947, pol_frac_err: 1.150,evpa: 75.23, evpa_err: 11.28)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3579).first_or_create
+Result.create(observation_id: @obs.id, elevation: 58.8,source_id: @a3C286.id ,scan_nr: 3579, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 3.4025,error_jy: 0.0543,mjd: 61371.4499,pol_flux: 0.4101,pol_flux_err: 0.0018, pol_frac: 12.052, pol_frac_err: 0.200,evpa: 33.99, evpa_err: 0.20)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3580).first_or_create
+Result.create(observation_id: @obs.id, elevation: 58.4,source_id: @a3C286.id ,scan_nr: 3580, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 3.4341,error_jy: 0.0548,mjd: 61371.4519,pol_flux: 0.4134,pol_flux_err: 0.0019, pol_frac: 12.038, pol_frac_err: 0.200,evpa: 33.95, evpa_err: 0.19)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3582).first_or_create
+Result.create(observation_id: @obs.id, elevation: 57.6,source_id: @a3C286.id ,scan_nr: 3582, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 3.6206,error_jy: 0.0578,mjd: 61371.4557,pol_flux: 0.4370,pol_flux_err: 0.0019, pol_frac: 12.070, pol_frac_err: 0.199,evpa: 34.10, evpa_err: 0.18)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3583).first_or_create
+Result.create(observation_id: @obs.id, elevation: 57.2,source_id: @a3C286.id ,scan_nr: 3583, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 3.6403,error_jy: 0.0581,mjd: 61371.4577,pol_flux: 0.4391,pol_flux_err: 0.0022, pol_frac: 12.061, pol_frac_err: 0.202,evpa: 33.95, evpa_err: 0.20)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3803).first_or_create
+Result.create(observation_id: @obs.id, elevation: 62.9,source_id: @a3C286.id ,scan_nr: 3803, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 3.6515,error_jy: 0.0583,mjd: 61372.2909,pol_flux: 0.4264,pol_flux_err: 0.0024, pol_frac: 11.678, pol_frac_err: 0.198,evpa: 33.89, evpa_err: 0.17)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3805).first_or_create
+Result.create(observation_id: @obs.id, elevation: 63.6,source_id: @a3C286.id ,scan_nr: 3805, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 3.5877,error_jy: 0.0573,mjd: 61372.2948,pol_flux: 0.4207,pol_flux_err: 0.0026, pol_frac: 11.727, pol_frac_err: 0.200,evpa: 34.01, evpa_err: 0.17)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3806).first_or_create
+Result.create(observation_id: @obs.id, elevation: 63.9,source_id: @a3C286.id ,scan_nr: 3806, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 3.6212,error_jy: 0.0578,mjd: 61372.2969,pol_flux: 0.4224,pol_flux_err: 0.0023, pol_frac: 11.664, pol_frac_err: 0.197,evpa: 34.07, evpa_err: 0.15)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3663).first_or_create
+Result.create(observation_id: @obs.id, elevation: 65.8,source_id: @aNGC7027.id ,scan_nr: 3663, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 5.4451,error_jy: 0.0865,mjd: 61371.7696,pol_flux: 0.0028,pol_flux_err: 0.0014, pol_frac: 0.051, pol_frac_err: 0.026,evpa: 138.01, evpa_err: 14.64)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3665).first_or_create
+Result.create(observation_id: @obs.id, elevation: 64.9,source_id: @aNGC7027.id ,scan_nr: 3665, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 5.7386,error_jy: 0.0912,mjd: 61371.7736,pol_flux: 0.0015,pol_flux_err: 0.0014, pol_frac: 0.026, pol_frac_err: 0.024,evpa: 31.97, evpa_err: 26.84)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3666).first_or_create
+Result.create(observation_id: @obs.id, elevation: 64.4,source_id: @aNGC7027.id ,scan_nr: 3666, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 5.7339,error_jy: 0.0911,mjd: 61371.7756,pol_flux: 0.0023,pol_flux_err: 0.0015, pol_frac: 0.040, pol_frac_err: 0.026,evpa: -10.74, evpa_err: 18.40)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3733).first_or_create
+Result.create(observation_id: @obs.id, elevation: 60.4,source_id: @aW3OH.id ,scan_nr: 3733, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 2.3761,error_jy: 0.0378,mjd: 61372.0404,pol_flux: 0.0023,pol_flux_err: 0.0014, pol_frac: 0.096, pol_frac_err: 0.058,evpa: 113.24, evpa_err: 17.23)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3734).first_or_create
+Result.create(observation_id: @obs.id, elevation: 60.1,source_id: @aW3OH.id ,scan_nr: 3734, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 2.3749,error_jy: 0.0377,mjd: 61372.0423,pol_flux: 0.0013,pol_flux_err: 0.0014, pol_frac: 0.056, pol_frac_err: 0.059,evpa: 120.36, evpa_err: 30.88)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3736).first_or_create
+Result.create(observation_id: @obs.id, elevation: 59.5,source_id: @aW3OH.id ,scan_nr: 3736, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 2.3932,error_jy: 0.0380,mjd: 61372.046,pol_flux: 0.0017,pol_flux_err: 0.0014, pol_frac: 0.073, pol_frac_err: 0.060,evpa: 101.25, evpa_err: 23.26)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a14_0.id, scan_nr: 3737).first_or_create
+Result.create(observation_id: @obs.id, elevation: 59.1,source_id: @aW3OH.id ,scan_nr: 3737, epoch_id: @a2026_11_27.id ,frequency_id: @a14_0.id,value_jy: 2.4035,error_jy: 0.0382,mjd: 61372.048,pol_flux: 0.0023,pol_flux_err: 0.0014, pol_frac: 0.096, pol_frac_err: 0.057,evpa: 92.70, evpa_err: 17.45)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3685).first_or_create
+Result.create(observation_id: @obs.id, elevation: 48.6,source_id: @a02111051.id ,scan_nr: 3685, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 2.1274,error_jy: 0.0865,mjd: 61371.8466,pol_flux: 0.1706,pol_flux_err: 0.0142, pol_frac: 8.020, pol_frac_err: 0.743,evpa: 123.17, evpa_err: 2.01)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3686).first_or_create
+Result.create(observation_id: @obs.id, elevation: 49.0,source_id: @a02111051.id ,scan_nr: 3686, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 2.0690,error_jy: 0.0841,mjd: 61371.8505,pol_flux: 0.1691,pol_flux_err: 0.0145, pol_frac: 8.173, pol_frac_err: 0.777,evpa: 123.65, evpa_err: 2.03)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3687).first_or_create
+Result.create(observation_id: @obs.id, elevation: 49.3,source_id: @a02111051.id ,scan_nr: 3687, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 2.2103,error_jy: 0.0899,mjd: 61371.8548,pol_flux: 0.1706,pol_flux_err: 0.0145, pol_frac: 7.717, pol_frac_err: 0.725,evpa: 123.73, evpa_err: 1.90)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3688).first_or_create
+Result.create(observation_id: @obs.id, elevation: 49.6,source_id: @a02111051.id ,scan_nr: 3688, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 2.0434,error_jy: 0.0831,mjd: 61371.8589,pol_flux: 0.1554,pol_flux_err: 0.0142, pol_frac: 7.603, pol_frac_err: 0.759,evpa: 124.19, evpa_err: 2.03)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3697).first_or_create
+Result.create(observation_id: @obs.id, elevation: 41.3,source_id: @a02170144.id ,scan_nr: 3697, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 1.8721,error_jy: 0.0763,mjd: 61371.8965,pol_flux: 0.0832,pol_flux_err: 0.0106, pol_frac: 4.442, pol_frac_err: 0.593,evpa: -7.20, evpa_err: 4.76)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3698).first_or_create
+Result.create(observation_id: @obs.id, elevation: 41.3,source_id: @a02170144.id ,scan_nr: 3698, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 1.7598,error_jy: 0.0717,mjd: 61371.9007,pol_flux: 0.0782,pol_flux_err: 0.0101, pol_frac: 4.442, pol_frac_err: 0.601,evpa: -3.21, evpa_err: 5.24)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3711).first_or_create
+Result.create(observation_id: @obs.id, elevation: 69.3,source_id: @a02213556.id ,scan_nr: 3711, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 0.6331,error_jy: 0.0260,mjd: 61371.9524,pol_flux: 0.0730,pol_flux_err: 0.0133, pol_frac: 11.525, pol_frac_err: 2.160,evpa: 62.79, evpa_err: 4.83)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3712).first_or_create
+Result.create(observation_id: @obs.id, elevation: 68.5,source_id: @a02213556.id ,scan_nr: 3712, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 0.6969,error_jy: 0.0285,mjd: 61371.9566,pol_flux: 0.0705,pol_flux_err: 0.0138, pol_frac: 10.120, pol_frac_err: 2.022,evpa: 62.46, evpa_err: 5.02)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3724).first_or_create
+Result.create(observation_id: @obs.id, elevation: 45.2,source_id: @a05090541.id ,scan_nr: 3724, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 1.1516,error_jy: 0.0472,mjd: 61372.0086,pol_flux: 0.0154,pol_flux_err: 0.0114, pol_frac: 1.335, pol_frac_err: 0.989,evpa: 7.30, evpa_err: 26.99)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3725).first_or_create
+Result.create(observation_id: @obs.id, elevation: 45.2,source_id: @a05090541.id ,scan_nr: 3725, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 1.1156,error_jy: 0.0457,mjd: 61372.0126,pol_flux: 0.0129,pol_flux_err: 0.0153, pol_frac: 1.157, pol_frac_err: 1.375,evpa: 42.65, evpa_err: 24.74)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3785).first_or_create
+Result.create(observation_id: @obs.id, elevation: 37.7,source_id: @a08250309.id ,scan_nr: 3785, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 1.6502,error_jy: 0.0682,mjd: 61372.2203,pol_flux: 0.0215,pol_flux_err: 0.0114, pol_frac: 1.305, pol_frac_err: 0.694,evpa: 76.76, evpa_err: 18.20)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3792).first_or_create
+Result.create(observation_id: @obs.id, elevation: 35.3,source_id: @a08310429.id ,scan_nr: 3792, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 1.3353,error_jy: 0.0552,mjd: 61372.2492,pol_flux: 0.0185,pol_flux_err: 0.0123, pol_frac: 1.383, pol_frac_err: 0.924,evpa: 84.93, evpa_err: 24.20)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3793).first_or_create
+Result.create(observation_id: @obs.id, elevation: 34.7,source_id: @a08310429.id ,scan_nr: 3793, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 1.8052,error_jy: 0.0746,mjd: 61372.2531,pol_flux: 0.0235,pol_flux_err: 0.0113, pol_frac: 1.304, pol_frac_err: 0.627,evpa: 96.63, evpa_err: 16.90)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3823).first_or_create
+Result.create(observation_id: @obs.id, elevation: 61.4,source_id: @a11043812.id ,scan_nr: 3823, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 0.3488,error_jy: 0.0145,mjd: 61372.3589,pol_flux: 0.0062,pol_flux_err: 0.0113, pol_frac: 1.788, pol_frac_err: 3.245,evpa: 113.29, evpa_err: 51.37)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3599).first_or_create
+Result.create(observation_id: @obs.id, elevation: 30.5,source_id: @a11592914.id ,scan_nr: 3599, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 2.3488,error_jy: 0.0945,mjd: 61371.5096,pol_flux: 0.0171,pol_flux_err: 0.0156, pol_frac: 0.726, pol_frac_err: 0.666,evpa: 41.22, evpa_err: 18.83)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3600).first_or_create
+Result.create(observation_id: @obs.id, elevation: 29.7,source_id: @a11592914.id ,scan_nr: 3600, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 2.4391,error_jy: 0.0981,mjd: 61371.5133,pol_flux: 0.0257,pol_flux_err: 0.0142, pol_frac: 1.056, pol_frac_err: 0.586,evpa: 30.43, evpa_err: 13.73)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3840).first_or_create
+Result.create(observation_id: @obs.id, elevation: 46.8,source_id: @a12242122.id ,scan_nr: 3840, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 0.5201,error_jy: 0.0216,mjd: 61372.426,pol_flux: 0.0094,pol_flux_err: 0.0108, pol_frac: 1.814, pol_frac_err: 2.073,evpa: 96.28, evpa_err: 43.12)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3841).first_or_create
+Result.create(observation_id: @obs.id, elevation: 46.0,source_id: @a12242122.id ,scan_nr: 3841, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 0.6692,error_jy: 0.0278,mjd: 61372.4294,pol_flux: 0.0104,pol_flux_err: 0.0134, pol_frac: 1.554, pol_frac_err: 2.006,evpa: 98.70, evpa_err: 46.01)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3609).first_or_create
+Result.create(observation_id: @obs.id, elevation: 34.7,source_id: @a13103220.id ,scan_nr: 3609, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 3.1010,error_jy: 0.1247,mjd: 61371.5494,pol_flux: 0.0794,pol_flux_err: 0.0133, pol_frac: 2.561, pol_frac_err: 0.442,evpa: 114.19, evpa_err: 4.64)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3619).first_or_create
+Result.create(observation_id: @obs.id, elevation: 37.1,source_id: @a14223223.id ,scan_nr: 3619, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 0.3369,error_jy: 0.0137,mjd: 61371.5888,pol_flux: 0.0206,pol_flux_err: 0.0111, pol_frac: 6.110, pol_frac_err: 3.314,evpa: 87.67, evpa_err: 19.95)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3632).first_or_create
+Result.create(observation_id: @obs.id, elevation: 38.0,source_id: @a17281215.id ,scan_nr: 3632, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 1.0333,error_jy: 0.0416,mjd: 61371.6461,pol_flux: 0.0603,pol_flux_err: 0.0116, pol_frac: 5.836, pol_frac_err: 1.144,evpa: -14.43, evpa_err: 6.21)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3633).first_or_create
+Result.create(observation_id: @obs.id, elevation: 37.0,source_id: @a17281215.id ,scan_nr: 3633, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 0.8858,error_jy: 0.0357,mjd: 61371.6509,pol_flux: 0.0609,pol_flux_err: 0.0111, pol_frac: 6.872, pol_frac_err: 1.281,evpa: -10.01, evpa_err: 6.57)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3639).first_or_create
+Result.create(observation_id: @obs.id, elevation: 33.1,source_id: @a17510938.id ,scan_nr: 3639, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 3.1414,error_jy: 0.1266,mjd: 61371.6761,pol_flux: 0.0528,pol_flux_err: 0.0132, pol_frac: 1.681, pol_frac_err: 0.427,evpa: 23.36, evpa_err: 7.08)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3640).first_or_create
+Result.create(observation_id: @obs.id, elevation: 32.3,source_id: @a17510938.id ,scan_nr: 3640, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 3.2196,error_jy: 0.1298,mjd: 61371.6798,pol_flux: 0.0681,pol_flux_err: 0.0123, pol_frac: 2.116, pol_frac_err: 0.392,evpa: 15.18, evpa_err: 5.85)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3589).first_or_create
+Result.create(observation_id: @obs.id, elevation: 53.8,source_id: @a3C286.id ,scan_nr: 3589, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 1.7176,error_jy: 0.0691,mjd: 61371.4738,pol_flux: 0.2189,pol_flux_err: 0.0190, pol_frac: 12.743, pol_frac_err: 1.219,evpa: 35.56, evpa_err: 2.08)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3590).first_or_create
+Result.create(observation_id: @obs.id, elevation: 53.4,source_id: @a3C286.id ,scan_nr: 3590, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 1.5755,error_jy: 0.0634,mjd: 61371.4762,pol_flux: 0.2141,pol_flux_err: 0.0138, pol_frac: 13.591, pol_frac_err: 1.032,evpa: 36.36, evpa_err: 1.52)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3592).first_or_create
+Result.create(observation_id: @obs.id, elevation: 52.2,source_id: @a3C286.id ,scan_nr: 3592, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 2.0905,error_jy: 0.0841,mjd: 61371.4815,pol_flux: 0.2438,pol_flux_err: 0.0140, pol_frac: 11.662, pol_frac_err: 0.819,evpa: 35.82, evpa_err: 1.32)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3593).first_or_create
+Result.create(observation_id: @obs.id, elevation: 51.4,source_id: @a3C286.id ,scan_nr: 3593, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 2.0320,error_jy: 0.0818,mjd: 61371.4851,pol_flux: 0.2428,pol_flux_err: 0.0140, pol_frac: 11.949, pol_frac_err: 0.842,evpa: 35.80, evpa_err: 1.33)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3813).first_or_create
+Result.create(observation_id: @obs.id, elevation: 66.9,source_id: @a3C286.id ,scan_nr: 3813, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 1.5343,error_jy: 0.0634,mjd: 61372.3163,pol_flux: 0.2078,pol_flux_err: 0.0137, pol_frac: 13.541, pol_frac_err: 1.053,evpa: 35.59, evpa_err: 1.48)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3815).first_or_create
+Result.create(observation_id: @obs.id, elevation: 67.6,source_id: @a3C286.id ,scan_nr: 3815, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 1.8210,error_jy: 0.0752,mjd: 61372.3222,pol_flux: 0.2394,pol_flux_err: 0.0138, pol_frac: 13.146, pol_frac_err: 0.930,evpa: 36.35, evpa_err: 1.31)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3816).first_or_create
+Result.create(observation_id: @obs.id, elevation: 68.1,source_id: @a3C286.id ,scan_nr: 3816, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 1.7516,error_jy: 0.0724,mjd: 61372.3263,pol_flux: 0.2397,pol_flux_err: 0.0134, pol_frac: 13.686, pol_frac_err: 0.952,evpa: 36.28, evpa_err: 1.27)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3671).first_or_create
+Result.create(observation_id: @obs.id, elevation: 61.2,source_id: @aNGC7027.id ,scan_nr: 3671, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 4.2682,error_jy: 0.1730,mjd: 61371.7901,pol_flux: 0.0147,pol_flux_err: 0.0131, pol_frac: 0.344, pol_frac_err: 0.307,evpa: 118.52, evpa_err: 22.83)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3673).first_or_create
+Result.create(observation_id: @obs.id, elevation: 60.0,source_id: @aNGC7027.id ,scan_nr: 3673, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 5.3777,error_jy: 0.2180,mjd: 61371.7953,pol_flux: 0.0120,pol_flux_err: 0.0102, pol_frac: 0.224, pol_frac_err: 0.190,evpa: -5.32, evpa_err: 33.90)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3674).first_or_create
+Result.create(observation_id: @obs.id, elevation: 59.2,source_id: @aNGC7027.id ,scan_nr: 3674, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 5.3735,error_jy: 0.2178,mjd: 61371.7989,pol_flux: 0.0069,pol_flux_err: 0.0106, pol_frac: 0.129, pol_frac_err: 0.197,evpa: 2.35, evpa_err: 56.65)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3742).first_or_create
+Result.create(observation_id: @obs.id, elevation: 56.8,source_id: @aW3OH.id ,scan_nr: 3742, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 3.4302,error_jy: 0.1408,mjd: 61372.0616,pol_flux: 0.0177,pol_flux_err: 0.0175, pol_frac: 0.515, pol_frac_err: 0.509,evpa: 69.57, evpa_err: 29.56)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3743).first_or_create
+Result.create(observation_id: @obs.id, elevation: 56.5,source_id: @aW3OH.id ,scan_nr: 3743, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 3.4412,error_jy: 0.1413,mjd: 61372.0638,pol_flux: 0.0111,pol_flux_err: 0.0108, pol_frac: 0.322, pol_frac_err: 0.314,evpa: 83.27, evpa_err: 36.67)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3745).first_or_create
+Result.create(observation_id: @obs.id, elevation: 55.7,source_id: @aW3OH.id ,scan_nr: 3745, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 3.6789,error_jy: 0.1511,mjd: 61372.069,pol_flux: 0.0068,pol_flux_err: 0.0120, pol_frac: 0.184, pol_frac_err: 0.327,evpa: 106.24, evpa_err: 56.08)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a36_0.id, scan_nr: 3746).first_or_create
+Result.create(observation_id: @obs.id, elevation: 55.1,source_id: @aW3OH.id ,scan_nr: 3746, epoch_id: @a2026_11_27.id ,frequency_id: @a36_0.id,value_jy: 3.7350,error_jy: 0.1534,mjd: 61372.0725,pol_flux: 0.0054,pol_flux_err: 0.0123, pol_frac: 0.145, pol_frac_err: 0.330,evpa: 116.33, evpa_err: 60.78)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3689).first_or_create
+Result.create(observation_id: @obs.id, elevation: 49.9,source_id: @a02111051.id ,scan_nr: 3689, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 2.0463,error_jy: 0.1872,mjd: 61371.8642,pol_flux: 0.1612,pol_flux_err: 0.0114, pol_frac: 7.877, pol_frac_err: 0.911,evpa: 122.41, evpa_err: 1.91)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3690).first_or_create
+Result.create(observation_id: @obs.id, elevation: 50.1,source_id: @a02111051.id ,scan_nr: 3690, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 2.0785,error_jy: 0.1901,mjd: 61371.8684,pol_flux: 0.1575,pol_flux_err: 0.0112, pol_frac: 7.579, pol_frac_err: 0.879,evpa: 122.18, evpa_err: 2.00)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3713).first_or_create
+Result.create(observation_id: @obs.id, elevation: 67.5,source_id: @a02213556.id ,scan_nr: 3713, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 0.5704,error_jy: 0.0517,mjd: 61371.9618,pol_flux: 0.0562,pol_flux_err: 0.0109, pol_frac: 9.851, pol_frac_err: 2.112,evpa: 56.61, evpa_err: 5.89)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3714).first_or_create
+Result.create(observation_id: @obs.id, elevation: 66.7,source_id: @a02213556.id ,scan_nr: 3714, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 0.6099,error_jy: 0.0553,mjd: 61371.9656,pol_flux: 0.0560,pol_flux_err: 0.0116, pol_frac: 9.185, pol_frac_err: 2.082,evpa: 62.47, evpa_err: 6.12)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3726).first_or_create
+Result.create(observation_id: @obs.id, elevation: 45.2,source_id: @a05090541.id ,scan_nr: 3726, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 1.1450,error_jy: 0.1041,mjd: 61372.0177,pol_flux: 0.0195,pol_flux_err: 0.0130, pol_frac: 1.700, pol_frac_err: 1.146,evpa: 20.45, evpa_err: 18.91)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3727).first_or_create
+Result.create(observation_id: @obs.id, elevation: 45.1,source_id: @a05090541.id ,scan_nr: 3727, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 1.1473,error_jy: 0.1043,mjd: 61372.0218,pol_flux: 0.0143,pol_flux_err: 0.0116, pol_frac: 1.244, pol_frac_err: 1.015,evpa: 44.99, evpa_err: 21.20)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3787).first_or_create
+Result.create(observation_id: @obs.id, elevation: 36.5,source_id: @a08250309.id ,scan_nr: 3787, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 1.5882,error_jy: 0.1457,mjd: 61372.2291,pol_flux: 0.0335,pol_flux_err: 0.0142, pol_frac: 2.111, pol_frac_err: 0.913,evpa: 76.18, evpa_err: 11.50)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3788).first_or_create
+Result.create(observation_id: @obs.id, elevation: 35.9,source_id: @a08250309.id ,scan_nr: 3788, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 1.4008,error_jy: 0.1285,mjd: 61372.2329,pol_flux: 0.0309,pol_flux_err: 0.0122, pol_frac: 2.204, pol_frac_err: 0.896,evpa: 68.85, evpa_err: 11.37)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3794).first_or_create
+Result.create(observation_id: @obs.id, elevation: 33.8,source_id: @a08310429.id ,scan_nr: 3794, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 1.5812,error_jy: 0.1450,mjd: 61372.2581,pol_flux: 0.0289,pol_flux_err: 0.0121, pol_frac: 1.826, pol_frac_err: 0.785,evpa: 93.48, evpa_err: 12.54)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3795).first_or_create
+Result.create(observation_id: @obs.id, elevation: 33.2,source_id: @a08310429.id ,scan_nr: 3795, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 1.3530,error_jy: 0.1241,mjd: 61372.262,pol_flux: 0.0186,pol_flux_err: 0.0132, pol_frac: 1.375, pol_frac_err: 0.986,evpa: 94.61, evpa_err: 18.70)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3824).first_or_create
+Result.create(observation_id: @obs.id, elevation: 60.3,source_id: @a11043812.id ,scan_nr: 3824, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 0.3483,error_jy: 0.0320,mjd: 61372.3639,pol_flux: 0.0024,pol_flux_err: 0.0126, pol_frac: 0.695, pol_frac_err: 3.616,evpa: 22.66, evpa_err: 99.99)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3825).first_or_create
+Result.create(observation_id: @obs.id, elevation: 59.4,source_id: @a11043812.id ,scan_nr: 3825, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 0.2962,error_jy: 0.0272,mjd: 61372.3677,pol_flux: 0.0116,pol_flux_err: 0.0130, pol_frac: 3.928, pol_frac_err: 4.395,evpa: 74.43, evpa_err: 29.80)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3601).first_or_create
+Result.create(observation_id: @obs.id, elevation: 28.6,source_id: @a11592914.id ,scan_nr: 3601, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 2.0594,error_jy: 0.1940,mjd: 61371.5182,pol_flux: 0.0064,pol_flux_err: 0.0126, pol_frac: 0.310, pol_frac_err: 0.613,evpa: 60.71, evpa_err: 56.30)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3602).first_or_create
+Result.create(observation_id: @obs.id, elevation: 27.8,source_id: @a11592914.id ,scan_nr: 3602, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 1.9521,error_jy: 0.1839,mjd: 61371.5219,pol_flux: 0.0220,pol_flux_err: 0.0120, pol_frac: 1.126, pol_frac_err: 0.625,evpa: 68.96, evpa_err: 15.76)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3842).first_or_create
+Result.create(observation_id: @obs.id, elevation: 45.0,source_id: @a12242122.id ,scan_nr: 3842, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 0.3613,error_jy: 0.0332,mjd: 61372.4345,pol_flux: 0.0085,pol_flux_err: 0.0129, pol_frac: 2.356, pol_frac_err: 3.581,evpa: 92.52, evpa_err: 47.96)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3611).first_or_create
+Result.create(observation_id: @obs.id, elevation: 32.8,source_id: @a13103220.id ,scan_nr: 3611, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 2.8591,error_jy: 0.2694,mjd: 61371.558,pol_flux: 0.0853,pol_flux_err: 0.0122, pol_frac: 2.983, pol_frac_err: 0.512,evpa: 108.30, evpa_err: 4.09)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3621).first_or_create
+Result.create(observation_id: @obs.id, elevation: 34.9,source_id: @a14223223.id ,scan_nr: 3621, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 0.4077,error_jy: 0.0385,mjd: 61371.5984,pol_flux: 0.0105,pol_flux_err: 0.0124, pol_frac: 2.570, pol_frac_err: 3.053,evpa: 73.38, evpa_err: 35.59)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3622).first_or_create
+Result.create(observation_id: @obs.id, elevation: 34.0,source_id: @a14223223.id ,scan_nr: 3622, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 0.4503,error_jy: 0.0425,mjd: 61371.6026,pol_flux: 0.0241,pol_flux_err: 0.0146, pol_frac: 5.348, pol_frac_err: 3.291,evpa: 90.80, evpa_err: 17.61)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3634).first_or_create
+Result.create(observation_id: @obs.id, elevation: 36.0,source_id: @a17281215.id ,scan_nr: 3634, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 0.8601,error_jy: 0.0810,mjd: 61371.6559,pol_flux: 0.0487,pol_flux_err: 0.0130, pol_frac: 5.668, pol_frac_err: 1.606,evpa: -16.68, evpa_err: 7.62)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3635).first_or_create
+Result.create(observation_id: @obs.id, elevation: 35.2,source_id: @a17281215.id ,scan_nr: 3635, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 0.9022,error_jy: 0.0849,mjd: 61371.6597,pol_flux: 0.0607,pol_flux_err: 0.0122, pol_frac: 6.725, pol_frac_err: 1.488,evpa: -17.16, evpa_err: 5.66)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3641).first_or_create
+Result.create(observation_id: @obs.id, elevation: 31.3,source_id: @a17510938.id ,scan_nr: 3641, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 2.7881,error_jy: 0.2614,mjd: 61371.6848,pol_flux: 0.0353,pol_flux_err: 0.0117, pol_frac: 1.267, pol_frac_err: 0.436,evpa: 21.41, evpa_err: 9.53)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3642).first_or_create
+Result.create(observation_id: @obs.id, elevation: 30.5,source_id: @a17510938.id ,scan_nr: 3642, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 2.8257,error_jy: 0.2648,mjd: 61371.6887,pol_flux: 0.0425,pol_flux_err: 0.0133, pol_frac: 1.503, pol_frac_err: 0.492,evpa: 15.29, evpa_err: 8.58)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3595).first_or_create
+Result.create(observation_id: @obs.id, elevation: 49.5,source_id: @a3C286.id ,scan_nr: 3595, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 1.8067,error_jy: 0.1702,mjd: 61371.4935,pol_flux: 0.2108,pol_flux_err: 0.0113, pol_frac: 11.668, pol_frac_err: 1.265,evpa: 35.93, evpa_err: 1.56)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3817).first_or_create
+Result.create(observation_id: @obs.id, elevation: 68.6,source_id: @a3C286.id ,scan_nr: 3817, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 1.4776,error_jy: 0.1355,mjd: 61372.3315,pol_flux: 0.2036,pol_flux_err: 0.0104, pol_frac: 13.782, pol_frac_err: 1.445,evpa: 35.78, evpa_err: 1.60)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3818).first_or_create
+Result.create(observation_id: @obs.id, elevation: 68.9,source_id: @a3C286.id ,scan_nr: 3818, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 1.5340,error_jy: 0.1407,mjd: 61372.3356,pol_flux: 0.2172,pol_flux_err: 0.0110, pol_frac: 14.160, pol_frac_err: 1.485,evpa: 36.23, evpa_err: 1.47)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3675).first_or_create
+Result.create(observation_id: @obs.id, elevation: 58.1,source_id: @aNGC7027.id ,scan_nr: 3675, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 4.6045,error_jy: 0.4248,mjd: 61371.8037,pol_flux: 0.0129,pol_flux_err: 0.0113, pol_frac: 0.281, pol_frac_err: 0.247,evpa: -3.52, evpa_err: 23.85)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3676).first_or_create
+Result.create(observation_id: @obs.id, elevation: 57.2,source_id: @aNGC7027.id ,scan_nr: 3676, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 4.7332,error_jy: 0.4364,mjd: 61371.8073,pol_flux: 0.0075,pol_flux_err: 0.0113, pol_frac: 0.158, pol_frac_err: 0.239,evpa: -4.69, evpa_err: 41.31)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3747).first_or_create
+Result.create(observation_id: @obs.id, elevation: 54.3,source_id: @aW3OH.id ,scan_nr: 3747, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 3.7888,error_jy: 0.3453,mjd: 61372.0773,pol_flux: 0.0144,pol_flux_err: 0.0109, pol_frac: 0.380, pol_frac_err: 0.290,evpa: 116.21, evpa_err: 21.57)
+@obs=Observation.where(epoch_id: @a2026_11_27.id, frequency_id: @a41_0.id, scan_nr: 3748).first_or_create
+Result.create(observation_id: @obs.id, elevation: 53.7,source_id: @aW3OH.id ,scan_nr: 3748, epoch_id: @a2026_11_27.id ,frequency_id: @a41_0.id,value_jy: 3.5467,error_jy: 0.3233,mjd: 61372.0808,pol_flux: 0.0162,pol_flux_err: 0.0109, pol_frac: 0.458, pol_frac_err: 0.309,evpa: 103.81, evpa_err: 19.73)
 @obs=Observation.where(epoch_id: @a2023_10_13.id, frequency_id: @a6_55.id, scan_nr: 6844).first
 Result.create(observation_id: @obs.id, epoch_id: @a2023_10_13.id, frequency_id: @a6_55.id, source_id: @a02010343.id, scan_nr: 6844, value_jy: 0.2150, error_jy: 0.0048, elevation: 34.8, mjd: 60231.1018)
 @obs=Observation.where(epoch_id: @a2023_10_13.id, frequency_id: @a6_55.id, scan_nr: 6845).first
@@ -398616,106 +402623,6 @@ Result.create(observation_id: @obs.id, elevation: 64.8,source_id: @aNGC7027.id ,
 Result.create(observation_id: @obs.id, elevation: 65.9,source_id: @aNGC7027.id ,scan_nr: 6562, epoch_id: @a2026_03_20.id ,frequency_id: @a6_3.id,value_jy: 5.5834,error_jy: 0.0181,mjd: 61120.2723,pol_flux: 0.0573,pol_flux_err: 0.0056, pol_frac: 1.026, pol_frac_err: 0.101,evpa: 83.53, evpa_err: 7.91)
 @obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a6_3.id, scan_nr: 6563).first_or_create
 Result.create(observation_id: @obs.id, elevation: 66.3,source_id: @aNGC7027.id ,scan_nr: 6563, epoch_id: @a2026_03_20.id ,frequency_id: @a6_3.id,value_jy: 5.6283,error_jy: 0.0183,mjd: 61120.2743,pol_flux: 0.0457,pol_flux_err: 0.0064, pol_frac: 0.812, pol_frac_err: 0.113,evpa: 82.14, evpa_err: 10.41)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6427).first_or_create
-Result.create(observation_id: @obs.id, elevation: 41.6,source_id: @a00355950.id ,scan_nr: 6427, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.0879,error_jy: 0.0019,mjd: 61119.7642,pol_flux: 0.0055,pol_flux_err: 0.0025, pol_frac: 6.247, pol_frac_err: 2.808,evpa: -7.64, evpa_err: 17.55)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6428).first_or_create
-Result.create(observation_id: @obs.id, elevation: 41.3,source_id: @a00355950.id ,scan_nr: 6428, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1041,error_jy: 0.0023,mjd: 61119.7665,pol_flux: 0.0166,pol_flux_err: 0.0102, pol_frac: 15.907, pol_frac_err: 9.834,evpa: -14.39, evpa_err: 21.17)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6430).first_or_create
-Result.create(observation_id: @obs.id, elevation: 40.2,source_id: @a00355950.id ,scan_nr: 6430, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.0769,error_jy: 0.0017,mjd: 61119.7741,pol_flux: 0.0019,pol_flux_err: 0.0018, pol_frac: 2.502, pol_frac_err: 2.344,evpa: 103.32, evpa_err: 32.18)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6433).first_or_create
-Result.create(observation_id: @obs.id, elevation: 46.1,source_id: @a02145144.id ,scan_nr: 6433, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1717,error_jy: 0.0037,mjd: 61119.7844,pol_flux: 0.0040,pol_flux_err: 0.0019, pol_frac: 2.335, pol_frac_err: 1.093,evpa: 7.71, evpa_err: 18.64)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6412).first_or_create
-Result.create(observation_id: @obs.id, elevation: 46.1,source_id: @a02322017.id ,scan_nr: 6412, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.0402,error_jy: 0.0009,mjd: 61119.7072,pol_flux: 0.0017,pol_flux_err: 0.0021, pol_frac: 4.151, pol_frac_err: 5.310,evpa: 65.45, evpa_err: 34.93)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6438).first_or_create
-Result.create(observation_id: @obs.id, elevation: 45.5,source_id: @a03164119.id ,scan_nr: 6438, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1738,error_jy: 0.0037,mjd: 61119.804,pol_flux: 0.0048,pol_flux_err: 0.0034, pol_frac: 2.769, pol_frac_err: 1.948,evpa: -16.21, evpa_err: 23.97)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6439).first_or_create
-Result.create(observation_id: @obs.id, elevation: 45.1,source_id: @a03164119.id ,scan_nr: 6439, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1494,error_jy: 0.0032,mjd: 61119.8061,pol_flux: 0.0047,pol_flux_err: 0.0020, pol_frac: 3.162, pol_frac_err: 1.356,evpa: -18.60, evpa_err: 13.39)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6440).first_or_create
-Result.create(observation_id: @obs.id, elevation: 44.2,source_id: @a03164119.id ,scan_nr: 6440, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1384,error_jy: 0.0030,mjd: 61119.8103,pol_flux: 0.0038,pol_flux_err: 0.0023, pol_frac: 2.759, pol_frac_err: 1.651,evpa: -29.88, evpa_err: 14.20)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6481).first_or_create
-Result.create(observation_id: @obs.id, elevation: 59.6,source_id: @a09152933.id ,scan_nr: 6481, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.0947,error_jy: 0.0021,mjd: 61119.9538,pol_flux: 0.0053,pol_flux_err: 0.0023, pol_frac: 5.553, pol_frac_err: 2.427,evpa: -9.70, evpa_err: 15.82)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6482).first_or_create
-Result.create(observation_id: @obs.id, elevation: 59.2,source_id: @a09152933.id ,scan_nr: 6482, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1086,error_jy: 0.0024,mjd: 61119.956,pol_flux: 0.0055,pol_flux_err: 0.0017, pol_frac: 5.067, pol_frac_err: 1.537,evpa: -6.34, evpa_err: 11.12)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6483).first_or_create
-Result.create(observation_id: @obs.id, elevation: 58.2,source_id: @a09152933.id ,scan_nr: 6483, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1146,error_jy: 0.0025,mjd: 61119.9614,pol_flux: 0.0060,pol_flux_err: 0.0016, pol_frac: 5.234, pol_frac_err: 1.374,evpa: -8.10, evpa_err: 9.35)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6507).first_or_create
-Result.create(observation_id: @obs.id, elevation: 54.9,source_id: @a10154926.id ,scan_nr: 6507, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.2507,error_jy: 0.0055,mjd: 61120.0686,pol_flux: 0.0030,pol_flux_err: 0.0023, pol_frac: 1.204, pol_frac_err: 0.907,evpa: 118.77, evpa_err: 20.16)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6508).first_or_create
-Result.create(observation_id: @obs.id, elevation: 54.5,source_id: @a10154926.id ,scan_nr: 6508, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.2309,error_jy: 0.0051,mjd: 61120.0709,pol_flux: 0.0034,pol_flux_err: 0.0015, pol_frac: 1.454, pol_frac_err: 0.654,evpa: -10.14, evpa_err: 14.00)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6509).first_or_create
-Result.create(observation_id: @obs.id, elevation: 53.7,source_id: @a10154926.id ,scan_nr: 6509, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.2453,error_jy: 0.0054,mjd: 61120.0747,pol_flux: 0.0038,pol_flux_err: 0.0032, pol_frac: 1.546, pol_frac_err: 1.288,evpa: -16.67, evpa_err: 26.98)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6494).first_or_create
-Result.create(observation_id: @obs.id, elevation: 62.4,source_id: @a10317441.id ,scan_nr: 6494, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.3517,error_jy: 0.0078,mjd: 61120.0163,pol_flux: 0.0071,pol_flux_err: 0.0033, pol_frac: 2.031, pol_frac_err: 0.941,evpa: 123.50, evpa_err: 11.57)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6495).first_or_create
-Result.create(observation_id: @obs.id, elevation: 62.3,source_id: @a10317441.id ,scan_nr: 6495, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.3660,error_jy: 0.0081,mjd: 61120.0188,pol_flux: 0.0086,pol_flux_err: 0.0052, pol_frac: 2.339, pol_frac_err: 1.433,evpa: 132.19, evpa_err: 13.07)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6496).first_or_create
-Result.create(observation_id: @obs.id, elevation: 61.9,source_id: @a10317441.id ,scan_nr: 6496, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.3324,error_jy: 0.0073,mjd: 61120.0233,pol_flux: 0.0094,pol_flux_err: 0.0018, pol_frac: 2.834, pol_frac_err: 0.545,evpa: 128.14, evpa_err: 4.40)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6547).first_or_create
-Result.create(observation_id: @obs.id, elevation: 50.0,source_id: @a14432501.id ,scan_nr: 6547, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1485,error_jy: 0.0033,mjd: 61120.2116,pol_flux: 0.0029,pol_flux_err: 0.0018, pol_frac: 1.942, pol_frac_err: 1.245,evpa: 49.69, evpa_err: 15.60)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6548).first_or_create
-Result.create(observation_id: @obs.id, elevation: 48.9,source_id: @a14432501.id ,scan_nr: 6548, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.2096,error_jy: 0.0050,mjd: 61120.2167,pol_flux: 0.0059,pol_flux_err: 0.0033, pol_frac: 2.823, pol_frac_err: 1.565,evpa: -8.78, evpa_err: 19.47)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6552).first_or_create
-Result.create(observation_id: @obs.id, elevation: 43.3,source_id: @a15551111.id ,scan_nr: 6552, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.2832,error_jy: 0.0063,mjd: 61120.234,pol_flux: 0.0016,pol_flux_err: 0.0028, pol_frac: 0.573, pol_frac_err: 0.981,evpa: -28.45, evpa_err: 43.72)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6553).first_or_create
-Result.create(observation_id: @obs.id, elevation: 43.0,source_id: @a15551111.id ,scan_nr: 6553, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.2931,error_jy: 0.0065,mjd: 61120.2364,pol_flux: 0.0016,pol_flux_err: 0.0023, pol_frac: 0.548, pol_frac_err: 0.774,evpa: 132.73, evpa_err: 30.32)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6554).first_or_create
-Result.create(observation_id: @obs.id, elevation: 42.4,source_id: @a15551111.id ,scan_nr: 6554, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.3095,error_jy: 0.0069,mjd: 61120.2405,pol_flux: 0.0047,pol_flux_err: 0.0020, pol_frac: 1.504, pol_frac_err: 0.656,evpa: -27.65, evpa_err: 11.30)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6379).first_or_create
-Result.create(observation_id: @obs.id, elevation: 39.8,source_id: @a19596508.id ,scan_nr: 6379, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1824,error_jy: 0.0039,mjd: 61119.6067,pol_flux: 0.0033,pol_flux_err: 0.0023, pol_frac: 1.813, pol_frac_err: 1.265,evpa: 102.00, evpa_err: 23.20)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6381).first_or_create
-Result.create(observation_id: @obs.id, elevation: 39.1,source_id: @a19596508.id ,scan_nr: 6381, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1840,error_jy: 0.0039,mjd: 61119.6126,pol_flux: 0.0015,pol_flux_err: 0.0016, pol_frac: 0.836, pol_frac_err: 0.873,evpa: 92.87, evpa_err: 37.56)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6382).first_or_create
-Result.create(observation_id: @obs.id, elevation: 38.7,source_id: @a19596508.id ,scan_nr: 6382, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1892,error_jy: 0.0040,mjd: 61119.6162,pol_flux: 0.0044,pol_flux_err: 0.0029, pol_frac: 2.351, pol_frac_err: 1.526,evpa: 108.44, evpa_err: 20.44)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6383).first_or_create
-Result.create(observation_id: @obs.id, elevation: 38.3,source_id: @a19596508.id ,scan_nr: 6383, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1860,error_jy: 0.0040,mjd: 61119.6199,pol_flux: 0.0038,pol_flux_err: 0.0017, pol_frac: 2.042, pol_frac_err: 0.906,evpa: 95.73, evpa_err: 16.76)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6361).first_or_create
-Result.create(observation_id: @obs.id, elevation: 40.0,source_id: @a20014352.id ,scan_nr: 6361, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1615,error_jy: 0.0041,mjd: 61119.5335,pol_flux: 0.0069,pol_flux_err: 0.0027, pol_frac: 4.298, pol_frac_err: 1.674,evpa: 97.04, evpa_err: 12.96)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6363).first_or_create
-Result.create(observation_id: @obs.id, elevation: 38.8,source_id: @a20014352.id ,scan_nr: 6363, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1807,error_jy: 0.0038,mjd: 61119.5399,pol_flux: 0.0109,pol_flux_err: 0.0040, pol_frac: 6.008, pol_frac_err: 2.193,evpa: 94.51, evpa_err: 8.38)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6371).first_or_create
-Result.create(observation_id: @obs.id, elevation: 42.6,source_id: @a20564940.id ,scan_nr: 6371, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1229,error_jy: 0.0026,mjd: 61119.5754,pol_flux: 0.0016,pol_flux_err: 0.0028, pol_frac: 1.318, pol_frac_err: 2.287,evpa: 74.34, evpa_err: 53.79)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6372).first_or_create
-Result.create(observation_id: @obs.id, elevation: 42.3,source_id: @a20564940.id ,scan_nr: 6372, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1139,error_jy: 0.0024,mjd: 61119.5776,pol_flux: 0.0029,pol_flux_err: 0.0019, pol_frac: 2.559, pol_frac_err: 1.693,evpa: 77.20, evpa_err: 22.29)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6373).first_or_create
-Result.create(observation_id: @obs.id, elevation: 41.5,source_id: @a20564940.id ,scan_nr: 6373, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1174,error_jy: 0.0025,mjd: 61119.5816,pol_flux: 0.0016,pol_flux_err: 0.0020, pol_frac: 1.328, pol_frac_err: 1.736,evpa: 36.64, evpa_err: 29.93)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6368).first_or_create
-Result.create(observation_id: @obs.id, elevation: 43.6,source_id: @a22432021.id ,scan_nr: 6368, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.0804,error_jy: 0.0017,mjd: 61119.5605,pol_flux: 0.0060,pol_flux_err: 0.0020, pol_frac: 7.468, pol_frac_err: 2.496,evpa: -7.56, evpa_err: 13.13)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6420).first_or_create
-Result.create(observation_id: @obs.id, elevation: 35.5,source_id: @a23475142.id ,scan_nr: 6420, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1812,error_jy: 0.0039,mjd: 61119.7388,pol_flux: 0.0056,pol_flux_err: 0.0029, pol_frac: 3.106, pol_frac_err: 1.608,evpa: -23.01, evpa_err: 14.66)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6421).first_or_create
-Result.create(observation_id: @obs.id, elevation: 35.2,source_id: @a23475142.id ,scan_nr: 6421, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1769,error_jy: 0.0038,mjd: 61119.7411,pol_flux: 0.0058,pol_flux_err: 0.0020, pol_frac: 3.295, pol_frac_err: 1.131,evpa: -22.43, evpa_err: 9.82)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6422).first_or_create
-Result.create(observation_id: @obs.id, elevation: 34.5,source_id: @a23475142.id ,scan_nr: 6422, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1672,error_jy: 0.0036,mjd: 61119.7451,pol_flux: 0.0057,pol_flux_err: 0.0019, pol_frac: 3.380, pol_frac_err: 1.123,evpa: 103.96, evpa_err: 11.10)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6461).first_or_create
-Result.create(observation_id: @obs.id, elevation: 41.6,source_id: @a3C286.id ,scan_nr: 6461, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 3.5794,error_jy: 0.0777,mjd: 61119.8826,pol_flux: 0.4226,pol_flux_err: 0.0041, pol_frac: 11.807, pol_frac_err: 0.280,evpa: 34.14, evpa_err: 0.25)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6518).first_or_create
-Result.create(observation_id: @obs.id, elevation: 64.6,source_id: @a3C286.id ,scan_nr: 6518, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 3.5881,error_jy: 0.0792,mjd: 61120.1066,pol_flux: 0.4215,pol_flux_err: 0.0028, pol_frac: 11.747, pol_frac_err: 0.271,evpa: 34.34, evpa_err: 0.21)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6520).first_or_create
-Result.create(observation_id: @obs.id, elevation: 64.0,source_id: @a3C286.id ,scan_nr: 6520, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 3.5055,error_jy: 0.0774,mjd: 61120.1107,pol_flux: 0.4225,pol_flux_err: 0.0028, pol_frac: 12.052, pol_frac_err: 0.278,evpa: 33.88, evpa_err: 0.22)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6521).first_or_create
-Result.create(observation_id: @obs.id, elevation: 63.6,source_id: @a3C286.id ,scan_nr: 6521, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 3.4975,error_jy: 0.0772,mjd: 61120.1128,pol_flux: 0.4296,pol_flux_err: 0.0029, pol_frac: 12.283, pol_frac_err: 0.284,evpa: 33.69, evpa_err: 0.23)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6342).first_or_create
-Result.create(observation_id: @obs.id, elevation: 62.8,source_id: @aNGC7027.id ,scan_nr: 6342, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 5.5612,error_jy: 0.1181,mjd: 61119.4733,pol_flux: 0.0280,pol_flux_err: 0.0026, pol_frac: 0.503, pol_frac_err: 0.048,evpa: 3.40, evpa_err: 3.29)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6344).first_or_create
-Result.create(observation_id: @obs.id, elevation: 61.9,source_id: @aNGC7027.id ,scan_nr: 6344, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 5.6887,error_jy: 0.1208,mjd: 61119.4773,pol_flux: 0.0203,pol_flux_err: 0.0023, pol_frac: 0.356, pol_frac_err: 0.042,evpa: 9.68, evpa_err: 4.02)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6345).first_or_create
-Result.create(observation_id: @obs.id, elevation: 61.4,source_id: @aNGC7027.id ,scan_nr: 6345, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 5.7670,error_jy: 0.1225,mjd: 61119.4793,pol_flux: 0.0185,pol_flux_err: 0.0024, pol_frac: 0.321, pol_frac_err: 0.042,evpa: 13.64, evpa_err: 4.24)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6389).first_or_create
-Result.create(observation_id: @obs.id, elevation: 26.7,source_id: @aNGC7027.id ,scan_nr: 6389, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 5.2493,error_jy: 0.1119,mjd: 61119.641,pol_flux: 0.0124,pol_flux_err: 0.0035, pol_frac: 0.235, pol_frac_err: 0.066,evpa: 133.90, evpa_err: 6.35)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6391).first_or_create
-Result.create(observation_id: @obs.id, elevation: 26.0,source_id: @aNGC7027.id ,scan_nr: 6391, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 5.6642,error_jy: 0.1208,mjd: 61119.6448,pol_flux: 0.0333,pol_flux_err: 0.0032, pol_frac: 0.588, pol_frac_err: 0.057,evpa: 154.81, evpa_err: 2.62)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6392).first_or_create
-Result.create(observation_id: @obs.id, elevation: 25.6,source_id: @aNGC7027.id ,scan_nr: 6392, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 5.7953,error_jy: 0.1236,mjd: 61119.6465,pol_flux: 0.0329,pol_flux_err: 0.0038, pol_frac: 0.568, pol_frac_err: 0.066,evpa: 156.51, evpa_err: 3.25)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6393).first_or_create
-Result.create(observation_id: @obs.id, elevation: 25.3,source_id: @aNGC7027.id ,scan_nr: 6393, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 5.2797,error_jy: 0.1126,mjd: 61119.6484,pol_flux: 0.0115,pol_flux_err: 0.0038, pol_frac: 0.218, pol_frac_err: 0.072,evpa: 165.23, evpa_err: 10.16)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6394).first_or_create
-Result.create(observation_id: @obs.id, elevation: 24.9,source_id: @aNGC7027.id ,scan_nr: 6394, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 5.5082,error_jy: 0.1175,mjd: 61119.6505,pol_flux: 0.0247,pol_flux_err: 0.0035, pol_frac: 0.449, pol_frac_err: 0.065,evpa: 159.81, evpa_err: 4.26)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6564).first_or_create
-Result.create(observation_id: @obs.id, elevation: 67.0,source_id: @aNGC7027.id ,scan_nr: 6564, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 5.6718,error_jy: 0.1256,mjd: 61120.2774,pol_flux: 0.0437,pol_flux_err: 0.0024, pol_frac: 0.770, pol_frac_err: 0.046,evpa: 155.86, evpa_err: 1.57)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6566).first_or_create
-Result.create(observation_id: @obs.id, elevation: 68.0,source_id: @aNGC7027.id ,scan_nr: 6566, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 5.6152,error_jy: 0.1244,mjd: 61120.2814,pol_flux: 0.0352,pol_flux_err: 0.0025, pol_frac: 0.626, pol_frac_err: 0.047,evpa: 146.81, evpa_err: 1.82)
-@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6567).first_or_create
-Result.create(observation_id: @obs.id, elevation: 68.4,source_id: @aNGC7027.id ,scan_nr: 6567, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 5.5940,error_jy: 0.1239,mjd: 61120.2835,pol_flux: 0.0183,pol_flux_err: 0.0025, pol_frac: 0.327, pol_frac_err: 0.046,evpa: 152.94, evpa_err: 3.75)
 @obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a36_0.id, scan_nr: 6503).first_or_create
 Result.create(observation_id: @obs.id, elevation: 59.3,source_id: @a09586533.id ,scan_nr: 6503, epoch_id: @a2026_03_20.id ,frequency_id: @a36_0.id,value_jy: 2.5580,error_jy: 0.0960,mjd: 61120.0509,pol_flux: 0.2130,pol_flux_err: 0.0305, pol_frac: 8.328, pol_frac_err: 1.232,evpa: -1.15, evpa_err: 5.24)
 @obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a36_0.id, scan_nr: 6504).first_or_create
@@ -398782,6 +402689,106 @@ Result.create(observation_id: @obs.id, elevation: 57.4,source_id: @a3C286.id ,sc
 Result.create(observation_id: @obs.id, elevation: 54.7,source_id: @aNGC7027.id ,scan_nr: 6355, epoch_id: @a2026_03_20.id ,frequency_id: @a41_0.id,value_jy: 4.9875,error_jy: 0.2107,mjd: 61119.509,pol_flux: 0.2406,pol_flux_err: 0.1380, pol_frac: 4.825, pol_frac_err: 2.774,evpa: 44.69, evpa_err: 43.31)
 @obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a41_0.id, scan_nr: 6356).first_or_create
 Result.create(observation_id: @obs.id, elevation: 53.9,source_id: @aNGC7027.id ,scan_nr: 6356, epoch_id: @a2026_03_20.id ,frequency_id: @a41_0.id,value_jy: 4.7410,error_jy: 0.2003,mjd: 61119.5126,pol_flux: 0.4050,pol_flux_err: 0.1413, pol_frac: 8.543, pol_frac_err: 3.003,evpa: 132.91, evpa_err: 26.51)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6427).first_or_create
+Result.create(observation_id: @obs.id, elevation: 41.6,source_id: @a00355950.id ,scan_nr: 6427, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.0879,error_jy: 0.0019,mjd: 61119.7642,pol_flux: 0.0029,pol_flux_err: 0.0015, pol_frac: 3.291, pol_frac_err: 1.699,evpa: -19.67, evpa_err: 14.32)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6428).first_or_create
+Result.create(observation_id: @obs.id, elevation: 41.3,source_id: @a00355950.id ,scan_nr: 6428, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1041,error_jy: 0.0023,mjd: 61119.7665,pol_flux: 0.0117,pol_flux_err: 0.0063, pol_frac: 11.254, pol_frac_err: 6.067,evpa: -31.58, evpa_err: 16.27)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6430).first_or_create
+Result.create(observation_id: @obs.id, elevation: 40.2,source_id: @a00355950.id ,scan_nr: 6430, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.0769,error_jy: 0.0017,mjd: 61119.7741,pol_flux: 0.0025,pol_flux_err: 0.0010, pol_frac: 3.240, pol_frac_err: 1.317,evpa: -24.14, evpa_err: 11.84)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6433).first_or_create
+Result.create(observation_id: @obs.id, elevation: 46.1,source_id: @a02145144.id ,scan_nr: 6433, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1717,error_jy: 0.0037,mjd: 61119.7844,pol_flux: 0.0011,pol_flux_err: 0.0013, pol_frac: 0.626, pol_frac_err: 0.729,evpa: -6.20, evpa_err: 27.10)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6412).first_or_create
+Result.create(observation_id: @obs.id, elevation: 46.1,source_id: @a02322017.id ,scan_nr: 6412, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.0402,error_jy: 0.0009,mjd: 61119.7072,pol_flux: 0.0010,pol_flux_err: 0.0010, pol_frac: 2.411, pol_frac_err: 2.436,evpa: -29.93, evpa_err: 31.33)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6438).first_or_create
+Result.create(observation_id: @obs.id, elevation: 45.5,source_id: @a03164119.id ,scan_nr: 6438, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1738,error_jy: 0.0037,mjd: 61119.804,pol_flux: 0.0024,pol_flux_err: 0.0015, pol_frac: 1.390, pol_frac_err: 0.837,evpa: 137.02, evpa_err: 21.20)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6439).first_or_create
+Result.create(observation_id: @obs.id, elevation: 45.1,source_id: @a03164119.id ,scan_nr: 6439, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1494,error_jy: 0.0032,mjd: 61119.8061,pol_flux: 0.0023,pol_flux_err: 0.0010, pol_frac: 1.571, pol_frac_err: 0.684,evpa: 128.37, evpa_err: 14.38)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6440).first_or_create
+Result.create(observation_id: @obs.id, elevation: 44.2,source_id: @a03164119.id ,scan_nr: 6440, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1384,error_jy: 0.0030,mjd: 61119.8103,pol_flux: 0.0030,pol_flux_err: 0.0009, pol_frac: 2.158, pol_frac_err: 0.668,evpa: 127.28, evpa_err: 10.38)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6481).first_or_create
+Result.create(observation_id: @obs.id, elevation: 59.6,source_id: @a09152933.id ,scan_nr: 6481, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.0947,error_jy: 0.0021,mjd: 61119.9538,pol_flux: 0.0021,pol_flux_err: 0.0014, pol_frac: 2.206, pol_frac_err: 1.434,evpa: -4.88, evpa_err: 15.99)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6482).first_or_create
+Result.create(observation_id: @obs.id, elevation: 59.2,source_id: @a09152933.id ,scan_nr: 6482, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1086,error_jy: 0.0024,mjd: 61119.956,pol_flux: 0.0033,pol_flux_err: 0.0010, pol_frac: 3.011, pol_frac_err: 0.917,evpa: -12.59, evpa_err: 7.99)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6483).first_or_create
+Result.create(observation_id: @obs.id, elevation: 58.2,source_id: @a09152933.id ,scan_nr: 6483, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1146,error_jy: 0.0025,mjd: 61119.9614,pol_flux: 0.0028,pol_flux_err: 0.0010, pol_frac: 2.424, pol_frac_err: 0.862,evpa: -12.49, evpa_err: 9.17)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6507).first_or_create
+Result.create(observation_id: @obs.id, elevation: 54.9,source_id: @a10154926.id ,scan_nr: 6507, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.2507,error_jy: 0.0055,mjd: 61120.0686,pol_flux: 0.0050,pol_flux_err: 0.0013, pol_frac: 2.004, pol_frac_err: 0.524,evpa: -8.44, evpa_err: 6.65)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6508).first_or_create
+Result.create(observation_id: @obs.id, elevation: 54.5,source_id: @a10154926.id ,scan_nr: 6508, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.2309,error_jy: 0.0051,mjd: 61120.0709,pol_flux: 0.0047,pol_flux_err: 0.0009, pol_frac: 2.026, pol_frac_err: 0.402,evpa: -9.29, evpa_err: 5.21)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6509).first_or_create
+Result.create(observation_id: @obs.id, elevation: 53.7,source_id: @a10154926.id ,scan_nr: 6509, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.2453,error_jy: 0.0054,mjd: 61120.0747,pol_flux: 0.0046,pol_flux_err: 0.0020, pol_frac: 1.862, pol_frac_err: 0.816,evpa: -15.06, evpa_err: 11.97)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6494).first_or_create
+Result.create(observation_id: @obs.id, elevation: 62.4,source_id: @a10317441.id ,scan_nr: 6494, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.3517,error_jy: 0.0078,mjd: 61120.0163,pol_flux: 0.0053,pol_flux_err: 0.0017, pol_frac: 1.495, pol_frac_err: 0.485,evpa: 122.32, evpa_err: 9.80)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6495).first_or_create
+Result.create(observation_id: @obs.id, elevation: 62.3,source_id: @a10317441.id ,scan_nr: 6495, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.3660,error_jy: 0.0081,mjd: 61120.0188,pol_flux: 0.0057,pol_flux_err: 0.0023, pol_frac: 1.546, pol_frac_err: 0.626,evpa: 123.87, evpa_err: 9.28)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6496).first_or_create
+Result.create(observation_id: @obs.id, elevation: 61.9,source_id: @a10317441.id ,scan_nr: 6496, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.3324,error_jy: 0.0073,mjd: 61120.0233,pol_flux: 0.0073,pol_flux_err: 0.0009, pol_frac: 2.182, pol_frac_err: 0.260,evpa: 126.27, evpa_err: 3.92)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6547).first_or_create
+Result.create(observation_id: @obs.id, elevation: 50.0,source_id: @a14432501.id ,scan_nr: 6547, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1485,error_jy: 0.0033,mjd: 61120.2116,pol_flux: 0.0046,pol_flux_err: 0.0010, pol_frac: 3.065, pol_frac_err: 0.645,evpa: -12.07, evpa_err: 5.49)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6548).first_or_create
+Result.create(observation_id: @obs.id, elevation: 48.9,source_id: @a14432501.id ,scan_nr: 6548, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.2096,error_jy: 0.0050,mjd: 61120.2167,pol_flux: 0.0045,pol_flux_err: 0.0016, pol_frac: 2.164, pol_frac_err: 0.777,evpa: -14.66, evpa_err: 11.10)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6552).first_or_create
+Result.create(observation_id: @obs.id, elevation: 43.3,source_id: @a15551111.id ,scan_nr: 6552, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.2832,error_jy: 0.0063,mjd: 61120.234,pol_flux: 0.0022,pol_flux_err: 0.0013, pol_frac: 0.791, pol_frac_err: 0.452,evpa: 124.35, evpa_err: 18.69)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6553).first_or_create
+Result.create(observation_id: @obs.id, elevation: 43.0,source_id: @a15551111.id ,scan_nr: 6553, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.2931,error_jy: 0.0065,mjd: 61120.2364,pol_flux: 0.0026,pol_flux_err: 0.0010, pol_frac: 0.896, pol_frac_err: 0.329,evpa: 126.68, evpa_err: 12.26)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6554).first_or_create
+Result.create(observation_id: @obs.id, elevation: 42.4,source_id: @a15551111.id ,scan_nr: 6554, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.3095,error_jy: 0.0069,mjd: 61120.2405,pol_flux: 0.0026,pol_flux_err: 0.0009, pol_frac: 0.826, pol_frac_err: 0.303,evpa: 126.98, evpa_err: 11.76)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6379).first_or_create
+Result.create(observation_id: @obs.id, elevation: 39.8,source_id: @a19596508.id ,scan_nr: 6379, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1824,error_jy: 0.0039,mjd: 61119.6067,pol_flux: 0.0022,pol_flux_err: 0.0014, pol_frac: 1.205, pol_frac_err: 0.756,evpa: -28.88, evpa_err: 19.25)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6381).first_or_create
+Result.create(observation_id: @obs.id, elevation: 39.1,source_id: @a19596508.id ,scan_nr: 6381, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1840,error_jy: 0.0039,mjd: 61119.6126,pol_flux: 0.0009,pol_flux_err: 0.0010, pol_frac: 0.500, pol_frac_err: 0.531,evpa: -30.45, evpa_err: 33.11)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6382).first_or_create
+Result.create(observation_id: @obs.id, elevation: 38.7,source_id: @a19596508.id ,scan_nr: 6382, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1892,error_jy: 0.0040,mjd: 61119.6162,pol_flux: 0.0032,pol_flux_err: 0.0017, pol_frac: 1.716, pol_frac_err: 0.898,evpa: 121.51, evpa_err: 17.28)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6383).first_or_create
+Result.create(observation_id: @obs.id, elevation: 38.3,source_id: @a19596508.id ,scan_nr: 6383, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1860,error_jy: 0.0040,mjd: 61119.6199,pol_flux: 0.0030,pol_flux_err: 0.0010, pol_frac: 1.598, pol_frac_err: 0.544,evpa: -35.65, evpa_err: 11.88)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6361).first_or_create
+Result.create(observation_id: @obs.id, elevation: 40.0,source_id: @a20014352.id ,scan_nr: 6361, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1615,error_jy: 0.0041,mjd: 61119.5335,pol_flux: 0.0095,pol_flux_err: 0.0017, pol_frac: 5.878, pol_frac_err: 1.082,evpa: 81.24, evpa_err: 4.52)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6363).first_or_create
+Result.create(observation_id: @obs.id, elevation: 38.8,source_id: @a20014352.id ,scan_nr: 6363, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1807,error_jy: 0.0038,mjd: 61119.5399,pol_flux: 0.0110,pol_flux_err: 0.0035, pol_frac: 6.068, pol_frac_err: 1.951,evpa: 83.17, evpa_err: 7.80)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6371).first_or_create
+Result.create(observation_id: @obs.id, elevation: 42.6,source_id: @a20564940.id ,scan_nr: 6371, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1229,error_jy: 0.0026,mjd: 61119.5754,pol_flux: 0.0019,pol_flux_err: 0.0017, pol_frac: 1.579, pol_frac_err: 1.405,evpa: -7.48, evpa_err: 27.49)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6372).first_or_create
+Result.create(observation_id: @obs.id, elevation: 42.3,source_id: @a20564940.id ,scan_nr: 6372, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1139,error_jy: 0.0024,mjd: 61119.5776,pol_flux: 0.0012,pol_flux_err: 0.0010, pol_frac: 1.037, pol_frac_err: 0.920,evpa: 34.86, evpa_err: 29.20)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6373).first_or_create
+Result.create(observation_id: @obs.id, elevation: 41.5,source_id: @a20564940.id ,scan_nr: 6373, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1174,error_jy: 0.0025,mjd: 61119.5816,pol_flux: 0.0017,pol_flux_err: 0.0010, pol_frac: 1.454, pol_frac_err: 0.866,evpa: 13.63, evpa_err: 15.30)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6368).first_or_create
+Result.create(observation_id: @obs.id, elevation: 43.6,source_id: @a22432021.id ,scan_nr: 6368, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.0804,error_jy: 0.0017,mjd: 61119.5605,pol_flux: 0.0016,pol_flux_err: 0.0012, pol_frac: 2.035, pol_frac_err: 1.547,evpa: 15.32, evpa_err: 19.54)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6420).first_or_create
+Result.create(observation_id: @obs.id, elevation: 35.5,source_id: @a23475142.id ,scan_nr: 6420, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1812,error_jy: 0.0039,mjd: 61119.7388,pol_flux: 0.0027,pol_flux_err: 0.0014, pol_frac: 1.505, pol_frac_err: 0.746,evpa: 131.37, evpa_err: 16.59)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6421).first_or_create
+Result.create(observation_id: @obs.id, elevation: 35.2,source_id: @a23475142.id ,scan_nr: 6421, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1769,error_jy: 0.0038,mjd: 61119.7411,pol_flux: 0.0030,pol_flux_err: 0.0010, pol_frac: 1.709, pol_frac_err: 0.567,evpa: 137.70, evpa_err: 10.86)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6422).first_or_create
+Result.create(observation_id: @obs.id, elevation: 34.5,source_id: @a23475142.id ,scan_nr: 6422, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 0.1672,error_jy: 0.0036,mjd: 61119.7451,pol_flux: 0.0025,pol_flux_err: 0.0010, pol_frac: 1.519, pol_frac_err: 0.589,evpa: 128.30, evpa_err: 12.80)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6461).first_or_create
+Result.create(observation_id: @obs.id, elevation: 41.6,source_id: @a3C286.id ,scan_nr: 6461, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 3.5794,error_jy: 0.0777,mjd: 61119.8826,pol_flux: 0.4244,pol_flux_err: 0.0023, pol_frac: 11.856, pol_frac_err: 0.265,evpa: 33.96, evpa_err: 0.17)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6518).first_or_create
+Result.create(observation_id: @obs.id, elevation: 64.6,source_id: @a3C286.id ,scan_nr: 6518, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 3.5881,error_jy: 0.0792,mjd: 61120.1066,pol_flux: 0.4258,pol_flux_err: 0.0021, pol_frac: 11.866, pol_frac_err: 0.269,evpa: 33.89, evpa_err: 0.20)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6520).first_or_create
+Result.create(observation_id: @obs.id, elevation: 64.0,source_id: @a3C286.id ,scan_nr: 6520, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 3.5055,error_jy: 0.0774,mjd: 61120.1107,pol_flux: 0.4208,pol_flux_err: 0.0021, pol_frac: 12.005, pol_frac_err: 0.272,evpa: 34.09, evpa_err: 0.19)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6521).first_or_create
+Result.create(observation_id: @obs.id, elevation: 63.6,source_id: @a3C286.id ,scan_nr: 6521, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 3.4975,error_jy: 0.0772,mjd: 61120.1128,pol_flux: 0.4245,pol_flux_err: 0.0023, pol_frac: 12.137, pol_frac_err: 0.276,evpa: 34.06, evpa_err: 0.21)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6342).first_or_create
+Result.create(observation_id: @obs.id, elevation: 62.8,source_id: @aNGC7027.id ,scan_nr: 6342, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 5.5612,error_jy: 0.1181,mjd: 61119.4733,pol_flux: 0.0115,pol_flux_err: 0.0017, pol_frac: 0.208, pol_frac_err: 0.031,evpa: -4.70, evpa_err: 3.71)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6344).first_or_create
+Result.create(observation_id: @obs.id, elevation: 61.9,source_id: @aNGC7027.id ,scan_nr: 6344, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 5.6887,error_jy: 0.1208,mjd: 61119.4773,pol_flux: 0.0068,pol_flux_err: 0.0016, pol_frac: 0.119, pol_frac_err: 0.029,evpa: 107.90, evpa_err: 6.43)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6345).first_or_create
+Result.create(observation_id: @obs.id, elevation: 61.4,source_id: @aNGC7027.id ,scan_nr: 6345, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 5.7670,error_jy: 0.1225,mjd: 61119.4793,pol_flux: 0.0061,pol_flux_err: 0.0014, pol_frac: 0.107, pol_frac_err: 0.025,evpa: -26.07, evpa_err: 7.07)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6389).first_or_create
+Result.create(observation_id: @obs.id, elevation: 26.7,source_id: @aNGC7027.id ,scan_nr: 6389, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 5.2493,error_jy: 0.1119,mjd: 61119.641,pol_flux: 0.0170,pol_flux_err: 0.0018, pol_frac: 0.325, pol_frac_err: 0.036,evpa: -62.95, evpa_err: 3.34)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6391).first_or_create
+Result.create(observation_id: @obs.id, elevation: 26.0,source_id: @aNGC7027.id ,scan_nr: 6391, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 5.6642,error_jy: 0.1208,mjd: 61119.6448,pol_flux: 0.0135,pol_flux_err: 0.0018, pol_frac: 0.238, pol_frac_err: 0.032,evpa: -75.62, evpa_err: 3.53)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6392).first_or_create
+Result.create(observation_id: @obs.id, elevation: 25.6,source_id: @aNGC7027.id ,scan_nr: 6392, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 5.7953,error_jy: 0.1236,mjd: 61119.6465,pol_flux: 0.0099,pol_flux_err: 0.0021, pol_frac: 0.171, pol_frac_err: 0.036,evpa: -54.93, evpa_err: 6.67)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6393).first_or_create
+Result.create(observation_id: @obs.id, elevation: 25.3,source_id: @aNGC7027.id ,scan_nr: 6393, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 5.2797,error_jy: 0.1126,mjd: 61119.6484,pol_flux: 0.0171,pol_flux_err: 0.0026, pol_frac: 0.324, pol_frac_err: 0.050,evpa: 76.15, evpa_err: 4.09)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6394).first_or_create
+Result.create(observation_id: @obs.id, elevation: 24.9,source_id: @aNGC7027.id ,scan_nr: 6394, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 5.5082,error_jy: 0.1175,mjd: 61119.6505,pol_flux: 0.0053,pol_flux_err: 0.0022, pol_frac: 0.097, pol_frac_err: 0.041,evpa: 81.03, evpa_err: 10.50)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6564).first_or_create
+Result.create(observation_id: @obs.id, elevation: 67.0,source_id: @aNGC7027.id ,scan_nr: 6564, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 5.6718,error_jy: 0.1256,mjd: 61120.2774,pol_flux: 0.0067,pol_flux_err: 0.0016, pol_frac: 0.119, pol_frac_err: 0.028,evpa: 89.18, evpa_err: 5.37)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6566).first_or_create
+Result.create(observation_id: @obs.id, elevation: 68.0,source_id: @aNGC7027.id ,scan_nr: 6566, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 5.6152,error_jy: 0.1244,mjd: 61120.2814,pol_flux: 0.0135,pol_flux_err: 0.0014, pol_frac: 0.241, pol_frac_err: 0.026,evpa: 107.36, evpa_err: 2.77)
+@obs=Observation.where(epoch_id: @a2026_03_20.id, frequency_id: @a14_0.id, scan_nr: 6567).first_or_create
+Result.create(observation_id: @obs.id, elevation: 68.4,source_id: @aNGC7027.id ,scan_nr: 6567, epoch_id: @a2026_03_20.id ,frequency_id: @a14_0.id,value_jy: 5.5940,error_jy: 0.1239,mjd: 61120.2835,pol_flux: 0.0089,pol_flux_err: 0.0015, pol_frac: 0.160, pol_frac_err: 0.027,evpa: 98.19, evpa_err: 4.06)
 @obs=Observation.where(epoch_id: @a2026_04_01.id, frequency_id: @a14_25.id, scan_nr: 7707).first
 Result.create(observation_id: @obs.id, epoch_id: @a2026_04_01.id, frequency_id: @a14_25.id, source_id: @a3C286.id, scan_nr: 7707, value_jy: 3.4177, error_jy: 0.0794, elevation: 36.9, mjd: 61131.8294)
 @obs=Observation.where(epoch_id: @a2026_04_01.id, frequency_id: @a14_25.id, scan_nr: 7709).first
@@ -399456,88 +403463,6 @@ Result.create(observation_id: @obs.id, elevation: 63.4,source_id: @aNGC7027.id ,
 Result.create(observation_id: @obs.id, elevation: 62.4,source_id: @aNGC7027.id ,scan_nr: 1000, epoch_id: @a2026_04_25.id ,frequency_id: @a6_3.id,value_jy: 5.7480,error_jy: 0.0890,mjd: 61155.3767,pol_flux: 0.0300,pol_flux_err: 0.0086, pol_frac: 0.522, pol_frac_err: 0.150,evpa: 105.07, evpa_err: 12.96)
 @obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a6_3.id, scan_nr: 1001).first_or_create
 Result.create(observation_id: @obs.id, elevation: 62.0,source_id: @aNGC7027.id ,scan_nr: 1001, epoch_id: @a2026_04_25.id ,frequency_id: @a6_3.id,value_jy: 5.7200,error_jy: 0.0885,mjd: 61155.3787,pol_flux: 0.0331,pol_flux_err: 0.0093, pol_frac: 0.579, pol_frac_err: 0.163,evpa: 107.69, evpa_err: 10.65)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1164).first_or_create
-Result.create(observation_id: @obs.id, elevation: 46.1,source_id: @a08057534.id ,scan_nr: 1164, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0460,error_jy: 0.0015,mjd: 61156.0034,pol_flux: 0.0120,pol_flux_err: 0.0029, pol_frac: 26.002, pol_frac_err: 6.318,evpa: 95.99, evpa_err: 11.41)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1155).first_or_create
-Result.create(observation_id: @obs.id, elevation: 34.2,source_id: @a09152933.id ,scan_nr: 1155, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.1200,error_jy: 0.0040,mjd: 61155.9709,pol_flux: 0.0041,pol_flux_err: 0.0031, pol_frac: 3.421, pol_frac_err: 2.601,evpa: -5.19, evpa_err: 36.51)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 910).first_or_create
-Result.create(observation_id: @obs.id, elevation: 44.9,source_id: @a10154926.id ,scan_nr: 910, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.2567,error_jy: 0.0088,mjd: 61155.0211,pol_flux: 0.0069,pol_flux_err: 0.0038, pol_frac: 2.671, pol_frac_err: 1.487,evpa: -0.41, evpa_err: 27.67)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 911).first_or_create
-Result.create(observation_id: @obs.id, elevation: 44.5,source_id: @a10154926.id ,scan_nr: 911, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.2434,error_jy: 0.0083,mjd: 61155.0234,pol_flux: 0.0267,pol_flux_err: 0.0036, pol_frac: 10.953, pol_frac_err: 1.534,evpa: 90.27, evpa_err: 7.14)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 899).first_or_create
-Result.create(observation_id: @obs.id, elevation: 48.8,source_id: @a11451936.id ,scan_nr: 899, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.5466,error_jy: 0.0187,mjd: 61154.9759,pol_flux: 0.0206,pol_flux_err: 0.0045, pol_frac: 3.772, pol_frac_err: 0.826,evpa: 119.17, evpa_err: 4.91)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 932).first_or_create
-Result.create(observation_id: @obs.id, elevation: 47.7,source_id: @a14172543.id ,scan_nr: 932, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0296,error_jy: 0.0010,mjd: 61155.111,pol_flux: 0.0040,pol_flux_err: 0.0035, pol_frac: 13.392, pol_frac_err: 11.842,evpa: 74.70, evpa_err: 32.49)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 933).first_or_create
-Result.create(observation_id: @obs.id, elevation: 52.1,source_id: @a14223223.id ,scan_nr: 933, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 1.6413,error_jy: 0.0556,mjd: 61155.1153,pol_flux: 0.0045,pol_flux_err: 0.0065, pol_frac: 0.274, pol_frac_err: 0.396,evpa: 61.85, evpa_err: 33.93)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 934).first_or_create
-Result.create(observation_id: @obs.id, elevation: 51.7,source_id: @a14223223.id ,scan_nr: 934, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 1.7329,error_jy: 0.0587,mjd: 61155.1177,pol_flux: 0.0113,pol_flux_err: 0.0028, pol_frac: 0.653, pol_frac_err: 0.161,evpa: -5.56, evpa_err: 11.34)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 935).first_or_create
-Result.create(observation_id: @obs.id, elevation: 50.6,source_id: @a14223223.id ,scan_nr: 935, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 1.7147,error_jy: 0.0580,mjd: 61155.1225,pol_flux: 0.0081,pol_flux_err: 0.0031, pol_frac: 0.475, pol_frac_err: 0.183,evpa: -12.16, evpa_err: 15.41)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 987).first_or_create
-Result.create(observation_id: @obs.id, elevation: 33.2,source_id: @a16533945.id ,scan_nr: 987, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 1.0485,error_jy: 0.0348,mjd: 61155.3256,pol_flux: 0.0310,pol_flux_err: 0.0047, pol_frac: 2.958, pol_frac_err: 0.456,evpa: -5.02, evpa_err: 7.20)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 988).first_or_create
-Result.create(observation_id: @obs.id, elevation: 32.8,source_id: @a16533945.id ,scan_nr: 988, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 1.0770,error_jy: 0.0358,mjd: 61155.3279,pol_flux: 0.0400,pol_flux_err: 0.0119, pol_frac: 3.710, pol_frac_err: 1.110,evpa: -7.21, evpa_err: 13.58)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 989).first_or_create
-Result.create(observation_id: @obs.id, elevation: 32.0,source_id: @a16533945.id ,scan_nr: 989, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 1.0959,error_jy: 0.0364,mjd: 61155.3317,pol_flux: 0.0403,pol_flux_err: 0.0031, pol_frac: 3.674, pol_frac_err: 0.306,evpa: -6.75, evpa_err: 3.49)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 964).first_or_create
-Result.create(observation_id: @obs.id, elevation: 39.8,source_id: @a17251152.id ,scan_nr: 964, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0915,error_jy: 0.0031,mjd: 61155.2253,pol_flux: 0.0002,pol_flux_err: 0.0033, pol_frac: 0.241, pol_frac_err: 3.640,evpa: 8.89, evpa_err: 99.99)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1171).first_or_create
-Result.create(observation_id: @obs.id, elevation: 48.7,source_id: @a17251152.id ,scan_nr: 1171, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0935,error_jy: 0.0031,mjd: 61156.0638,pol_flux: 0.0225,pol_flux_err: 0.0054, pol_frac: 24.069, pol_frac_err: 5.789,evpa: 13.14, evpa_err: 9.53)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1172).first_or_create
-Result.create(observation_id: @obs.id, elevation: 49.0,source_id: @a17251152.id ,scan_nr: 1172, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0841,error_jy: 0.0028,mjd: 61156.0663,pol_flux: 0.0090,pol_flux_err: 0.0037, pol_frac: 10.730, pol_frac_err: 4.375,evpa: 8.94, evpa_err: 18.54)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1173).first_or_create
-Result.create(observation_id: @obs.id, elevation: 49.4,source_id: @a17251152.id ,scan_nr: 1173, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0839,error_jy: 0.0028,mjd: 61156.0705,pol_flux: 0.0083,pol_flux_err: 0.0039, pol_frac: 9.850, pol_frac_err: 4.700,evpa: 9.11, evpa_err: 21.73)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1018).first_or_create
-Result.create(observation_id: @obs.id, elevation: 25.7,source_id: @a17285013.id ,scan_nr: 1018, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.1182,error_jy: 0.0039,mjd: 61155.4315,pol_flux: 0.0105,pol_flux_err: 0.0051, pol_frac: 8.907, pol_frac_err: 4.294,evpa: 64.09, evpa_err: 12.25)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 975).first_or_create
-Result.create(observation_id: @obs.id, elevation: 38.7,source_id: @a17431935.id ,scan_nr: 975, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.2080,error_jy: 0.0069,mjd: 61155.2735,pol_flux: 0.0103,pol_flux_err: 0.0058, pol_frac: 4.971, pol_frac_err: 2.813,evpa: -18.88, evpa_err: 18.36)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 976).first_or_create
-Result.create(observation_id: @obs.id, elevation: 38.3,source_id: @a17431935.id ,scan_nr: 976, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.1978,error_jy: 0.0066,mjd: 61155.2758,pol_flux: 0.0064,pol_flux_err: 0.0040, pol_frac: 3.227, pol_frac_err: 2.016,evpa: -21.44, evpa_err: 18.56)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 977).first_or_create
-Result.create(observation_id: @obs.id, elevation: 36.9,source_id: @a17431935.id ,scan_nr: 977, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.1959,error_jy: 0.0065,mjd: 61155.2824,pol_flux: 0.0090,pol_flux_err: 0.0037, pol_frac: 4.613, pol_frac_err: 1.886,evpa: 71.39, evpa_err: 13.34)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1167).first_or_create
-Result.create(observation_id: @obs.id, elevation: 46.6,source_id: @a17431935.id ,scan_nr: 1167, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.2277,error_jy: 0.0076,mjd: 61156.0188,pol_flux: 0.0065,pol_flux_err: 0.0036, pol_frac: 2.859, pol_frac_err: 1.596,evpa: 82.30, evpa_err: 25.64)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 981).first_or_create
-Result.create(observation_id: @obs.id, elevation: 45.9,source_id: @a18133144.id ,scan_nr: 981, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0768,error_jy: 0.0026,mjd: 61155.3011,pol_flux: 0.0063,pol_flux_err: 0.0062, pol_frac: 8.153, pol_frac_err: 8.054,evpa: 99.96, evpa_err: 42.19)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 982).first_or_create
-Result.create(observation_id: @obs.id, elevation: 45.4,source_id: @a18133144.id ,scan_nr: 982, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0783,error_jy: 0.0026,mjd: 61155.3033,pol_flux: 0.0169,pol_flux_err: 0.0037, pol_frac: 21.618, pol_frac_err: 4.775,evpa: -12.57, evpa_err: 8.80)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 983).first_or_create
-Result.create(observation_id: @obs.id, elevation: 44.3,source_id: @a18133144.id ,scan_nr: 983, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0888,error_jy: 0.0030,mjd: 61155.3084,pol_flux: 0.0118,pol_flux_err: 0.0038, pol_frac: 13.310, pol_frac_err: 4.294,evpa: -12.95, evpa_err: 12.67)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1177).first_or_create
-Result.create(observation_id: @obs.id, elevation: 65.8,source_id: @a18133144.id ,scan_nr: 1177, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.1064,error_jy: 0.0035,mjd: 61156.089,pol_flux: 0.0023,pol_flux_err: 0.0043, pol_frac: 2.200, pol_frac_err: 4.040,evpa: -3.47, evpa_err: 89.03)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1178).first_or_create
-Result.create(observation_id: @obs.id, elevation: 66.2,source_id: @a18133144.id ,scan_nr: 1178, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.1011,error_jy: 0.0034,mjd: 61156.0916,pol_flux: 0.0017,pol_flux_err: 0.0026, pol_frac: 1.647, pol_frac_err: 2.598,evpa: 92.52, evpa_err: 78.34)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1179).first_or_create
-Result.create(observation_id: @obs.id, elevation: 67.0,source_id: @a18133144.id ,scan_nr: 1179, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0955,error_jy: 0.0032,mjd: 61156.0967,pol_flux: 0.0154,pol_flux_err: 0.0026, pol_frac: 16.123, pol_frac_err: 2.753,evpa: 91.85, evpa_err: 8.28)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1034).first_or_create
-Result.create(observation_id: @obs.id, elevation: 41.3,source_id: @a19596508.id ,scan_nr: 1034, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.1456,error_jy: 0.0048,mjd: 61155.4969,pol_flux: 0.0023,pol_flux_err: 0.0068, pol_frac: 1.549, pol_frac_err: 4.677,evpa: -39.49, evpa_err: 52.74)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1026).first_or_create
-Result.create(observation_id: @obs.id, elevation: 44.8,source_id: @a20564940.id ,scan_nr: 1026, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.1014,error_jy: 0.0034,mjd: 61155.4662,pol_flux: 0.0041,pol_flux_err: 0.0050, pol_frac: 4.065, pol_frac_err: 4.922,evpa: 6.38, evpa_err: 56.71)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1027).first_or_create
-Result.create(observation_id: @obs.id, elevation: 44.4,source_id: @a20564940.id ,scan_nr: 1027, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0992,error_jy: 0.0033,mjd: 61155.4685,pol_flux: 0.0163,pol_flux_err: 0.0046, pol_frac: 16.382, pol_frac_err: 4.638,evpa: -1.08, evpa_err: 14.47)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1028).first_or_create
-Result.create(observation_id: @obs.id, elevation: 43.7,source_id: @a20564940.id ,scan_nr: 1028, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0986,error_jy: 0.0033,mjd: 61155.4717,pol_flux: 0.0105,pol_flux_err: 0.0073, pol_frac: 10.620, pol_frac_err: 7.437,evpa: 6.07, evpa_err: 29.29)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 883).first_or_create
-Result.create(observation_id: @obs.id, elevation: 68.3,source_id: @a3C286.id ,scan_nr: 883, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 3.4659,error_jy: 0.1184,mjd: 61154.9241,pol_flux: 0.4082,pol_flux_err: 0.0065, pol_frac: 11.777, pol_frac_err: 0.444,evpa: 35.04, evpa_err: 0.32)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 885).first_or_create
-Result.create(observation_id: @obs.id, elevation: 68.7,source_id: @a3C286.id ,scan_nr: 885, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 3.4841,error_jy: 0.1190,mjd: 61154.9275,pol_flux: 0.4337,pol_flux_err: 0.0148, pol_frac: 12.447, pol_frac_err: 0.602,evpa: 32.67, evpa_err: 0.80)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 886).first_or_create
-Result.create(observation_id: @obs.id, elevation: 68.9,source_id: @a3C286.id ,scan_nr: 886, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 3.5356,error_jy: 0.1208,mjd: 61154.9297,pol_flux: 0.4333,pol_flux_err: 0.0070, pol_frac: 12.256, pol_frac_err: 0.463,evpa: 33.70, evpa_err: 0.33)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 950).first_or_create
-Result.create(observation_id: @obs.id, elevation: 29.9,source_id: @a3C286.id ,scan_nr: 950, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 3.6663,error_jy: 0.1234,mjd: 61155.1718,pol_flux: 0.4337,pol_flux_err: 0.0102, pol_frac: 11.830, pol_frac_err: 0.485,evpa: 34.59, evpa_err: 0.46)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 951).first_or_create
-Result.create(observation_id: @obs.id, elevation: 29.5,source_id: @a3C286.id ,scan_nr: 951, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 3.6196,error_jy: 0.1218,mjd: 61155.1737,pol_flux: 0.4485,pol_flux_err: 0.0109, pol_frac: 12.391, pol_frac_err: 0.515,evpa: 40.49, evpa_err: 0.43)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1128).first_or_create
-Result.create(observation_id: @obs.id, elevation: 59.2,source_id: @a3C286.id ,scan_nr: 1128, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 3.6916,error_jy: 0.1227,mjd: 61155.8641,pol_flux: 0.4117,pol_flux_err: 0.0063, pol_frac: 11.154, pol_frac_err: 0.408,evpa: 32.08, evpa_err: 0.35)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1129).first_or_create
-Result.create(observation_id: @obs.id, elevation: 59.6,source_id: @a3C286.id ,scan_nr: 1129, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 3.6918,error_jy: 0.1227,mjd: 61155.8661,pol_flux: 0.4249,pol_flux_err: 0.0066, pol_frac: 11.509, pol_frac_err: 0.423,evpa: 33.07, evpa_err: 0.36)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1002).first_or_create
-Result.create(observation_id: @obs.id, elevation: 61.3,source_id: @aNGC7027.id ,scan_nr: 1002, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 5.2916,error_jy: 0.1758,mjd: 61155.3815,pol_flux: 0.0326,pol_flux_err: 0.0048, pol_frac: 0.615, pol_frac_err: 0.093,evpa: -5.97, evpa_err: 6.90)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1004).first_or_create
-Result.create(observation_id: @obs.id, elevation: 60.4,source_id: @aNGC7027.id ,scan_nr: 1004, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 5.5994,error_jy: 0.1860,mjd: 61155.3857,pol_flux: 0.0068,pol_flux_err: 0.0068, pol_frac: 0.122, pol_frac_err: 0.121,evpa: 34.31, evpa_err: 19.27)
-@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1005).first_or_create
-Result.create(observation_id: @obs.id, elevation: 59.9,source_id: @aNGC7027.id ,scan_nr: 1005, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 5.2385,error_jy: 0.1740,mjd: 61155.3877,pol_flux: 0.0153,pol_flux_err: 0.0041, pol_frac: 0.293, pol_frac_err: 0.079,evpa: 98.23, evpa_err: 11.97)
 @obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a36_0.id, scan_nr: 906).first_or_create
 Result.create(observation_id: @obs.id, elevation: 50.1,source_id: @a11043812.id ,scan_nr: 906, epoch_id: @a2026_04_25.id ,frequency_id: @a36_0.id,value_jy: 0.3367,error_jy: 0.0196,mjd: 61155.0038,pol_flux: 0.0131,pol_flux_err: 0.0117, pol_frac: 3.893, pol_frac_err: 3.469,evpa: -7.74, evpa_err: 31.79)
 @obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a36_0.id, scan_nr: 907).first_or_create
@@ -399574,6 +403499,88 @@ Result.create(observation_id: @obs.id, elevation: 64.2,source_id: @a3C286.id ,sc
 Result.create(observation_id: @obs.id, elevation: 55.5,source_id: @aNGC7027.id ,scan_nr: 1012, epoch_id: @a2026_04_25.id ,frequency_id: @a36_0.id,value_jy: 4.8422,error_jy: 0.2875,mjd: 61155.4073,pol_flux: 0.0016,pol_flux_err: 0.0125, pol_frac: 0.034, pol_frac_err: 0.258,evpa: 65.29, evpa_err: 99.99)
 @obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a36_0.id, scan_nr: 1013).first_or_create
 Result.create(observation_id: @obs.id, elevation: 54.7,source_id: @aNGC7027.id ,scan_nr: 1013, epoch_id: @a2026_04_25.id ,frequency_id: @a36_0.id,value_jy: 5.0746,error_jy: 0.3014,mjd: 61155.4109,pol_flux: 0.0017,pol_flux_err: 0.0137, pol_frac: 0.033, pol_frac_err: 0.270,evpa: -33.55, evpa_err: 99.99)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1164).first_or_create
+Result.create(observation_id: @obs.id, elevation: 46.1,source_id: @a08057534.id ,scan_nr: 1164, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0460,error_jy: 0.0015,mjd: 61156.0034,pol_flux: 0.0004,pol_flux_err: 0.0010, pol_frac: 0.958, pol_frac_err: 2.257,evpa: 118.22, evpa_err: 65.34)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1155).first_or_create
+Result.create(observation_id: @obs.id, elevation: 34.2,source_id: @a09152933.id ,scan_nr: 1155, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.1200,error_jy: 0.0040,mjd: 61155.9709,pol_flux: 0.0032,pol_flux_err: 0.0012, pol_frac: 2.691, pol_frac_err: 0.978,evpa: -1.83, evpa_err: 10.91)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 910).first_or_create
+Result.create(observation_id: @obs.id, elevation: 44.9,source_id: @a10154926.id ,scan_nr: 910, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.2567,error_jy: 0.0088,mjd: 61155.0211,pol_flux: 0.0059,pol_flux_err: 0.0014, pol_frac: 2.280, pol_frac_err: 0.542,evpa: -4.64, evpa_err: 7.38)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 911).first_or_create
+Result.create(observation_id: @obs.id, elevation: 44.5,source_id: @a10154926.id ,scan_nr: 911, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.2434,error_jy: 0.0083,mjd: 61155.0234,pol_flux: 0.0065,pol_flux_err: 0.0011, pol_frac: 2.682, pol_frac_err: 0.442,evpa: 0.21, evpa_err: 4.93)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 899).first_or_create
+Result.create(observation_id: @obs.id, elevation: 48.8,source_id: @a11451936.id ,scan_nr: 899, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.5466,error_jy: 0.0187,mjd: 61154.9759,pol_flux: 0.0256,pol_flux_err: 0.0011, pol_frac: 4.685, pol_frac_err: 0.256,evpa: 127.96, evpa_err: 1.17)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 932).first_or_create
+Result.create(observation_id: @obs.id, elevation: 47.7,source_id: @a14172543.id ,scan_nr: 932, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0296,error_jy: 0.0010,mjd: 61155.111,pol_flux: 0.0003,pol_flux_err: 0.0010, pol_frac: 0.907, pol_frac_err: 3.534,evpa: 99.20, evpa_err: 99.99)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 933).first_or_create
+Result.create(observation_id: @obs.id, elevation: 52.1,source_id: @a14223223.id ,scan_nr: 933, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 1.6413,error_jy: 0.0556,mjd: 61155.1153,pol_flux: 0.0023,pol_flux_err: 0.0015, pol_frac: 0.143, pol_frac_err: 0.089,evpa: 3.02, evpa_err: 18.58)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 934).first_or_create
+Result.create(observation_id: @obs.id, elevation: 51.7,source_id: @a14223223.id ,scan_nr: 934, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 1.7329,error_jy: 0.0587,mjd: 61155.1177,pol_flux: 0.0009,pol_flux_err: 0.0010, pol_frac: 0.050, pol_frac_err: 0.059,evpa: -6.28, evpa_err: 36.47)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 935).first_or_create
+Result.create(observation_id: @obs.id, elevation: 50.6,source_id: @a14223223.id ,scan_nr: 935, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 1.7147,error_jy: 0.0580,mjd: 61155.1225,pol_flux: 0.0025,pol_flux_err: 0.0011, pol_frac: 0.143, pol_frac_err: 0.062,evpa: 130.12, evpa_err: 11.42)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 987).first_or_create
+Result.create(observation_id: @obs.id, elevation: 33.2,source_id: @a16533945.id ,scan_nr: 987, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 1.0485,error_jy: 0.0348,mjd: 61155.3256,pol_flux: 0.0222,pol_flux_err: 0.0019, pol_frac: 2.119, pol_frac_err: 0.194,evpa: -2.20, evpa_err: 2.54)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 988).first_or_create
+Result.create(observation_id: @obs.id, elevation: 32.8,source_id: @a16533945.id ,scan_nr: 988, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 1.0770,error_jy: 0.0358,mjd: 61155.3279,pol_flux: 0.0234,pol_flux_err: 0.0064, pol_frac: 2.170, pol_frac_err: 0.598,evpa: -5.76, evpa_err: 8.22)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 989).first_or_create
+Result.create(observation_id: @obs.id, elevation: 32.0,source_id: @a16533945.id ,scan_nr: 989, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 1.0959,error_jy: 0.0364,mjd: 61155.3317,pol_flux: 0.0225,pol_flux_err: 0.0012, pol_frac: 2.049, pol_frac_err: 0.126,evpa: 0.63, evpa_err: 1.63)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 964).first_or_create
+Result.create(observation_id: @obs.id, elevation: 39.8,source_id: @a17251152.id ,scan_nr: 964, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0915,error_jy: 0.0031,mjd: 61155.2253,pol_flux: 0.0031,pol_flux_err: 0.0013, pol_frac: 3.335, pol_frac_err: 1.396,evpa: -26.30, evpa_err: 11.83)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1171).first_or_create
+Result.create(observation_id: @obs.id, elevation: 48.7,source_id: @a17251152.id ,scan_nr: 1171, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0935,error_jy: 0.0031,mjd: 61156.0638,pol_flux: 0.0022,pol_flux_err: 0.0013, pol_frac: 2.325, pol_frac_err: 1.410,evpa: -4.36, evpa_err: 19.53)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1172).first_or_create
+Result.create(observation_id: @obs.id, elevation: 49.0,source_id: @a17251152.id ,scan_nr: 1172, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0841,error_jy: 0.0028,mjd: 61156.0663,pol_flux: 0.0021,pol_flux_err: 0.0010, pol_frac: 2.546, pol_frac_err: 1.182,evpa: -19.97, evpa_err: 13.50)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1173).first_or_create
+Result.create(observation_id: @obs.id, elevation: 49.4,source_id: @a17251152.id ,scan_nr: 1173, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0839,error_jy: 0.0028,mjd: 61156.0705,pol_flux: 0.0022,pol_flux_err: 0.0010, pol_frac: 2.590, pol_frac_err: 1.199,evpa: -23.45, evpa_err: 13.14)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1018).first_or_create
+Result.create(observation_id: @obs.id, elevation: 25.7,source_id: @a17285013.id ,scan_nr: 1018, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.1182,error_jy: 0.0039,mjd: 61155.4315,pol_flux: 0.0031,pol_flux_err: 0.0015, pol_frac: 2.592, pol_frac_err: 1.255,evpa: 44.28, evpa_err: 12.73)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 975).first_or_create
+Result.create(observation_id: @obs.id, elevation: 38.7,source_id: @a17431935.id ,scan_nr: 975, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.2080,error_jy: 0.0069,mjd: 61155.2735,pol_flux: 0.0056,pol_flux_err: 0.0019, pol_frac: 2.715, pol_frac_err: 0.904,evpa: 70.49, evpa_err: 9.67)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 976).first_or_create
+Result.create(observation_id: @obs.id, elevation: 38.3,source_id: @a17431935.id ,scan_nr: 976, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.1978,error_jy: 0.0066,mjd: 61155.2758,pol_flux: 0.0038,pol_flux_err: 0.0012, pol_frac: 1.929, pol_frac_err: 0.594,evpa: 75.64, evpa_err: 8.93)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 977).first_or_create
+Result.create(observation_id: @obs.id, elevation: 36.9,source_id: @a17431935.id ,scan_nr: 977, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.1959,error_jy: 0.0065,mjd: 61155.2824,pol_flux: 0.0042,pol_flux_err: 0.0011, pol_frac: 2.129, pol_frac_err: 0.555,evpa: 70.22, evpa_err: 7.55)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1167).first_or_create
+Result.create(observation_id: @obs.id, elevation: 46.6,source_id: @a17431935.id ,scan_nr: 1167, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.2277,error_jy: 0.0076,mjd: 61156.0188,pol_flux: 0.0036,pol_flux_err: 0.0012, pol_frac: 1.561, pol_frac_err: 0.544,evpa: 80.12, evpa_err: 10.47)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 981).first_or_create
+Result.create(observation_id: @obs.id, elevation: 45.9,source_id: @a18133144.id ,scan_nr: 981, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0768,error_jy: 0.0026,mjd: 61155.3011,pol_flux: 0.0037,pol_flux_err: 0.0024, pol_frac: 4.767, pol_frac_err: 3.160,evpa: 95.18, evpa_err: 18.23)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 982).first_or_create
+Result.create(observation_id: @obs.id, elevation: 45.4,source_id: @a18133144.id ,scan_nr: 982, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0783,error_jy: 0.0026,mjd: 61155.3033,pol_flux: 0.0026,pol_flux_err: 0.0011, pol_frac: 3.340, pol_frac_err: 1.364,evpa: 86.81, evpa_err: 12.65)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 983).first_or_create
+Result.create(observation_id: @obs.id, elevation: 44.3,source_id: @a18133144.id ,scan_nr: 983, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0888,error_jy: 0.0030,mjd: 61155.3084,pol_flux: 0.0021,pol_flux_err: 0.0012, pol_frac: 2.377, pol_frac_err: 1.392,evpa: 98.05, evpa_err: 17.07)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1177).first_or_create
+Result.create(observation_id: @obs.id, elevation: 65.8,source_id: @a18133144.id ,scan_nr: 1177, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.1064,error_jy: 0.0035,mjd: 61156.089,pol_flux: 0.0026,pol_flux_err: 0.0016, pol_frac: 2.457, pol_frac_err: 1.522,evpa: 91.33, evpa_err: 19.26)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1178).first_or_create
+Result.create(observation_id: @obs.id, elevation: 66.2,source_id: @a18133144.id ,scan_nr: 1178, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.1011,error_jy: 0.0034,mjd: 61156.0916,pol_flux: 0.0031,pol_flux_err: 0.0009, pol_frac: 3.031, pol_frac_err: 0.921,evpa: 94.65, evpa_err: 9.19)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1179).first_or_create
+Result.create(observation_id: @obs.id, elevation: 67.0,source_id: @a18133144.id ,scan_nr: 1179, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0955,error_jy: 0.0032,mjd: 61156.0967,pol_flux: 0.0025,pol_flux_err: 0.0009, pol_frac: 2.606, pol_frac_err: 0.943,evpa: 96.27, evpa_err: 11.14)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1034).first_or_create
+Result.create(observation_id: @obs.id, elevation: 41.3,source_id: @a19596508.id ,scan_nr: 1034, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.1456,error_jy: 0.0048,mjd: 61155.4969,pol_flux: 0.0030,pol_flux_err: 0.0023, pol_frac: 2.047, pol_frac_err: 1.550,evpa: 129.56, evpa_err: 17.01)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1026).first_or_create
+Result.create(observation_id: @obs.id, elevation: 44.8,source_id: @a20564940.id ,scan_nr: 1026, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.1014,error_jy: 0.0034,mjd: 61155.4662,pol_flux: 0.0012,pol_flux_err: 0.0016, pol_frac: 1.209, pol_frac_err: 1.612,evpa: 13.04, evpa_err: 40.75)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1027).first_or_create
+Result.create(observation_id: @obs.id, elevation: 44.4,source_id: @a20564940.id ,scan_nr: 1027, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0992,error_jy: 0.0033,mjd: 61155.4685,pol_flux: 0.0013,pol_flux_err: 0.0017, pol_frac: 1.316, pol_frac_err: 1.678,evpa: -26.81, evpa_err: 35.62)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1028).first_or_create
+Result.create(observation_id: @obs.id, elevation: 43.7,source_id: @a20564940.id ,scan_nr: 1028, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 0.0986,error_jy: 0.0033,mjd: 61155.4717,pol_flux: 0.0030,pol_flux_err: 0.0044, pol_frac: 3.026, pol_frac_err: 4.438,evpa: 22.27, evpa_err: 41.90)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 883).first_or_create
+Result.create(observation_id: @obs.id, elevation: 68.3,source_id: @a3C286.id ,scan_nr: 883, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 3.4659,error_jy: 0.1184,mjd: 61154.9241,pol_flux: 0.4230,pol_flux_err: 0.0025, pol_frac: 12.206, pol_frac_err: 0.423,evpa: 33.93, evpa_err: 0.14)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 885).first_or_create
+Result.create(observation_id: @obs.id, elevation: 68.7,source_id: @a3C286.id ,scan_nr: 885, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 3.4841,error_jy: 0.1190,mjd: 61154.9275,pol_flux: 0.4172,pol_flux_err: 0.0052, pol_frac: 11.976, pol_frac_err: 0.436,evpa: 33.87, evpa_err: 0.38)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 886).first_or_create
+Result.create(observation_id: @obs.id, elevation: 68.9,source_id: @a3C286.id ,scan_nr: 886, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 3.5356,error_jy: 0.1208,mjd: 61154.9297,pol_flux: 0.4293,pol_flux_err: 0.0026, pol_frac: 12.142, pol_frac_err: 0.421,evpa: 34.08, evpa_err: 0.15)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 950).first_or_create
+Result.create(observation_id: @obs.id, elevation: 29.9,source_id: @a3C286.id ,scan_nr: 950, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 3.6663,error_jy: 0.1234,mjd: 61155.1718,pol_flux: 0.4231,pol_flux_err: 0.0028, pol_frac: 11.542, pol_frac_err: 0.396,evpa: 33.41, evpa_err: 0.17)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 951).first_or_create
+Result.create(observation_id: @obs.id, elevation: 29.5,source_id: @a3C286.id ,scan_nr: 951, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 3.6196,error_jy: 0.1218,mjd: 61155.1737,pol_flux: 0.4238,pol_flux_err: 0.0029, pol_frac: 11.710, pol_frac_err: 0.402,evpa: 33.23, evpa_err: 0.18)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1128).first_or_create
+Result.create(observation_id: @obs.id, elevation: 59.2,source_id: @a3C286.id ,scan_nr: 1128, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 3.6916,error_jy: 0.1227,mjd: 61155.8641,pol_flux: 0.4164,pol_flux_err: 0.0025, pol_frac: 11.279, pol_frac_err: 0.381,evpa: 34.50, evpa_err: 0.15)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1129).first_or_create
+Result.create(observation_id: @obs.id, elevation: 59.6,source_id: @a3C286.id ,scan_nr: 1129, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 3.6918,error_jy: 0.1227,mjd: 61155.8661,pol_flux: 0.4277,pol_flux_err: 0.0030, pol_frac: 11.585, pol_frac_err: 0.393,evpa: 34.55, evpa_err: 0.16)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1002).first_or_create
+Result.create(observation_id: @obs.id, elevation: 61.3,source_id: @aNGC7027.id ,scan_nr: 1002, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 5.2916,error_jy: 0.1758,mjd: 61155.3815,pol_flux: 0.0065,pol_flux_err: 0.0020, pol_frac: 0.122, pol_frac_err: 0.038,evpa: 112.11, evpa_err: 8.85)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1004).first_or_create
+Result.create(observation_id: @obs.id, elevation: 60.4,source_id: @aNGC7027.id ,scan_nr: 1004, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 5.5994,error_jy: 0.1860,mjd: 61155.3857,pol_flux: 0.0135,pol_flux_err: 0.0015, pol_frac: 0.241, pol_frac_err: 0.028,evpa: 78.69, evpa_err: 3.37)
+@obs=Observation.where(epoch_id: @a2026_04_25.id, frequency_id: @a14_0.id, scan_nr: 1005).first_or_create
+Result.create(observation_id: @obs.id, elevation: 59.9,source_id: @aNGC7027.id ,scan_nr: 1005, epoch_id: @a2026_04_25.id ,frequency_id: @a14_0.id,value_jy: 5.2385,error_jy: 0.1740,mjd: 61155.3877,pol_flux: 0.0037,pol_flux_err: 0.0017, pol_frac: 0.070, pol_frac_err: 0.032,evpa: 6.54, evpa_err: 12.99)
 @obs=Observation.where(epoch_id: @a2026_06_18.id, frequency_id: @a6_55.id, scan_nr: 6132).first
 Result.create(observation_id: @obs.id, epoch_id: @a2026_06_18.id, frequency_id: @a6_55.id, source_id: @a3C286.id, scan_nr: 6132, value_jy: 6.1116, error_jy: 0.0883, elevation: 33.1, mjd: 61209.5996)
 @obs=Observation.where(epoch_id: @a2026_06_18.id, frequency_id: @a6_55.id, scan_nr: 6135).first
@@ -401851,31 +405858,31 @@ Result.create(observation_id: @obs.id, elevation: 44.0,source_id: @aNGC7027.id ,
 @obs=Observation.where(epoch_id: @a2026_07_31.id, frequency_id: @a36_0.id, scan_nr: 1579).first_or_create
 Result.create(observation_id: @obs.id, elevation: 43.2,source_id: @aNGC7027.id ,scan_nr: 1579, epoch_id: @a2026_07_31.id ,frequency_id: @a36_0.id,value_jy: 5.0391,error_jy: 0.4188,mjd: 61254.1919,pol_flux: 0.0095,pol_flux_err: 0.0163, pol_frac: 0.189, pol_frac_err: 0.325,evpa: 20.98, evpa_err: 52.04)
 @obs=Observation.where(epoch_id: @a2026_07_31.id, frequency_id: @a41_0.id, scan_nr: 1491).first_or_create
-Result.create(observation_id: @obs.id, elevation: 31.3,source_id: @a13103220.id ,scan_nr: 1491, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 3.0665,error_jy: 0.3003,mjd: 61253.8864,pol_flux: 0.3513,pol_flux_err: 0.0636, pol_frac: 11.457, pol_frac_err: 2.359,evpa: 31.42, evpa_err: 6.68)
+Result.create(observation_id: @obs.id, elevation: 31.3,source_id: @a13103220.id ,scan_nr: 1491, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 3.0882,error_jy: 0.2348,mjd: 61253.8864,pol_flux: 0.2243,pol_flux_err: 0.0340, pol_frac: 7.263, pol_frac_err: 1.233,evpa: 34.09, evpa_err: 6.92)
 @obs=Observation.where(epoch_id: @a2026_07_31.id, frequency_id: @a41_0.id, scan_nr: 1520).first_or_create
-Result.create(observation_id: @obs.id, elevation: 24.0,source_id: @a14223223.id ,scan_nr: 1520, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 5.8831,error_jy: 0.5492,mjd: 61253.9704,pol_flux: 0.6326,pol_flux_err: 0.0539, pol_frac: 10.753, pol_frac_err: 1.359,evpa: 27.44, evpa_err: 2.82)
+Result.create(observation_id: @obs.id, elevation: 24.0,source_id: @a14223223.id ,scan_nr: 1520, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 6.3878,error_jy: 0.4718,mjd: 61253.9704,pol_flux: 0.3552,pol_flux_err: 0.0303, pol_frac: 5.561, pol_frac_err: 0.628,evpa: 29.72, evpa_err: 3.30)
 @obs=Observation.where(epoch_id: @a2026_07_31.id, frequency_id: @a41_0.id, scan_nr: 1521).first_or_create
-Result.create(observation_id: @obs.id, elevation: 23.2,source_id: @a14223223.id ,scan_nr: 1521, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 5.7052,error_jy: 0.5315,mjd: 61253.9742,pol_flux: 0.6475,pol_flux_err: 0.0527, pol_frac: 11.349, pol_frac_err: 1.404,evpa: 26.91, evpa_err: 2.67)
+Result.create(observation_id: @obs.id, elevation: 23.2,source_id: @a14223223.id ,scan_nr: 1521, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 6.2712,error_jy: 0.4626,mjd: 61253.9742,pol_flux: 0.3591,pol_flux_err: 0.0304, pol_frac: 5.726, pol_frac_err: 0.642,evpa: 29.13, evpa_err: 3.21)
 @obs=Observation.where(epoch_id: @a2026_07_31.id, frequency_id: @a41_0.id, scan_nr: 1541).first_or_create
-Result.create(observation_id: @obs.id, elevation: 19.0,source_id: @a17281215.id ,scan_nr: 1541, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 0.9030,error_jy: 0.0806,mjd: 61254.0556,pol_flux: 0.1116,pol_flux_err: 0.0666, pol_frac: 12.360, pol_frac_err: 7.462,evpa: 111.08, evpa_err: 16.40)
+Result.create(observation_id: @obs.id, elevation: 19.0,source_id: @a17281215.id ,scan_nr: 1541, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 1.1161,error_jy: 0.0803,mjd: 61254.0556,pol_flux: 0.0559,pol_flux_err: 0.0400, pol_frac: 5.007, pol_frac_err: 3.600,evpa: 112.90, evpa_err: 20.84)
 @obs=Observation.where(epoch_id: @a2026_07_31.id, frequency_id: @a41_0.id, scan_nr: 1260).first_or_create
-Result.create(observation_id: @obs.id, elevation: 26.1,source_id: @a17510938.id ,scan_nr: 1260, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 3.7476,error_jy: 0.3761,mjd: 61253.0343,pol_flux: 0.2402,pol_flux_err: 0.0626, pol_frac: 6.410, pol_frac_err: 1.791,evpa: 116.39, evpa_err: 8.38)
+Result.create(observation_id: @obs.id, elevation: 26.1,source_id: @a17510938.id ,scan_nr: 1260, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 4.8465,error_jy: 0.3454,mjd: 61253.0343,pol_flux: 0.2147,pol_flux_err: 0.0358, pol_frac: 4.431, pol_frac_err: 0.803,evpa: 118.54, evpa_err: 6.14)
 @obs=Observation.where(epoch_id: @a2026_07_31.id, frequency_id: @a41_0.id, scan_nr: 1261).first_or_create
-Result.create(observation_id: @obs.id, elevation: 25.2,source_id: @a17510938.id ,scan_nr: 1261, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 4.1365,error_jy: 0.4151,mjd: 61253.0382,pol_flux: 0.3767,pol_flux_err: 0.0675, pol_frac: 9.107, pol_frac_err: 1.870,evpa: 115.18, evpa_err: 5.56)
+Result.create(observation_id: @obs.id, elevation: 25.2,source_id: @a17510938.id ,scan_nr: 1261, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 5.4280,error_jy: 0.3868,mjd: 61253.0382,pol_flux: 0.3038,pol_flux_err: 0.0388, pol_frac: 5.597, pol_frac_err: 0.818,evpa: 117.84, evpa_err: 4.58)
 @obs=Observation.where(epoch_id: @a2026_07_31.id, frequency_id: @a41_0.id, scan_nr: 1453).first_or_create
-Result.create(observation_id: @obs.id, elevation: 57.8,source_id: @a3C286.id ,scan_nr: 1453, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 1.7856,error_jy: 0.1783,mjd: 61253.7778,pol_flux: 0.2440,pol_flux_err: 0.0425, pol_frac: 13.663, pol_frac_err: 2.745,evpa: 34.13, evpa_err: 6.95)
+Result.create(observation_id: @obs.id, elevation: 57.8,source_id: @a3C286.id ,scan_nr: 1453, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 1.5730,error_jy: 0.1195,mjd: 61253.7776,pol_flux: 0.2137,pol_flux_err: 0.0225, pol_frac: 13.585, pol_frac_err: 1.762,evpa: 35.76, evpa_err: 5.20)
 @obs=Observation.where(epoch_id: @a2026_07_31.id, frequency_id: @a41_0.id, scan_nr: 1454).first_or_create
-Result.create(observation_id: @obs.id, elevation: 57.0,source_id: @a3C286.id ,scan_nr: 1454, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 1.8084,error_jy: 0.1805,mjd: 61253.7816,pol_flux: 0.1737,pol_flux_err: 0.0350, pol_frac: 9.607, pol_frac_err: 2.160,evpa: 38.73, evpa_err: 8.77)
+Result.create(observation_id: @obs.id, elevation: 57.0,source_id: @a3C286.id ,scan_nr: 1454, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 1.6768,error_jy: 0.1274,mjd: 61253.7816,pol_flux: 0.2044,pol_flux_err: 0.0199, pol_frac: 12.190, pol_frac_err: 1.507,evpa: 36.31, evpa_err: 4.87)
 @obs=Observation.where(epoch_id: @a2026_07_31.id, frequency_id: @a41_0.id, scan_nr: 1509).first_or_create
-Result.create(observation_id: @obs.id, elevation: 23.9,source_id: @a3C286.id ,scan_nr: 1509, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 1.3209,error_jy: 0.1263,mjd: 61253.9287,pol_flux: 0.2122,pol_flux_err: 0.0654, pol_frac: 16.064, pol_frac_err: 5.185,evpa: 35.24, evpa_err: 12.57)
+Result.create(observation_id: @obs.id, elevation: 23.9,source_id: @a3C286.id ,scan_nr: 1509, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 1.4338,error_jy: 0.1075,mjd: 61253.9287,pol_flux: 0.1993,pol_flux_err: 0.0359, pol_frac: 13.899, pol_frac_err: 2.712,evpa: 35.96, evpa_err: 8.89)
 @obs=Observation.where(epoch_id: @a2026_07_31.id, frequency_id: @a41_0.id, scan_nr: 1510).first_or_create
-Result.create(observation_id: @obs.id, elevation: 23.3,source_id: @a3C286.id ,scan_nr: 1510, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 1.7346,error_jy: 0.1656,mjd: 61253.9313,pol_flux: 0.2403,pol_flux_err: 0.0630, pol_frac: 13.851, pol_frac_err: 3.865,evpa: 35.16, evpa_err: 10.59)
+Result.create(observation_id: @obs.id, elevation: 23.3,source_id: @a3C286.id ,scan_nr: 1510, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 1.8948,error_jy: 0.1419,mjd: 61253.9313,pol_flux: 0.2260,pol_flux_err: 0.0343, pol_frac: 11.929, pol_frac_err: 2.020,evpa: 35.81, evpa_err: 7.38)
 @obs=Observation.where(epoch_id: @a2026_07_31.id, frequency_id: @a41_0.id, scan_nr: 1236).first_or_create
-Result.create(observation_id: @obs.id, elevation: 72.7,source_id: @aNGC7027.id ,scan_nr: 1236, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 4.7328,error_jy: 0.4750,mjd: 61252.9398,pol_flux: 0.0463,pol_flux_err: 0.0506, pol_frac: 0.978, pol_frac_err: 1.073,evpa: 19.85, evpa_err: 28.91)
+Result.create(observation_id: @obs.id, elevation: 72.7,source_id: @aNGC7027.id ,scan_nr: 1236, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 4.8615,error_jy: 0.3464,mjd: 61252.9398,pol_flux: 0.0273,pol_flux_err: 0.0305, pol_frac: 0.561, pol_frac_err: 0.629,evpa: 22.28, evpa_err: 31.78)
 @obs=Observation.where(epoch_id: @a2026_07_31.id, frequency_id: @a41_0.id, scan_nr: 1237).first_or_create
-Result.create(observation_id: @obs.id, elevation: 73.6,source_id: @aNGC7027.id ,scan_nr: 1237, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 4.5078,error_jy: 0.4524,mjd: 61252.9437,pol_flux: 0.0346,pol_flux_err: 0.0508, pol_frac: 0.768, pol_frac_err: 1.131,evpa: 19.67, evpa_err: 38.65)
+Result.create(observation_id: @obs.id, elevation: 73.6,source_id: @aNGC7027.id ,scan_nr: 1237, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 4.6324,error_jy: 0.3301,mjd: 61252.9437,pol_flux: 0.0181,pol_flux_err: 0.0312, pol_frac: 0.390, pol_frac_err: 0.673,evpa: 21.56, evpa_err: 47.39)
 @obs=Observation.where(epoch_id: @a2026_07_31.id, frequency_id: @a41_0.id, scan_nr: 1581).first_or_create
-Result.create(observation_id: @obs.id, elevation: 41.4,source_id: @aNGC7027.id ,scan_nr: 1581, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 5.0549,error_jy: 0.4484,mjd: 61254.1998,pol_flux: 0.1185,pol_flux_err: 0.0470, pol_frac: 2.344, pol_frac_err: 0.952,evpa: 37.26, evpa_err: 16.78)
+Result.create(observation_id: @obs.id, elevation: 41.4,source_id: @aNGC7027.id ,scan_nr: 1581, epoch_id: @a2026_07_31.id ,frequency_id: @a41_0.id,value_jy: 4.7977,error_jy: 0.3434,mjd: 61254.1998,pol_flux: 0.0669,pol_flux_err: 0.0244, pol_frac: 1.394, pol_frac_err: 0.518,evpa: 39.57, evpa_err: 19.90)
 @obs=Observation.where(epoch_id: @a2026_09_11.id, frequency_id: @a6_55.id, scan_nr: 6809).first
 Result.create(observation_id: @obs.id, epoch_id: @a2026_09_11.id, frequency_id: @a6_55.id, source_id: @a03191845.id, scan_nr: 6809, value_jy: 0.0342, error_jy: 0.0027, elevation: 39.6, mjd: 61295.2835)
 @obs=Observation.where(epoch_id: @a2026_09_11.id, frequency_id: @a6_55.id, scan_nr: 6812).first
